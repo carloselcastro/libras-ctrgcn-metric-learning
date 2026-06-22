@@ -1,5 +1,12 @@
 # Reconhecimento de Libras — CTR-GCN + ArcFace + SupCon (+ DANN opcional)
 
+Resultado final do projeto da disciplina `PROJETO DE DEEP LEARNING` da Faculdade Ibmec São Paulo, curso de Ciência de Dados e Inteligência Artificial.
+
+**Alunos**:
+- [Fernando Laragnoit](https://github.com/FerLaragnoit)
+- [Leonardo Moret](https://github.com/Leonardo0liveira)
+- Stefano Matarangas
+
 Reconhecimento de sinais isolados de **Libras** a partir de *landmarks* de
 esqueleto (pose + mãos do MediaPipe), com:
 
@@ -133,7 +140,7 @@ python -m eval.aggregate_results --results-dir results
 
 ## 7. O artigo
 
-`article/` traz o artigo **completo e não-anônimo**:
+`article/`:
 
 - `Deployable_Cross-Signer_Generalization_Libras.pdf` — versão compilada;
 - `main.tex` + `figs/` — fonte LaTeX (compila com `pdflatex main.tex`, é

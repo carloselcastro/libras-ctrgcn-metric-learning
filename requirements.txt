@@ -1,0 +1,5 @@
+# Dependências para treinar com os landmarks .npy já extraídos.
+# OBS: O PyTorch é instalado à parte (build com CUDA) pelo setup_env.sh/.bat,
+#      NÃO por este arquivo, para garantir a versão certa para a sua GPU.
+numpy>=1.24,<2.3
+pandas>=2.0

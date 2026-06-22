@@ -1,0 +1,39 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Saídas de treino (NÃO versionar — são geradas ao rodar) ---
+results/
+checkpoints/
+logs/
+*.pt
+*.ckpt
+
+# --- Vídeos e dados brutos pesados (este repo só traz os landmarks .npy) ---
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+
+# --- Artefatos de compilação LaTeX (mantemos só .tex, figs/ e o .pdf final) ---
+article/*.aux
+article/*.log
+article/*.out
+article/*.fls
+article/*.fdb_latexmk
+article/*.synctex.gz
+article/*.bbl
+article/*.blg
+article/*.brf
+
+# --- Ambiente / SO ---
+.venv/
+venv/
+env/
+.DS_Store
+*.swp

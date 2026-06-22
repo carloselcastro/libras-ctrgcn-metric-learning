@@ -1,0 +1,1246 @@
+dataset,video_name,class,user_id,n_frames,fps,duration_s,width,height,taxa_deteccao,status,npy_path,signer_key
+minds-libras,Acontecer_Sinalizador02-1.mp4,Acontecer,Sinalizador02,104,30.0,3.4667,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Acontecer_Sinalizador02-2.mp4,Acontecer,Sinalizador02,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Acontecer_Sinalizador02-3.mp4,Acontecer,Sinalizador02,107,30.0,3.5667,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Acontecer_Sinalizador02-4.mp4,Acontecer,Sinalizador02,144,30.0,4.8,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Acontecer_Sinalizador02-5.mp4,Acontecer,Sinalizador02,110,30.0,3.6667,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Acontecer_Sinalizador10-1.mp4,Acontecer,Sinalizador10,95,30.0,3.1667,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Acontecer_Sinalizador10-2.mp4,Acontecer,Sinalizador10,93,30.0,3.1,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Acontecer_Sinalizador10-3.mp4,Acontecer,Sinalizador10,129,30.0,4.3,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Acontecer_Sinalizador10-4.mp4,Acontecer,Sinalizador10,98,30.0,3.2667,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Acontecer_Sinalizador10-5.mp4,Acontecer,Sinalizador10,99,30.0,3.3,1920,1080,1.0,OK,minds-libras/Acontecer_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Aluno_Sinalizador02-1.mp4,Aluno,Sinalizador02,156,30.0,5.2,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Aluno_Sinalizador02-2.mp4,Aluno,Sinalizador02,132,30.0,4.4,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Aluno_Sinalizador02-3.mp4,Aluno,Sinalizador02,156,30.0,5.2,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Aluno_Sinalizador02-4.mp4,Aluno,Sinalizador02,164,30.0,5.4667,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Aluno_Sinalizador02-5.mp4,Aluno,Sinalizador02,122,30.0,4.0667,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Aluno_Sinalizador10-1.mp4,Aluno,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Aluno_Sinalizador10-2.mp4,Aluno,Sinalizador10,101,30.0,3.3667,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Aluno_Sinalizador10-3.mp4,Aluno,Sinalizador10,114,30.0,3.8,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Aluno_Sinalizador10-4.mp4,Aluno,Sinalizador10,105,30.0,3.5,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Aluno_Sinalizador10-5.mp4,Aluno,Sinalizador10,108,30.0,3.6,1920,1080,1.0,OK,minds-libras/Aluno_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Amarelo_Sinalizador02-1.mp4,Amarelo,Sinalizador02,125,30.0,4.1667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Amarelo_Sinalizador02-2.mp4,Amarelo,Sinalizador02,167,30.0,5.5667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Amarelo_Sinalizador02-3.mp4,Amarelo,Sinalizador02,155,30.0,5.1667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Amarelo_Sinalizador02-4.mp4,Amarelo,Sinalizador02,164,30.0,5.4667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Amarelo_Sinalizador02-5.mp4,Amarelo,Sinalizador02,104,30.0,3.4667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Amarelo_Sinalizador10-1.mp4,Amarelo,Sinalizador10,107,30.0,3.5667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Amarelo_Sinalizador10-2.mp4,Amarelo,Sinalizador10,144,30.0,4.8,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Amarelo_Sinalizador10-3.mp4,Amarelo,Sinalizador10,125,30.0,4.1667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Amarelo_Sinalizador10-4.mp4,Amarelo,Sinalizador10,137,30.0,4.5667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Amarelo_Sinalizador10-5.mp4,Amarelo,Sinalizador10,116,30.0,3.8667,1920,1080,1.0,OK,minds-libras/Amarelo_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,America_Sinalizador02-1.mp4,America,Sinalizador02,159,30.0,5.3,1920,1080,1.0,OK,minds-libras/America_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,America_Sinalizador02-2.mp4,America,Sinalizador02,158,30.0,5.2667,1920,1080,1.0,OK,minds-libras/America_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,America_Sinalizador02-3.mp4,America,Sinalizador02,153,30.0,5.1,1920,1080,1.0,OK,minds-libras/America_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,America_Sinalizador02-4.mp4,America,Sinalizador02,168,30.0,5.6,1920,1080,1.0,OK,minds-libras/America_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,America_Sinalizador02-5.mp4,America,Sinalizador02,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/America_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,America_Sinalizador10-1.mp4,America,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/America_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,America_Sinalizador10-2.mp4,America,Sinalizador10,128,30.0,4.2667,1920,1080,1.0,OK,minds-libras/America_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,America_Sinalizador10-3.mp4,America,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/America_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,America_Sinalizador10-4.mp4,America,Sinalizador10,105,30.0,3.5,1920,1080,1.0,OK,minds-libras/America_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,America_Sinalizador10-5.mp4,America,Sinalizador10,116,30.0,3.8667,1920,1080,1.0,OK,minds-libras/America_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Aproveitar_Sinalizador02-1.mp4,Aproveitar,Sinalizador02,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Aproveitar_Sinalizador02-2.mp4,Aproveitar,Sinalizador02,90,30.0,3.0,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Aproveitar_Sinalizador02-3.mp4,Aproveitar,Sinalizador02,99,30.0,3.3,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Aproveitar_Sinalizador02-4.mp4,Aproveitar,Sinalizador02,143,30.0,4.7667,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Aproveitar_Sinalizador02-5.mp4,Aproveitar,Sinalizador02,177,30.0,5.9,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Aproveitar_Sinalizador10-1.mp4,Aproveitar,Sinalizador10,93,30.0,3.1,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Aproveitar_Sinalizador10-2.mp4,Aproveitar,Sinalizador10,87,30.0,2.9,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Aproveitar_Sinalizador10-3.mp4,Aproveitar,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Aproveitar_Sinalizador10-4.mp4,Aproveitar,Sinalizador10,87,30.0,2.9,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Aproveitar_Sinalizador10-5.mp4,Aproveitar,Sinalizador10,89,30.0,2.9667,1920,1080,1.0,OK,minds-libras/Aproveitar_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Bala_Sinalizador02-1.mp4,Bala,Sinalizador02,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Bala_Sinalizador02-2.mp4,Bala,Sinalizador02,117,30.0,3.9,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Bala_Sinalizador02-3.mp4,Bala,Sinalizador02,126,30.0,4.2,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Bala_Sinalizador02-4.mp4,Bala,Sinalizador02,120,30.0,4.0,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Bala_Sinalizador02-5.mp4,Bala,Sinalizador02,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Bala_Sinalizador10-1.mp4,Bala,Sinalizador10,96,30.0,3.2,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Bala_Sinalizador10-2.mp4,Bala,Sinalizador10,113,30.0,3.7667,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Bala_Sinalizador10-3.mp4,Bala,Sinalizador10,104,30.0,3.4667,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Bala_Sinalizador10-4.mp4,Bala,Sinalizador10,107,30.0,3.5667,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Bala_Sinalizador10-5.mp4,Bala,Sinalizador10,98,30.0,3.2667,1920,1080,1.0,OK,minds-libras/Bala_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Banco_Sinalizador02-1.mp4,Banco,Sinalizador02,122,30.0,4.0667,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Banco_Sinalizador02-2.mp4,Banco,Sinalizador02,180,30.0,6.0,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Banco_Sinalizador02-3.mp4,Banco,Sinalizador02,125,30.0,4.1667,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Banco_Sinalizador02-4.mp4,Banco,Sinalizador02,135,30.0,4.5,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Banco_Sinalizador02-5.mp4,Banco,Sinalizador02,156,30.0,5.2,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Banco_Sinalizador10-1.mp4,Banco,Sinalizador10,87,30.0,2.9,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Banco_Sinalizador10-2.mp4,Banco,Sinalizador10,101,30.0,3.3667,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Banco_Sinalizador10-3.mp4,Banco,Sinalizador10,95,30.0,3.1667,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Banco_Sinalizador10-4.mp4,Banco,Sinalizador10,89,30.0,2.9667,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Banco_Sinalizador10-5.mp4,Banco,Sinalizador10,105,30.0,3.5,1920,1080,1.0,OK,minds-libras/Banco_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Banheiro_Sinalizador02-1.mp4,Banheiro,Sinalizador02,150,30.0,5.0,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Banheiro_Sinalizador02-2.mp4,Banheiro,Sinalizador02,198,30.0,6.6,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Banheiro_Sinalizador02-3.mp4,Banheiro,Sinalizador02,129,30.0,4.3,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Banheiro_Sinalizador02-4.mp4,Banheiro,Sinalizador02,150,30.0,5.0,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Banheiro_Sinalizador02-5.mp4,Banheiro,Sinalizador02,152,30.0,5.0667,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Banheiro_Sinalizador10-1.mp4,Banheiro,Sinalizador10,87,30.0,2.9,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Banheiro_Sinalizador10-2.mp4,Banheiro,Sinalizador10,107,30.0,3.5667,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Banheiro_Sinalizador10-3.mp4,Banheiro,Sinalizador10,104,30.0,3.4667,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Banheiro_Sinalizador10-4.mp4,Banheiro,Sinalizador10,87,30.0,2.9,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Banheiro_Sinalizador10-5.mp4,Banheiro,Sinalizador10,93,30.0,3.1,1920,1080,1.0,OK,minds-libras/Banheiro_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Barulho_Sinalizador02-1.mp4,Barulho,Sinalizador02,125,30.0,4.1667,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Barulho_Sinalizador02-2.mp4,Barulho,Sinalizador02,122,30.0,4.0667,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Barulho_Sinalizador02-3.mp4,Barulho,Sinalizador02,132,30.0,4.4,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Barulho_Sinalizador02-4.mp4,Barulho,Sinalizador02,128,30.0,4.2667,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Barulho_Sinalizador02-5.mp4,Barulho,Sinalizador02,128,30.0,4.2667,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Barulho_Sinalizador10-1.mp4,Barulho,Sinalizador10,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Barulho_Sinalizador10-2.mp4,Barulho,Sinalizador10,120,30.0,4.0,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Barulho_Sinalizador10-3.mp4,Barulho,Sinalizador10,137,30.0,4.5667,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Barulho_Sinalizador10-4.mp4,Barulho,Sinalizador10,144,30.0,4.8,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Barulho_Sinalizador10-5.mp4,Barulho,Sinalizador10,135,30.0,4.5,1920,1080,1.0,OK,minds-libras/Barulho_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Cinco_Sinalizador02-1.mp4,Cinco,Sinalizador02,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Cinco_Sinalizador02-2.mp4,Cinco,Sinalizador02,155,30.0,5.1667,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Cinco_Sinalizador02-3.mp4,Cinco,Sinalizador02,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Cinco_Sinalizador02-4.mp4,Cinco,Sinalizador02,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Cinco_Sinalizador02-5.mp4,Cinco,Sinalizador02,150,30.0,5.0,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Cinco_Sinalizador10-1.mp4,Cinco,Sinalizador10,113,30.0,3.7667,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Cinco_Sinalizador10-2.mp4,Cinco,Sinalizador10,135,30.0,4.5,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Cinco_Sinalizador10-3.mp4,Cinco,Sinalizador10,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Cinco_Sinalizador10-4.mp4,Cinco,Sinalizador10,117,30.0,3.9,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Cinco_Sinalizador10-5.mp4,Cinco,Sinalizador10,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/Cinco_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Conhecer_Sinalizador02-1.mp4,Conhecer,Sinalizador02,128,30.0,4.2667,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Conhecer_Sinalizador02-2.mp4,Conhecer,Sinalizador02,171,30.0,5.7,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Conhecer_Sinalizador02-3.mp4,Conhecer,Sinalizador02,156,30.0,5.2,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Conhecer_Sinalizador02-4.mp4,Conhecer,Sinalizador02,132,30.0,4.4,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Conhecer_Sinalizador02-5.mp4,Conhecer,Sinalizador02,126,30.0,4.2,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Conhecer_Sinalizador10-1.mp4,Conhecer,Sinalizador10,95,30.0,3.1667,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Conhecer_Sinalizador10-2.mp4,Conhecer,Sinalizador10,90,30.0,3.0,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Conhecer_Sinalizador10-3.mp4,Conhecer,Sinalizador10,99,30.0,3.3,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Conhecer_Sinalizador10-4.mp4,Conhecer,Sinalizador10,116,30.0,3.8667,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Conhecer_Sinalizador10-5.mp4,Conhecer,Sinalizador10,93,30.0,3.1,1920,1080,1.0,OK,minds-libras/Conhecer_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Espelho_Sinalizador02-1.mp4,Espelho,Sinalizador02,147,30.0,4.9,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Espelho_Sinalizador02-2.mp4,Espelho,Sinalizador02,138,30.0,4.6,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Espelho_Sinalizador02-3.mp4,Espelho,Sinalizador02,168,30.0,5.6,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Espelho_Sinalizador02-4.mp4,Espelho,Sinalizador02,168,30.0,5.6,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Espelho_Sinalizador02-5.mp4,Espelho,Sinalizador02,177,30.0,5.9,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Espelho_Sinalizador10-1.mp4,Espelho,Sinalizador10,93,30.0,3.1,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Espelho_Sinalizador10-2.mp4,Espelho,Sinalizador10,114,30.0,3.8,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Espelho_Sinalizador10-3.mp4,Espelho,Sinalizador10,137,30.0,4.5667,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Espelho_Sinalizador10-4.mp4,Espelho,Sinalizador10,129,30.0,4.3,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Espelho_Sinalizador10-5.mp4,Espelho,Sinalizador10,144,30.0,4.8,1920,1080,1.0,OK,minds-libras/Espelho_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Esquina_Sinalizador02-1.mp4,Esquina,Sinalizador02,165,30.0,5.5,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Esquina_Sinalizador02-2.mp4,Esquina,Sinalizador02,147,30.0,4.9,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Esquina_Sinalizador02-3.mp4,Esquina,Sinalizador02,198,30.0,6.6,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Esquina_Sinalizador02-4.mp4,Esquina,Sinalizador02,153,30.0,5.1,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Esquina_Sinalizador02-5.mp4,Esquina,Sinalizador02,150,30.0,5.0,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Esquina_Sinalizador10-1.mp4,Esquina,Sinalizador10,105,30.0,3.5,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Esquina_Sinalizador10-2.mp4,Esquina,Sinalizador10,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Esquina_Sinalizador10-3.mp4,Esquina,Sinalizador10,135,30.0,4.5,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Esquina_Sinalizador10-4.mp4,Esquina,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Esquina_Sinalizador10-5.mp4,Esquina,Sinalizador10,132,30.0,4.4,1920,1080,1.0,OK,minds-libras/Esquina_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Filho_Sinalizador02-1.mp4,Filho,Sinalizador02,117,30.0,3.9,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Filho_Sinalizador02-2.mp4,Filho,Sinalizador02,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Filho_Sinalizador02-3.mp4,Filho,Sinalizador02,120,30.0,4.0,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Filho_Sinalizador02-4.mp4,Filho,Sinalizador02,126,30.0,4.2,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Filho_Sinalizador02-5.mp4,Filho,Sinalizador02,135,30.0,4.5,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Filho_Sinalizador10-1.mp4,Filho,Sinalizador10,89,30.0,2.9667,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Filho_Sinalizador10-2.mp4,Filho,Sinalizador10,96,30.0,3.2,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Filho_Sinalizador10-3.mp4,Filho,Sinalizador10,77,30.0,2.5667,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Filho_Sinalizador10-4.mp4,Filho,Sinalizador10,80,30.0,2.6667,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Filho_Sinalizador10-5.mp4,Filho,Sinalizador10,77,30.0,2.5667,1920,1080,1.0,OK,minds-libras/Filho_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Maca_Sinalizador02-1.mp4,Maca,Sinalizador02,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Maca_Sinalizador02-2.mp4,Maca,Sinalizador02,162,30.0,5.4,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Maca_Sinalizador02-3.mp4,Maca,Sinalizador02,168,30.0,5.6,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Maca_Sinalizador02-4.mp4,Maca,Sinalizador02,167,30.0,5.5667,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Maca_Sinalizador02-5.mp4,Maca,Sinalizador02,158,30.0,5.2667,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Maca_Sinalizador10-1.mp4,Maca,Sinalizador10,105,30.0,3.5,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Maca_Sinalizador10-2.mp4,Maca,Sinalizador10,119,30.0,3.9667,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Maca_Sinalizador10-3.mp4,Maca,Sinalizador10,113,30.0,3.7667,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Maca_Sinalizador10-4.mp4,Maca,Sinalizador10,111,30.0,3.7,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Maca_Sinalizador10-5.mp4,Maca,Sinalizador10,122,30.0,4.0667,1920,1080,1.0,OK,minds-libras/Maca_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Medo_Sinalizador02-1.mp4,Medo,Sinalizador02,128,30.0,4.2667,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Medo_Sinalizador02-2.mp4,Medo,Sinalizador02,173,30.0,5.7667,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Medo_Sinalizador02-3.mp4,Medo,Sinalizador02,147,30.0,4.9,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Medo_Sinalizador02-4.mp4,Medo,Sinalizador02,158,30.0,5.2667,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Medo_Sinalizador02-5.mp4,Medo,Sinalizador02,126,30.0,4.2,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Medo_Sinalizador10-1.mp4,Medo,Sinalizador10,92,30.0,3.0667,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Medo_Sinalizador10-2.mp4,Medo,Sinalizador10,114,30.0,3.8,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Medo_Sinalizador10-3.mp4,Medo,Sinalizador10,99,30.0,3.3,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Medo_Sinalizador10-4.mp4,Medo,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Medo_Sinalizador10-5.mp4,Medo,Sinalizador10,87,30.0,2.9,1920,1080,1.0,OK,minds-libras/Medo_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Ruim_Sinalizador02-1.mp4,Ruim,Sinalizador02,129,30.0,4.3,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Ruim_Sinalizador02-2.mp4,Ruim,Sinalizador02,135,30.0,4.5,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Ruim_Sinalizador02-3.mp4,Ruim,Sinalizador02,168,30.0,5.6,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Ruim_Sinalizador02-4.mp4,Ruim,Sinalizador02,165,30.0,5.5,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Ruim_Sinalizador02-5.mp4,Ruim,Sinalizador02,165,30.0,5.5,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Ruim_Sinalizador10-1.mp4,Ruim,Sinalizador10,89,30.0,2.9667,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Ruim_Sinalizador10-2.mp4,Ruim,Sinalizador10,114,30.0,3.8,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Ruim_Sinalizador10-3.mp4,Ruim,Sinalizador10,90,30.0,3.0,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Ruim_Sinalizador10-4.mp4,Ruim,Sinalizador10,87,30.0,2.9,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Ruim_Sinalizador10-5.mp4,Ruim,Sinalizador10,144,30.0,4.8,1920,1080,1.0,OK,minds-libras/Ruim_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Sapo_Sinalizador02-1.mp4,Sapo,Sinalizador02,198,30.0,6.6,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Sapo_Sinalizador02-2.mp4,Sapo,Sinalizador02,147,30.0,4.9,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Sapo_Sinalizador02-3.mp4,Sapo,Sinalizador02,168,30.0,5.6,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Sapo_Sinalizador02-4.mp4,Sapo,Sinalizador02,165,30.0,5.5,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Sapo_Sinalizador02-5.mp4,Sapo,Sinalizador02,141,30.0,4.7,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Sapo_Sinalizador10-1.mp4,Sapo,Sinalizador10,129,30.0,4.3,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Sapo_Sinalizador10-2.mp4,Sapo,Sinalizador10,111,30.0,3.7,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Sapo_Sinalizador10-3.mp4,Sapo,Sinalizador10,105,30.0,3.5,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Sapo_Sinalizador10-4.mp4,Sapo,Sinalizador10,108,30.0,3.6,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Sapo_Sinalizador10-5.mp4,Sapo,Sinalizador10,123,30.0,4.1,1920,1080,1.0,OK,minds-libras/Sapo_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Vacina_Sinalizador02-1.mp4,Vacina,Sinalizador02,138,30.0,4.6,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Vacina_Sinalizador02-2.mp4,Vacina,Sinalizador02,129,30.0,4.3,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Vacina_Sinalizador02-3.mp4,Vacina,Sinalizador02,180,30.0,6.0,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Vacina_Sinalizador02-4.mp4,Vacina,Sinalizador02,150,30.0,5.0,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Vacina_Sinalizador02-5.mp4,Vacina,Sinalizador02,183,30.0,6.1,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Vacina_Sinalizador10-1.mp4,Vacina,Sinalizador10,99,30.0,3.3,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Vacina_Sinalizador10-2.mp4,Vacina,Sinalizador10,107,30.0,3.5667,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Vacina_Sinalizador10-3.mp4,Vacina,Sinalizador10,90,30.0,3.0,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Vacina_Sinalizador10-4.mp4,Vacina,Sinalizador10,90,30.0,3.0,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Vacina_Sinalizador10-5.mp4,Vacina,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/Vacina_Sinalizador10-5.npy,minds-libras__Sinalizador10
+minds-libras,Vontade_Sinalizador02-1.mp4,Vontade,Sinalizador02,132,30.0,4.4,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador02-1.npy,minds-libras__Sinalizador02
+minds-libras,Vontade_Sinalizador02-2.mp4,Vontade,Sinalizador02,143,30.0,4.7667,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador02-2.npy,minds-libras__Sinalizador02
+minds-libras,Vontade_Sinalizador02-3.mp4,Vontade,Sinalizador02,150,30.0,5.0,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador02-3.npy,minds-libras__Sinalizador02
+minds-libras,Vontade_Sinalizador02-4.mp4,Vontade,Sinalizador02,200,30.0,6.6667,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador02-4.npy,minds-libras__Sinalizador02
+minds-libras,Vontade_Sinalizador02-5.mp4,Vontade,Sinalizador02,165,30.0,5.5,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador02-5.npy,minds-libras__Sinalizador02
+minds-libras,Vontade_Sinalizador10-1.mp4,Vontade,Sinalizador10,90,30.0,3.0,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador10-1.npy,minds-libras__Sinalizador10
+minds-libras,Vontade_Sinalizador10-2.mp4,Vontade,Sinalizador10,93,30.0,3.1,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador10-2.npy,minds-libras__Sinalizador10
+minds-libras,Vontade_Sinalizador10-3.mp4,Vontade,Sinalizador10,104,30.0,3.4667,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador10-3.npy,minds-libras__Sinalizador10
+minds-libras,Vontade_Sinalizador10-4.mp4,Vontade,Sinalizador10,99,30.0,3.3,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador10-4.npy,minds-libras__Sinalizador10
+minds-libras,Vontade_Sinalizador10-5.mp4,Vontade,Sinalizador10,102,30.0,3.4,1920,1080,1.0,OK,minds-libras/Vontade_Sinalizador10-5.npy,minds-libras__Sinalizador10
+v-librasil,Pêssego_Articulador1.mp4,Pêssego,Articulador1,377,60.0,6.2833,1920,1080,1.0,OK,v-librasil/Pêssego_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Azul_Articulador1.mp4,Azul,Articulador1,116,29.97,3.8705,1920,1080,1.0,OK,v-librasil/Azul_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Apito_Articulador1.mp4,Apito,Articulador1,352,60.0,5.8667,1920,1080,1.0,OK,v-librasil/Apito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Palmada_Articulador1.mp4,Palmada,Articulador1,213,60.0,3.55,1920,1080,1.0,OK,v-librasil/Palmada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Se gabar_Articulador1.mp4,Se gabar,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Se gabar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Interesse_Articulador1.mp4,Interesse,Articulador1,195,60.0,3.25,1920,1080,1.0,OK,v-librasil/Interesse_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Roda_Articulador1.mp4,Roda,Articulador1,285,60.0,4.75,1920,1080,1.0,OK,v-librasil/Roda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Alfinete_Articulador1.mp4,Alfinete,Articulador1,513,59.9401,8.5586,1920,1080,1.0,OK,v-librasil/Alfinete_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Baleia_Articulador1.mp4,Baleia,Articulador1,102,29.97,3.4034,1920,1080,1.0,OK,v-librasil/Baleia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Alarme_Articulador1.mp4,Alarme,Articulador1,214,29.97,7.1405,1920,1080,1.0,OK,v-librasil/Alarme_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sentar_Articulador1.mp4,Sentar,Articulador1,304,59.9401,5.0717,1280,720,1.0,OK,v-librasil/Sentar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Identificar_Articulador1.mp4,Identificar,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Identificar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,"Exceder (passar, ir além)_Articulador1.mp4","Exceder (passar, ir além)",Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,"v-librasil/Exceder (passar, ir além)_Articulador1.npy",v-librasil__Articulador1
+v-librasil,Balanço_Articulador1.mp4,Balanço,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Balanço_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Animado_Articulador1.mp4,Animado,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Animado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Veado_Articulador1.mp4,Veado,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Veado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Esforço_Articulador1.mp4,Esforço,Articulador1,297,60.0,4.95,1920,1080,1.0,OK,v-librasil/Esforço_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Imaturo_Articulador1.mp4,Imaturo,Articulador1,201,29.97,6.7067,1920,1080,1.0,OK,v-librasil/Imaturo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nuvem de chuva_Articulador1.mp4,Nuvem de chuva,Articulador1,461,60.0,7.6833,1920,1080,1.0,OK,v-librasil/Nuvem de chuva_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Garrafa_Articulador1.mp4,Garrafa,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Garrafa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Filme_Articulador1.mp4,Filme,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Filme_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sortudo_Articulador1.mp4,Sortudo,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Sortudo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Demitir_Articulador1.mp4,Demitir,Articulador1,118,29.97,3.9373,1920,1080,1.0,OK,v-librasil/Demitir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Alimentação_Articulador1.mp4,Alimentação,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Alimentação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Colocar_Articulador1.mp4,Colocar,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Colocar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vender_Articulador1.mp4,Vender,Articulador1,319,59.9401,5.322,1280,720,1.0,OK,v-librasil/Vender_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Apaixonar-se_Articulador1.mp4,Apaixonar-se,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Apaixonar-se_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Máquina_Articulador1.mp4,Máquina,Articulador1,136,29.97,4.5379,1920,1080,1.0,OK,v-librasil/Máquina_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Compromisso marcado_Articulador1.mp4,Compromisso marcado,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Compromisso marcado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Semáforo_Articulador1.mp4,Semáforo,Articulador1,135,29.97,4.5045,1920,1080,1.0,OK,v-librasil/Semáforo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Voz_Articulador1.mp4,Voz,Articulador1,275,60.0,4.5833,1920,1080,1.0,OK,v-librasil/Voz_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra B_Articulador1.mp4,Letra B,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Letra B_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Parar_Articulador1.mp4,Parar,Articulador1,201,60.0,3.35,1920,1080,1.0,OK,v-librasil/Parar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Direto_Articulador1.mp4,Direto,Articulador1,126,29.97,4.2042,1920,1080,1.0,OK,v-librasil/Direto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aposto_Articulador1.mp4,Aposto,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Aposto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Demitido_Articulador1.mp4,Demitido,Articulador1,138,29.97,4.6046,1920,1080,1.0,OK,v-librasil/Demitido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Carteira de bolso_Articulador1.mp4,Carteira de bolso,Articulador1,345,60.0,5.75,1920,1080,1.0,OK,v-librasil/Carteira de bolso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Secretária_Articulador1.mp4,Secretária,Articulador1,344,59.9401,5.7391,1280,720,1.0,OK,v-librasil/Secretária_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Explicar_Articulador1.mp4,Explicar,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Explicar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Botão (broche)_Articulador1.mp4,Botão (broche),Articulador1,128,29.97,4.2709,1920,1080,1.0,OK,v-librasil/Botão (broche)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Motivar_Articulador1.mp4,Motivar,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Motivar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Música_Articulador1.mp4,Música,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Música_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Enterrar_Articulador1.mp4,Enterrar,Articulador1,204,29.97,6.8068,1920,1080,1.0,OK,v-librasil/Enterrar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Endereço_Articulador1.mp4,Endereço,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Endereço_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Freio_Articulador1.mp4,Freio,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Freio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cartão de Crédito_Articulador1.mp4,Cartão de Crédito,Articulador1,127,29.97,4.2376,1920,1080,1.0,OK,v-librasil/Cartão de Crédito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sarampo_Articulador1.mp4,Sarampo,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Sarampo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cavalo_Articulador1.mp4,Cavalo,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Cavalo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Barco_Articulador1.mp4,Barco,Articulador1,180,29.97,6.006,1920,1080,1.0,OK,v-librasil/Barco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Brilhar_Articulador1.mp4,Brilhar,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Brilhar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rainha_Articulador1.mp4,Rainha,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Rainha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Balão_Articulador1.mp4,Balão,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Balão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Perceber_Articulador1.mp4,Perceber,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Perceber_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Acontecer_Articulador1.mp4,Acontecer,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Acontecer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Engraçado_Articulador1.mp4,Engraçado,Articulador1,158,29.97,5.2719,1920,1080,1.0,OK,v-librasil/Engraçado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vapor_Articulador1.mp4,Vapor,Articulador1,373,60.0,6.2167,1920,1080,1.0,OK,v-librasil/Vapor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pulmões_Articulador1.mp4,Pulmões,Articulador1,173,29.97,5.7724,1920,1080,1.0,OK,v-librasil/Pulmões_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Menstruar_Articulador1.mp4,Menstruar,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Menstruar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Frio_Articulador1.mp4,Frio,Articulador1,185,29.97,6.1728,1920,1080,1.0,OK,v-librasil/Frio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pulo_Articulador1.mp4,Pulo,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Pulo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Acabar_Articulador1.mp4,Acabar,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Acabar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mudar_Articulador1.mp4,Mudar,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Mudar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Toda quinta-feira_Articulador1.mp4,Toda quinta-feira,Articulador1,373,59.9401,6.2229,1920,1080,1.0,OK,v-librasil/Toda quinta-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bolo_Articulador1.mp4,Bolo,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Bolo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Esfregar_Articulador1.mp4,Esfregar,Articulador1,492,60.0,8.2,1920,1080,1.0,OK,v-librasil/Esfregar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aplauso_Articulador1.mp4,Aplauso,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Aplauso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sair_Articulador1.mp4,Sair,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Sair_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Brigar (dar porrada)_Articulador1.mp4,Brigar (dar porrada),Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Brigar (dar porrada)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bateria_Articulador1.mp4,Bateria,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Bateria_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Equipamento_Articulador1.mp4,Equipamento,Articulador1,120,29.97,4.004,1920,1080,1.0,OK,v-librasil/Equipamento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Avó_Articulador1.mp4,Avó,Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Avó_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Acrescentar_Articulador1.mp4,Acrescentar,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Acrescentar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nariz escorrendo_Articulador1.mp4,Nariz escorrendo,Articulador1,237,60.0,3.95,1920,1080,1.0,OK,v-librasil/Nariz escorrendo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Animal mimado_Articulador1.mp4,Animal mimado,Articulador1,506,60.0,8.4333,1920,1080,1.0,OK,v-librasil/Animal mimado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Banho_Articulador1.mp4,Banho,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Banho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Enviando mensagem de texto_Articulador1.mp4,Enviando mensagem de texto,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Enviando mensagem de texto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cobertor_Articulador1.mp4,Cobertor,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Cobertor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cristo_Articulador1.mp4,Cristo,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Cristo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Imaginar_Articulador1.mp4,Imaginar,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Imaginar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Conseguindo_Articulador1.mp4,Conseguindo,Articulador1,219,60.0,3.65,1920,1080,1.0,OK,v-librasil/Conseguindo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vice-presidente_Articulador1.mp4,Vice-presidente,Articulador1,317,60.0,5.2833,1920,1080,1.0,OK,v-librasil/Vice-presidente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Interpretar_Articulador1.mp4,Interpretar,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Interpretar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Barra (haste)_Articulador1.mp4,Barra (haste),Articulador1,186,29.97,6.2062,1920,1080,1.0,OK,v-librasil/Barra (haste)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Muito tempo atrás_Articulador1.mp4,Muito tempo atrás,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Muito tempo atrás_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rodovia_Articulador1.mp4,Rodovia,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Rodovia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Curva_Articulador1.mp4,Curva,Articulador1,195,29.97,6.5065,1920,1080,1.0,OK,v-librasil/Curva_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desconectar_Articulador1.mp4,Desconectar,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Desconectar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Brinco_Articulador1.mp4,Brinco,Articulador1,272,60.0,4.5333,1920,1080,1.0,OK,v-librasil/Brinco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Espirrar_Articulador1.mp4,Espirrar,Articulador1,305,59.9401,5.0884,1280,720,1.0,OK,v-librasil/Espirrar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sobrancelha_Articulador1.mp4,Sobrancelha,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Sobrancelha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ereto_Articulador1.mp4,Ereto,Articulador1,343,59.9401,5.7224,1280,720,1.0,OK,v-librasil/Ereto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lançar_Articulador1.mp4,Lançar,Articulador1,245,60.0,4.0833,1920,1080,1.0,OK,v-librasil/Lançar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Superfície plana_Articulador1.mp4,Superfície plana,Articulador1,110,29.97,3.6703,1920,1080,1.0,OK,v-librasil/Superfície plana_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Deprimir_Articulador1.mp4,Deprimir,Articulador1,188,29.97,6.2729,1920,1080,1.0,OK,v-librasil/Deprimir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Instituição_Articulador1.mp4,Instituição,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Instituição_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Faca_Articulador1.mp4,Faca,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Faca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Química_Articulador1.mp4,Química,Articulador1,301,60.0,5.0167,1920,1080,1.0,OK,v-librasil/Química_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Criança_Articulador1.mp4,Criança,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Criança_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Descobrir_Articulador1.mp4,Descobrir,Articulador1,129,29.97,4.3043,1920,1080,1.0,OK,v-librasil/Descobrir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sarcasmo_Articulador1.mp4,Sarcasmo,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Sarcasmo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ação_Articulador1.mp4,Ação,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Ação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ficar com vergonha_Articulador1.mp4,Ficar com vergonha,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Ficar com vergonha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Que_Articulador1.mp4,Que,Articulador1,220,59.9401,3.6703,1920,1080,1.0,OK,v-librasil/Que_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Investir_Articulador1.mp4,Investir,Articulador1,311,60.0,5.1833,1920,1080,1.0,OK,v-librasil/Investir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Longo_Articulador1.mp4,Longo,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Longo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Álcool_Articulador1.mp4,Álcool,Articulador1,191,29.97,6.373,1920,1080,1.0,OK,v-librasil/Álcool_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Movimento_Articulador1.mp4,Movimento,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Movimento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Instituto_Articulador1.mp4,Instituto,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Instituto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Razão_Articulador1.mp4,Razão,Articulador1,233,60.0,3.8833,1920,1080,1.0,OK,v-librasil/Razão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Capítulo_Articulador1.mp4,Capítulo,Articulador1,178,29.97,5.9393,1920,1080,1.0,OK,v-librasil/Capítulo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jarro_Articulador1.mp4,Jarro,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Jarro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra X_Articulador1.mp4,Letra X,Articulador1,243,60.0,4.05,1920,1080,1.0,OK,v-librasil/Letra X_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aranha_Articulador1.mp4,Aranha,Articulador1,439,60.0,7.3167,1920,1080,1.0,OK,v-librasil/Aranha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bebê_Articulador1.mp4,Bebê,Articulador1,207,29.97,6.9069,1920,1080,1.0,OK,v-librasil/Bebê_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gramática_Articulador1.mp4,Gramática,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Gramática_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Capital_Articulador1.mp4,Capital,Articulador1,317,60.0,5.2833,1920,1080,1.0,OK,v-librasil/Capital_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Janela_Articulador1.mp4,Janela,Articulador1,257,60.0,4.2833,1920,1080,1.0,OK,v-librasil/Janela_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Facada_Articulador1.mp4,Facada,Articulador1,328,60.0,5.4667,1920,1080,1.0,OK,v-librasil/Facada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Até agora_Articulador1.mp4,Até agora,Articulador1,401,59.9401,6.69,1280,720,1.0,OK,v-librasil/Até agora_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cansado_Articulador1.mp4,Cansado,Articulador1,176,29.97,5.8725,1920,1080,1.0,OK,v-librasil/Cansado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nu_Articulador1.mp4,Nu,Articulador1,136,29.97,4.5379,1920,1080,1.0,OK,v-librasil/Nu_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comissão_Articulador1.mp4,Comissão,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Comissão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Reunião_Articulador1.mp4,Reunião,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Reunião_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Futuro_Articulador1.mp4,Futuro,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Futuro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Almofada_Articulador1.mp4,Almofada,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Almofada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nascer_Articulador1.mp4,Nascer,Articulador1,132,29.97,4.4044,1920,1080,1.0,OK,v-librasil/Nascer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Exato_Articulador1.mp4,Exato,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Exato_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tentado_Articulador1.mp4,Tentado,Articulador1,329,59.9401,5.4888,1920,1080,1.0,OK,v-librasil/Tentado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Visita_Articulador1.mp4,Visita,Articulador1,74,29.97,2.4691,1920,1080,1.0,OK,v-librasil/Visita_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ovelha_Articulador1.mp4,Ovelha,Articulador1,340,59.9401,5.6723,1280,720,1.0,OK,v-librasil/Ovelha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra Y_Articulador1.mp4,Letra Y,Articulador1,229,60.0,3.8167,1920,1080,1.0,OK,v-librasil/Letra Y_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Língua (idioma)_Articulador1.mp4,Língua (idioma),Articulador1,273,59.9401,4.5545,1920,1080,1.0,OK,v-librasil/Língua (idioma)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Flexível_Articulador1.mp4,Flexível,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Flexível_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Encaracolado_Articulador1.mp4,Encaracolado,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Encaracolado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Compaixão_Articulador1.mp4,Compaixão,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Compaixão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Enfermeira_Articulador1.mp4,Enfermeira,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Enfermeira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dirigir_Articulador1.mp4,Dirigir,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Dirigir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pássaro_Articulador1.mp4,Pássaro,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Pássaro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Encorajar_Articulador1.mp4,Encorajar,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Encorajar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fantasma_Articulador1.mp4,Fantasma,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Fantasma_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Roubar_Articulador1.mp4,Roubar,Articulador1,235,60.0,3.9167,1920,1080,1.0,OK,v-librasil/Roubar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Espelho_Articulador1.mp4,Espelho,Articulador1,137,29.97,4.5712,1920,1080,1.0,OK,v-librasil/Espelho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Imprimir_Articulador1.mp4,Imprimir,Articulador1,179,60.0,2.9833,1920,1080,1.0,OK,v-librasil/Imprimir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pôr o anel_Articulador1.mp4,Pôr o anel,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Pôr o anel_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Orientar_Articulador1.mp4,Orientar,Articulador1,227,60.0,3.7833,1920,1080,1.0,OK,v-librasil/Orientar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Esperto (inteligente)_Articulador1.mp4,Esperto (inteligente),Articulador1,186,29.97,6.2062,1920,1080,1.0,OK,v-librasil/Esperto (inteligente)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Regular_Articulador1.mp4,Regular,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Regular_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Firmeza_Articulador1.mp4,Firmeza,Articulador1,319,60.0,5.3167,1920,1080,1.0,OK,v-librasil/Firmeza_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Biblioteca_Articulador1.mp4,Biblioteca,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Biblioteca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Solteiro_Articulador1.mp4,Solteiro,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Solteiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fofoca_Articulador1.mp4,Fofoca,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Fofoca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Batida (ritmo)_Articulador1.mp4,Batida (ritmo),Articulador1,113,29.97,3.7704,1920,1080,1.0,OK,v-librasil/Batida (ritmo)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Amanhã_Articulador1.mp4,Amanhã,Articulador1,122,29.97,4.0707,1920,1080,1.0,OK,v-librasil/Amanhã_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Deixar_Articulador1.mp4,Deixar,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Deixar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tigre_Articulador1.mp4,Tigre,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Tigre_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nunca_Articulador1.mp4,Nunca,Articulador1,150,29.97,5.005,1920,1080,1.0,OK,v-librasil/Nunca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Angustiado_Articulador1.mp4,Angustiado,Articulador1,481,60.0,8.0167,1920,1080,1.0,OK,v-librasil/Angustiado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Espaguete_Articulador1.mp4,Espaguete,Articulador1,270,60.0,4.5,1920,1080,1.0,OK,v-librasil/Espaguete_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Necessário_Articulador1.mp4,Necessário,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Necessário_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cultura_Articulador1.mp4,Cultura,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Cultura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pintura_Articulador1.mp4,Pintura,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Pintura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Morango_Articulador1.mp4,Morango,Articulador1,325,60.0,5.4167,1920,1080,1.0,OK,v-librasil/Morango_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Barato_Articulador1.mp4,Barato,Articulador1,124,29.97,4.1375,1920,1080,1.0,OK,v-librasil/Barato_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Supervisionar_Articulador1.mp4,Supervisionar,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Supervisionar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gorila_Articulador1.mp4,Gorila,Articulador1,341,60.0,5.6833,1920,1080,1.0,OK,v-librasil/Gorila_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Máscara_Articulador1.mp4,Máscara,Articulador1,211,60.0,3.5167,1920,1080,1.0,OK,v-librasil/Máscara_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Resistente_Articulador1.mp4,Resistente,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Resistente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ao redor_Articulador1.mp4,Ao redor,Articulador1,428,60.0,7.1333,1920,1080,1.0,OK,v-librasil/Ao redor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Show_Articulador1.mp4,Show,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Show_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Prata_Articulador1.mp4,Prata,Articulador1,341,59.9401,5.689,1280,720,1.0,OK,v-librasil/Prata_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jantar (banquete)_Articulador1.mp4,Jantar (banquete),Articulador1,202,29.97,6.7401,1920,1080,1.0,OK,v-librasil/Jantar (banquete)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ajoelhar_Articulador1.mp4,Ajoelhar,Articulador1,158,29.97,5.2719,1920,1080,1.0,OK,v-librasil/Ajoelhar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Face (rosto)_Articulador1.mp4,Face (rosto),Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Face (rosto)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Macio_Articulador1.mp4,Macio,Articulador1,359,59.9401,5.9893,1280,720,1.0,OK,v-librasil/Macio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sexo_Articulador1.mp4,Sexo,Articulador1,338,59.9401,5.639,1280,720,1.0,OK,v-librasil/Sexo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cada_Articulador1.mp4,Cada,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Cada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Trabalho Social_Articulador1.mp4,Trabalho Social,Articulador1,376,59.9401,6.2729,1280,720,1.0,OK,v-librasil/Trabalho Social_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Meia-noite_Articulador1.mp4,Meia-noite,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Meia-noite_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Experiência_Articulador1.mp4,Experiência,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Experiência_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Piedoso_Articulador1.mp4,Piedoso,Articulador1,197,29.97,6.5732,1920,1080,1.0,OK,v-librasil/Piedoso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chá_Articulador1.mp4,Chá,Articulador1,339,60.0,5.65,1920,1080,1.0,OK,v-librasil/Chá_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cama_Articulador1.mp4,Cama,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Cama_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Psicologia_Articulador1.mp4,Psicologia,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Psicologia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tocar o coração_Articulador1.mp4,Tocar o coração,Articulador1,191,29.97,6.373,1920,1080,1.0,OK,v-librasil/Tocar o coração_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Poder_Articulador1.mp4,Poder,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Poder_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Atrás_Articulador1.mp4,Atrás,Articulador1,261,60.0,4.35,1920,1080,1.0,OK,v-librasil/Atrás_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pregar a palavra_Articulador1.mp4,Pregar a palavra,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Pregar a palavra_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vinho_Articulador1.mp4,Vinho,Articulador1,357,60.0,5.95,1920,1080,1.0,OK,v-librasil/Vinho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Basquetebol_Articulador1.mp4,Basquetebol,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Basquetebol_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Artigo_Articulador1.mp4,Artigo,Articulador1,199,29.97,6.64,1920,1080,1.0,OK,v-librasil/Artigo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Federal_Articulador1.mp4,Federal,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Federal_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Avião_Articulador1.mp4,Avião,Articulador1,184,29.97,6.1395,1920,1080,1.0,OK,v-librasil/Avião_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Raspar_Articulador1.mp4,Raspar,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Raspar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Assumir_Articulador1.mp4,Assumir,Articulador1,429,59.9401,7.1572,1920,1080,1.0,OK,v-librasil/Assumir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Maconha_Articulador1.mp4,Maconha,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Maconha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comportamento (conduta)_Articulador1.mp4,Comportamento (conduta),Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Comportamento (conduta)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Agitar_Articulador1.mp4,Agitar,Articulador1,312,60.0,5.2,1920,1080,1.0,OK,v-librasil/Agitar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lagarta_Articulador1.mp4,Lagarta,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Lagarta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escravo_Articulador1.mp4,Escravo,Articulador1,327,59.9401,5.4554,1280,720,1.0,OK,v-librasil/Escravo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Creme dental_Articulador1.mp4,Creme dental,Articulador1,384,59.9401,6.4064,1920,1080,1.0,OK,v-librasil/Creme dental_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Morar junto_Articulador1.mp4,Morar junto,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Morar junto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cruel_Articulador1.mp4,Cruel,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Cruel_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dólar_Articulador1.mp4,Dólar,Articulador1,184,29.97,6.1395,1920,1080,1.0,OK,v-librasil/Dólar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Retardado Mental_Articulador1.mp4,Retardado Mental,Articulador1,245,60.0,4.0833,1920,1080,1.0,OK,v-librasil/Retardado Mental_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Portanto_Articulador1.mp4,Portanto,Articulador1,324,59.9401,5.4054,1920,1080,1.0,OK,v-librasil/Portanto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Triste_Articulador1.mp4,Triste,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Triste_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tarde_Articulador1.mp4,Tarde,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Tarde_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Travesseiro_Articulador1.mp4,Travesseiro,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Travesseiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Milhão_Articulador1.mp4,Milhão,Articulador1,216,29.97,7.2072,1920,1080,1.0,OK,v-librasil/Milhão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Abrir a janela_Articulador1.mp4,Abrir a janela,Articulador1,195,29.97,6.5065,1920,1080,1.0,OK,v-librasil/Abrir a janela_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vamos_Articulador1.mp4,Vamos,Articulador1,135,29.97,4.5045,1920,1080,1.0,OK,v-librasil/Vamos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jogar basquetebol_Articulador1.mp4,Jogar basquetebol,Articulador1,127,59.9401,2.1188,1920,1080,1.0,OK,v-librasil/Jogar basquetebol_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Espera_Articulador1.mp4,Espera,Articulador1,127,29.97,4.2376,1920,1080,1.0,OK,v-librasil/Espera_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pessoa doente_Articulador1.mp4,Pessoa doente,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Pessoa doente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nomear_Articulador1.mp4,Nomear,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Nomear_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Predizer_Articulador1.mp4,Predizer,Articulador1,307,59.9401,5.1218,1280,720,1.0,OK,v-librasil/Predizer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bota_Articulador1.mp4,Bota,Articulador1,329,59.9401,5.4888,1280,720,1.0,OK,v-librasil/Bota_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cabelo_Articulador1.mp4,Cabelo,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Cabelo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Todo Sábado_Articulador1.mp4,Todo Sábado,Articulador1,335,60.0,5.5833,1920,1080,1.0,OK,v-librasil/Todo Sábado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Loiro_Articulador1.mp4,Loiro,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Loiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Centro_Articulador1.mp4,Centro,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Centro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Poderoso_Articulador1.mp4,Poderoso,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Poderoso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sobre_Articulador1.mp4,Sobre,Articulador1,223,60.0,3.7167,1920,1080,1.0,OK,v-librasil/Sobre_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Constituição_Articulador1.mp4,Constituição,Articulador1,390,60.0,6.5,1920,1080,1.0,OK,v-librasil/Constituição_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra I_Articulador1.mp4,Letra I,Articulador1,200,29.97,6.6733,1920,1080,1.0,OK,v-librasil/Letra I_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tradição_Articulador1.mp4,Tradição,Articulador1,331,59.9401,5.5222,1920,1080,1.0,OK,v-librasil/Tradição_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Temperatura_Articulador1.mp4,Temperatura,Articulador1,273,60.0,4.55,1920,1080,1.0,OK,v-librasil/Temperatura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Olho_Articulador1.mp4,Olho,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Olho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Idoso_Articulador1.mp4,Idoso,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Idoso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gravata (borboleta)_Articulador1.mp4,Gravata (borboleta),Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Gravata (borboleta)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Suficiente_Articulador1.mp4,Suficiente,Articulador1,121,29.97,4.0374,1920,1080,1.0,OK,v-librasil/Suficiente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Encerrar_Articulador1.mp4,Encerrar,Articulador1,261,60.0,4.35,1920,1080,1.0,OK,v-librasil/Encerrar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Porta Corrediça_Articulador1.mp4,Porta Corrediça,Articulador1,440,59.9401,7.3407,1280,720,1.0,OK,v-librasil/Porta Corrediça_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Trazer_Articulador1.mp4,Trazer,Articulador1,184,29.97,6.1395,1920,1080,1.0,OK,v-librasil/Trazer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Altura_Articulador1.mp4,Altura,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Altura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Juiz_Articulador1.mp4,Juiz,Articulador1,195,29.97,6.5065,1920,1080,1.0,OK,v-librasil/Juiz_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Namorar_Articulador1.mp4,Namorar,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Namorar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Adaptar_Articulador1.mp4,Adaptar,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Adaptar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,À noite toda_Articulador1.mp4,À noite toda,Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/À noite toda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Se afaste_Articulador1.mp4,Se afaste,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Se afaste_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Objetivo_Articulador1.mp4,Objetivo,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Objetivo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gostar_Articulador1.mp4,Gostar,Articulador1,185,29.97,6.1728,1920,1080,1.0,OK,v-librasil/Gostar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Trem_Articulador1.mp4,Trem,Articulador1,296,59.9401,4.9383,1920,1080,1.0,OK,v-librasil/Trem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Motor_Articulador1.mp4,Motor,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Motor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Separado_Articulador1.mp4,Separado,Articulador1,252,60.0,4.2,1920,1080,1.0,OK,v-librasil/Separado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Expor_Articulador1.mp4,Expor,Articulador1,270,60.0,4.5,1920,1080,1.0,OK,v-librasil/Expor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Enviar mensagem de texto_Articulador1.mp4,Enviar mensagem de texto,Articulador1,399,60.0,6.65,1920,1080,1.0,OK,v-librasil/Enviar mensagem de texto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pior_Articulador1.mp4,Pior,Articulador1,131,29.97,4.371,1920,1080,1.0,OK,v-librasil/Pior_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Secretário_Articulador1.mp4,Secretário,Articulador1,334,59.9401,5.5722,1280,720,1.0,OK,v-librasil/Secretário_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Molhado_Articulador1.mp4,Molhado,Articulador1,393,59.9401,6.5566,1280,720,1.0,OK,v-librasil/Molhado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Organização_Articulador1.mp4,Organização,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Organização_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bomba_Articulador1.mp4,Bomba,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Bomba_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fraco_Articulador1.mp4,Fraco,Articulador1,86,29.97,2.8695,1920,1080,1.0,OK,v-librasil/Fraco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Casa_Articulador1.mp4,Casa,Articulador1,196,29.97,6.5399,1920,1080,1.0,OK,v-librasil/Casa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pequeno_Articulador1.mp4,Pequeno,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Pequeno_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Guitarra_Articulador1.mp4,Guitarra,Articulador1,207,29.97,6.9069,1920,1080,1.0,OK,v-librasil/Guitarra_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vela_Articulador1.mp4,Vela,Articulador1,184,29.97,6.1395,1920,1080,1.0,OK,v-librasil/Vela_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Todo dia_Articulador1.mp4,Todo dia,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Todo dia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Diversão_Articulador1.mp4,Diversão,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Diversão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tintura_Articulador1.mp4,Tintura,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Tintura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Minuto_Articulador1.mp4,Minuto,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Minuto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Torneio_Articulador1.mp4,Torneio,Articulador1,245,60.0,4.0833,1920,1080,1.0,OK,v-librasil/Torneio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sopa_Articulador1.mp4,Sopa,Articulador1,331,60.0,5.5167,1920,1080,1.0,OK,v-librasil/Sopa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Correspondente_Articulador1.mp4,Correspondente,Articulador1,125,29.97,4.1708,1920,1080,1.0,OK,v-librasil/Correspondente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fazenda_Articulador1.mp4,Fazenda,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Fazenda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cadeira de Balanço_Articulador1.mp4,Cadeira de Balanço,Articulador1,240,29.97,8.008,1920,1080,1.0,OK,v-librasil/Cadeira de Balanço_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fonte de água_Articulador1.mp4,Fonte de água,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Fonte de água_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mãe_Articulador1.mp4,Mãe,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Mãe_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Metal_Articulador1.mp4,Metal,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Metal_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dividir_Articulador1.mp4,Dividir,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Dividir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Abrir a porta_Articulador1.mp4,Abrir a porta,Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Abrir a porta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bicicleta_Articulador1.mp4,Bicicleta,Articulador1,180,29.97,6.006,1920,1080,1.0,OK,v-librasil/Bicicleta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sexta-feira_Articulador1.mp4,Sexta-feira,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Sexta-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra K_Articulador1.mp4,Letra K,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Letra K_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Período de tempo_Articulador1.mp4,Período de tempo,Articulador1,311,59.9401,5.1885,1920,1080,1.0,OK,v-librasil/Período de tempo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Causa_Articulador1.mp4,Causa,Articulador1,137,29.97,4.5712,1920,1080,1.0,OK,v-librasil/Causa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Hospital_Articulador1.mp4,Hospital,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Hospital_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ambos_Articulador1.mp4,Ambos,Articulador1,171,29.97,5.7057,1920,1080,1.0,OK,v-librasil/Ambos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Identificar documento_Articulador1.mp4,Identificar documento,Articulador1,330,60.0,5.5,1920,1080,1.0,OK,v-librasil/Identificar documento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chapéu_Articulador1.mp4,Chapéu,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Chapéu_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Voto_Articulador1.mp4,Voto,Articulador1,247,60.0,4.1167,1920,1080,1.0,OK,v-librasil/Voto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bagunçado_Articulador1.mp4,Bagunçado,Articulador1,435,60.0,7.25,1920,1080,1.0,OK,v-librasil/Bagunçado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sério_Articulador1.mp4,Sério,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Sério_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Menor_Articulador1.mp4,Menor,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Menor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Adquirir_Articulador1.mp4,Adquirir,Articulador1,188,60.0,3.1333,1920,1080,1.0,OK,v-librasil/Adquirir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vergonha_Articulador1.mp4,Vergonha,Articulador1,401,59.9401,6.69,1280,720,1.0,OK,v-librasil/Vergonha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ideia_Articulador1.mp4,Ideia,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Ideia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Devemos_Articulador1.mp4,Devemos,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Devemos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Abacaxi_Articulador1.mp4,Abacaxi,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Abacaxi_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comparar_Articulador1.mp4,Comparar,Articulador1,391,59.9401,6.5232,1280,720,1.0,OK,v-librasil/Comparar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Misturar_Articulador1.mp4,Misturar,Articulador1,196,29.97,6.5399,1920,1080,1.0,OK,v-librasil/Misturar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bermuda_Articulador1.mp4,Bermuda,Articulador1,405,59.9401,6.7568,1280,720,1.0,OK,v-librasil/Bermuda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Em vez de_Articulador1.mp4,Em vez de,Articulador1,327,59.9401,5.4554,1920,1080,1.0,OK,v-librasil/Em vez de_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gato_Articulador1.mp4,Gato,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Gato_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Observar_Articulador1.mp4,Observar,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Observar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Teste_Articulador1.mp4,Teste,Articulador1,324,59.9401,5.4054,1920,1080,1.0,OK,v-librasil/Teste_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Perfume_Articulador1.mp4,Perfume,Articulador1,134,29.97,4.4711,1920,1080,1.0,OK,v-librasil/Perfume_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Topo_Articulador1.mp4,Topo,Articulador1,336,59.9401,5.6056,1920,1080,1.0,OK,v-librasil/Topo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sistema_Articulador1.mp4,Sistema,Articulador1,344,59.9401,5.7391,1920,1080,1.0,OK,v-librasil/Sistema_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Medicamento_Articulador1.mp4,Medicamento,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Medicamento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Osso_Articulador1.mp4,Osso,Articulador1,414,59.9401,6.9069,1280,720,1.0,OK,v-librasil/Osso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Princesa_Articulador1.mp4,Princesa,Articulador1,224,29.97,7.4741,1920,1080,1.0,OK,v-librasil/Princesa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mala de Viagem_Articulador1.mp4,Mala de Viagem,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Mala de Viagem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Carro_Articulador1.mp4,Carro,Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Carro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tomar notas_Articulador1.mp4,Tomar notas,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Tomar notas_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Meio_Articulador1.mp4,Meio,Articulador1,127,29.97,4.2376,1920,1080,1.0,OK,v-librasil/Meio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Período_Articulador1.mp4,Período,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Período_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mesma idade_Articulador1.mp4,Mesma idade,Articulador1,301,60.0,5.0167,1920,1080,1.0,OK,v-librasil/Mesma idade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Microfone_Articulador1.mp4,Microfone,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Microfone_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Admitir_Articulador1.mp4,Admitir,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Admitir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Expressão facial_Articulador1.mp4,Expressão facial,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Expressão facial_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Teimoso_Articulador1.mp4,Teimoso,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Teimoso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Seguir_Articulador1.mp4,Seguir,Articulador1,225,60.0,3.75,1920,1080,1.0,OK,v-librasil/Seguir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Conversar consigo mesmo_Articulador1.mp4,Conversar consigo mesmo,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Conversar consigo mesmo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Emprego (trabalho)_Articulador1.mp4,Emprego (trabalho),Articulador1,205,29.97,6.8402,1920,1080,1.0,OK,v-librasil/Emprego (trabalho)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Salada_Articulador1.mp4,Salada,Articulador1,105,29.97,3.5035,1920,1080,1.0,OK,v-librasil/Salada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escorregadio_Articulador1.mp4,Escorregadio,Articulador1,366,59.9401,6.1061,1280,720,1.0,OK,v-librasil/Escorregadio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Homem_Articulador1.mp4,Homem,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Homem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Clima_Articulador1.mp4,Clima,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Clima_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Delicioso_Articulador1.mp4,Delicioso,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Delicioso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Melância_Articulador1.mp4,Melância,Articulador1,417,60.0,6.95,1920,1080,1.0,OK,v-librasil/Melância_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quinta-feira_Articulador1.mp4,Quinta-feira,Articulador1,331,59.9401,5.5222,1920,1080,1.0,OK,v-librasil/Quinta-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Preguiçoso_Articulador1.mp4,Preguiçoso,Articulador1,208,29.97,6.9403,1920,1080,1.0,OK,v-librasil/Preguiçoso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Entrar_Articulador1.mp4,Entrar,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Entrar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quebrar_Articulador1.mp4,Quebrar,Articulador1,125,29.97,4.1708,1920,1080,1.0,OK,v-librasil/Quebrar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Banana_Articulador1.mp4,Banana,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Banana_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Derramar_Articulador1.mp4,Derramar,Articulador1,136,29.97,4.5379,1920,1080,1.0,OK,v-librasil/Derramar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dar_Articulador1.mp4,Dar,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Dar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Enfatizar_Articulador1.mp4,Enfatizar,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Enfatizar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Papel_Articulador1.mp4,Papel,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Papel_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Inocente_Articulador1.mp4,Inocente,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Inocente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Respirar_Articulador1.mp4,Respirar,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Respirar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Toda semana_Articulador1.mp4,Toda semana,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Toda semana_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Econômico_Articulador1.mp4,Econômico,Articulador1,173,29.97,5.7724,1920,1080,1.0,OK,v-librasil/Econômico_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quadrado_Articulador1.mp4,Quadrado,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Quadrado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Paixão_Articulador1.mp4,Paixão,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Paixão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bebida_Articulador1.mp4,Bebida,Articulador1,205,29.97,6.8402,1920,1080,1.0,OK,v-librasil/Bebida_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chance_Articulador1.mp4,Chance,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Chance_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lavar prato_Articulador1.mp4,Lavar prato,Articulador1,389,60.0,6.4833,1920,1080,1.0,OK,v-librasil/Lavar prato_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Descuidado (irresponsável)_Articulador1.mp4,Descuidado (irresponsável),Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Descuidado (irresponsável)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Responsabilidade_Articulador1.mp4,Responsabilidade,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Responsabilidade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Manter (guardar)_Articulador1.mp4,Manter (guardar),Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Manter (guardar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comprar_Articulador1.mp4,Comprar,Articulador1,288,60.0,4.8,1920,1080,1.0,OK,v-librasil/Comprar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Igreja_Articulador1.mp4,Igreja,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Igreja_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra U_Articulador1.mp4,Letra U,Articulador1,220,60.0,3.6667,1920,1080,1.0,OK,v-librasil/Letra U_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Veia_Articulador1.mp4,Veia,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Veia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,À tarde toda_Articulador1.mp4,À tarde toda,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/À tarde toda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Morrer (falecer)_Articulador1.mp4,Morrer (falecer),Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Morrer (falecer)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Raposa_Articulador1.mp4,Raposa,Articulador1,171,29.97,5.7057,1920,1080,1.0,OK,v-librasil/Raposa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Arma de fogo_Articulador1.mp4,Arma de fogo,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Arma de fogo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Família_Articulador1.mp4,Família,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Família_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pessoa_Articulador1.mp4,Pessoa,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Pessoa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Melhor amigo_Articulador1.mp4,Melhor amigo,Articulador1,199,29.97,6.64,1920,1080,1.0,OK,v-librasil/Melhor amigo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ir pra casa_Articulador1.mp4,Ir pra casa,Articulador1,289,60.0,4.8167,1920,1080,1.0,OK,v-librasil/Ir pra casa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cancelar_Articulador1.mp4,Cancelar,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Cancelar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nativo_Articulador1.mp4,Nativo,Articulador1,112,29.97,3.7371,1920,1080,1.0,OK,v-librasil/Nativo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pedir_Articulador1.mp4,Pedir,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Pedir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nariz_Articulador1.mp4,Nariz,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Nariz_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cerveja_Articulador1.mp4,Cerveja,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Cerveja_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Falhar_Articulador1.mp4,Falhar,Articulador1,335,60.0,5.5833,1920,1080,1.0,OK,v-librasil/Falhar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sugerir_Articulador1.mp4,Sugerir,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Sugerir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Terminar_Articulador1.mp4,Terminar,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Terminar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tamanho_Articulador1.mp4,Tamanho,Articulador1,158,29.97,5.2719,1920,1080,1.0,OK,v-librasil/Tamanho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estudo_Articulador1.mp4,Estudo,Articulador1,295,59.9401,4.9216,1920,1080,1.0,OK,v-librasil/Estudo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Agradável_Articulador1.mp4,Agradável,Articulador1,171,29.97,5.7057,1920,1080,1.0,OK,v-librasil/Agradável_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Obscuro_Articulador1.mp4,Obscuro,Articulador1,128,29.97,4.2709,1920,1080,1.0,OK,v-librasil/Obscuro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cabeça_Articulador1.mp4,Cabeça,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Cabeça_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cheiro_Articulador1.mp4,Cheiro,Articulador1,322,59.9401,5.372,1280,720,1.0,OK,v-librasil/Cheiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,De cabeça baixa_Articulador1.mp4,De cabeça baixa,Articulador1,339,60.0,5.65,1920,1080,1.0,OK,v-librasil/De cabeça baixa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rigoroso_Articulador1.mp4,Rigoroso,Articulador1,291,60.0,4.85,1920,1080,1.0,OK,v-librasil/Rigoroso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Seco (árido)_Articulador1.mp4,Seco (árido),Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Seco (árido)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Natal_Articulador1.mp4,Natal,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Natal_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ontem_Articulador1.mp4,Ontem,Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Ontem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Coco_Articulador1.mp4,Coco,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Coco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Urso_Articulador1.mp4,Urso,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Urso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chocolate_Articulador1.mp4,Chocolate,Articulador1,197,29.97,6.5732,1920,1080,1.0,OK,v-librasil/Chocolate_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Marrom_Articulador1.mp4,Marrom,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Marrom_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Coroa_Articulador1.mp4,Coroa,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Coroa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Livro_Articulador1.mp4,Livro,Articulador1,313,60.0,5.2167,1920,1080,1.0,OK,v-librasil/Livro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra E_Articulador1.mp4,Letra E,Articulador1,95,29.97,3.1698,1920,1080,1.0,OK,v-librasil/Letra E_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quer_Articulador1.mp4,Quer,Articulador1,229,60.0,3.8167,1920,1080,1.0,OK,v-librasil/Quer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Urgente_Articulador1.mp4,Urgente,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Urgente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rir (gargalhar)_Articulador1.mp4,Rir (gargalhar),Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Rir (gargalhar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Profundo_Articulador1.mp4,Profundo,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Profundo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tosse_Articulador1.mp4,Tosse,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Tosse_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Por favor_Articulador1.mp4,Por favor,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Por favor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Canguru_Articulador1.mp4,Canguru,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Canguru_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Inferno_Articulador1.mp4,Inferno,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Inferno_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Suave_Articulador1.mp4,Suave,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Suave_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Certificar (atestar)_Articulador1.mp4,Certificar (atestar),Articulador1,178,29.97,5.9393,1920,1080,1.0,OK,v-librasil/Certificar (atestar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Câmera_Articulador1.mp4,Câmera,Articulador1,188,29.97,6.2729,1920,1080,1.0,OK,v-librasil/Câmera_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tonto (confuso)_Articulador1.mp4,Tonto (confuso),Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Tonto (confuso)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Parecer_Articulador1.mp4,Parecer,Articulador1,293,59.9401,4.8882,1280,720,1.0,OK,v-librasil/Parecer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Maioria_Articulador1.mp4,Maioria,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Maioria_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pedir algo emprestado_Articulador1.mp4,Pedir algo emprestado,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Pedir algo emprestado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Energia_Articulador1.mp4,Energia,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Energia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cintura_Articulador1.mp4,Cintura,Articulador1,106,29.97,3.5369,1920,1080,1.0,OK,v-librasil/Cintura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mais ou menos_Articulador1.mp4,Mais ou menos,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Mais ou menos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Corado_Articulador1.mp4,Corado,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Corado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Açúcar_Articulador1.mp4,Açúcar,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Açúcar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Elétrico_Articulador1.mp4,Elétrico,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Elétrico_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sempre_Articulador1.mp4,Sempre,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Sempre_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Corte com tesoura_Articulador1.mp4,Corte com tesoura,Articulador1,303,60.0,5.05,1920,1080,1.0,OK,v-librasil/Corte com tesoura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Abóbora_Articulador1.mp4,Abóbora,Articulador1,356,60.0,5.9333,1920,1080,1.0,OK,v-librasil/Abóbora_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Volêi_Articulador1.mp4,Volêi,Articulador1,275,60.0,4.5833,1920,1080,1.0,OK,v-librasil/Volêi_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Avô_Articulador1.mp4,Avô,Articulador1,210,29.97,7.007,1920,1080,1.0,OK,v-librasil/Avô_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Toda segunda-feira_Articulador1.mp4,Toda segunda-feira,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Toda segunda-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Agir (fazer)_Articulador1.mp4,Agir (fazer),Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Agir (fazer)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Congelar_Articulador1.mp4,Congelar,Articulador1,359,60.0,5.9833,1920,1080,1.0,OK,v-librasil/Congelar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Linha_Articulador1.mp4,Linha,Articulador1,207,29.97,6.9069,1920,1080,1.0,OK,v-librasil/Linha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comunicar_Articulador1.mp4,Comunicar,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Comunicar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Documento_Articulador1.mp4,Documento,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Documento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Continuar_Articulador1.mp4,Continuar,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Continuar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Começar_Articulador1.mp4,Começar,Articulador1,315,60.0,5.25,1920,1080,1.0,OK,v-librasil/Começar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chave de fenda_Articulador1.mp4,Chave de fenda,Articulador1,563,60.0,9.3833,1920,1080,1.0,OK,v-librasil/Chave de fenda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Campeão_Articulador1.mp4,Campeão,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Campeão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Contagem_Articulador1.mp4,Contagem,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Contagem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Governo_Articulador1.mp4,Governo,Articulador1,158,29.97,5.2719,1920,1080,1.0,OK,v-librasil/Governo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quando_Articulador1.mp4,Quando,Articulador1,243,60.0,4.05,1920,1080,1.0,OK,v-librasil/Quando_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Obrigação_Articulador1.mp4,Obrigação,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Obrigação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Decorar (ornamentar)_Articulador1.mp4,Decorar (ornamentar),Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Decorar (ornamentar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Suspeito_Articulador1.mp4,Suspeito,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Suspeito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Árvore_Articulador1.mp4,Árvore,Articulador1,359,60.0,5.9833,1920,1080,1.0,OK,v-librasil/Árvore_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pronto_Articulador1.mp4,Pronto,Articulador1,138,29.97,4.6046,1920,1080,1.0,OK,v-librasil/Pronto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Montanha_Articulador1.mp4,Montanha,Articulador1,198,29.97,6.6066,1920,1080,1.0,OK,v-librasil/Montanha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Toque_Articulador1.mp4,Toque,Articulador1,209,59.9401,3.4868,1920,1080,1.0,OK,v-librasil/Toque_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Careca_Articulador1.mp4,Careca,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Careca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Segunda vez_Articulador1.mp4,Segunda vez,Articulador1,229,60.0,3.8167,1920,1080,1.0,OK,v-librasil/Segunda vez_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Prédio_Articulador1.mp4,Prédio,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Prédio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Adiar_Articulador1.mp4,Adiar,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Adiar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Palestra_Articulador1.mp4,Palestra,Articulador1,305,60.0,5.0833,1920,1080,1.0,OK,v-librasil/Palestra_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Luz do sol_Articulador1.mp4,Luz do sol,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Luz do sol_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mau cheiro_Articulador1.mp4,Mau cheiro,Articulador1,217,60.0,3.6167,1920,1080,1.0,OK,v-librasil/Mau cheiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ciclo_Articulador1.mp4,Ciclo,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Ciclo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Policial_Articulador1.mp4,Policial,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Policial_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Leste_Articulador1.mp4,Leste,Articulador1,169,60.0,2.8167,1920,1080,1.0,OK,v-librasil/Leste_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ir_Articulador1.mp4,Ir,Articulador1,119,29.97,3.9706,1920,1080,1.0,OK,v-librasil/Ir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Destruir_Articulador1.mp4,Destruir,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Destruir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chuveiro_Articulador1.mp4,Chuveiro,Articulador1,340,59.9401,5.6723,1280,720,1.0,OK,v-librasil/Chuveiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Casamento_Articulador1.mp4,Casamento,Articulador1,336,60.0,5.6,1920,1080,1.0,OK,v-librasil/Casamento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Páscoa_Articulador1.mp4,Páscoa,Articulador1,261,60.0,4.35,1920,1080,1.0,OK,v-librasil/Páscoa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Use língua de sinais_Articulador1.mp4,Use língua de sinais,Articulador1,396,59.9401,6.6066,1280,720,1.0,OK,v-librasil/Use língua de sinais_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Doce_Articulador1.mp4,Doce,Articulador1,135,29.97,4.5045,1920,1080,1.0,OK,v-librasil/Doce_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cair_Articulador1.mp4,Cair,Articulador1,185,29.97,6.1728,1920,1080,1.0,OK,v-librasil/Cair_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Não_Articulador1.mp4,Não,Articulador1,120,29.97,4.004,1920,1080,1.0,OK,v-librasil/Não_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Prática_Articulador1.mp4,Prática,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Prática_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Imoral_Articulador1.mp4,Imoral,Articulador1,205,60.0,3.4167,1920,1080,1.0,OK,v-librasil/Imoral_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Contato_Articulador1.mp4,Contato,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Contato_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Passo_Articulador1.mp4,Passo,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Passo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Armazenado_Articulador1.mp4,Armazenado,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Armazenado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Apagar o quadro_Articulador1.mp4,Apagar o quadro,Articulador1,392,60.0,6.5333,1920,1080,1.0,OK,v-librasil/Apagar o quadro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Honesto_Articulador1.mp4,Honesto,Articulador1,323,60.0,5.3833,1920,1080,1.0,OK,v-librasil/Honesto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cebola_Articulador1.mp4,Cebola,Articulador1,209,29.97,6.9736,1920,1080,1.0,OK,v-librasil/Cebola_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Toda terça-feira_Articulador1.mp4,Toda terça-feira,Articulador1,371,60.0,6.1833,1920,1080,1.0,OK,v-librasil/Toda terça-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Disponível_Articulador1.mp4,Disponível,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Disponível_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Espere_Articulador1.mp4,Espere,Articulador1,127,29.97,4.2376,1920,1080,1.0,OK,v-librasil/Espere_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Garoto (menino)_Articulador1.mp4,Garoto (menino),Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Garoto (menino)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Atividade_Articulador1.mp4,Atividade,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Atividade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Memorizar_Articulador1.mp4,Memorizar,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Memorizar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra W_Articulador1.mp4,Letra W,Articulador1,225,60.0,3.75,1920,1080,1.0,OK,v-librasil/Letra W_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Resultado_Articulador1.mp4,Resultado,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Resultado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fino_Articulador1.mp4,Fino,Articulador1,389,59.9401,6.4898,1920,1080,1.0,OK,v-librasil/Fino_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cabeça fria_Articulador1.mp4,Cabeça fria,Articulador1,188,29.97,6.2729,1920,1080,1.0,OK,v-librasil/Cabeça fria_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Oi_Articulador1.mp4,Oi,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Oi_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Queda de energia_Articulador1.mp4,Queda de energia,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Queda de energia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pressa_Articulador1.mp4,Pressa,Articulador1,251,60.0,4.1833,1920,1080,1.0,OK,v-librasil/Pressa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chicote_Articulador1.mp4,Chicote,Articulador1,363,60.0,6.05,1920,1080,1.0,OK,v-librasil/Chicote_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Qualquer_Articulador1.mp4,Qualquer,Articulador1,141,29.97,4.7047,1920,1080,1.0,OK,v-librasil/Qualquer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Telescópio_Articulador1.mp4,Telescópio,Articulador1,371,59.9401,6.1895,1920,1080,1.0,OK,v-librasil/Telescópio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Correto_Articulador1.mp4,Correto,Articulador1,136,29.97,4.5379,1920,1080,1.0,OK,v-librasil/Correto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Corte de Cabelo_Articulador1.mp4,Corte de Cabelo,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Corte de Cabelo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Surdo_Articulador1.mp4,Surdo,Articulador1,132,29.97,4.4044,1920,1080,1.0,OK,v-librasil/Surdo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vagina_Articulador1.mp4,Vagina,Articulador1,389,60.0,6.4833,1920,1080,1.0,OK,v-librasil/Vagina_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gay_Articulador1.mp4,Gay,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Gay_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Podar árvore_Articulador1.mp4,Podar árvore,Articulador1,377,60.0,6.2833,1920,1080,1.0,OK,v-librasil/Podar árvore_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rei_Articulador1.mp4,Rei,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Rei_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tomate_Articulador1.mp4,Tomate,Articulador1,338,59.9401,5.639,1280,720,1.0,OK,v-librasil/Tomate_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Grosseiro_Articulador1.mp4,Grosseiro,Articulador1,266,60.0,4.4333,1920,1080,1.0,OK,v-librasil/Grosseiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Licença_Articulador1.mp4,Licença,Articulador1,127,29.97,4.2376,1920,1080,1.0,OK,v-librasil/Licença_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aceitar_Articulador1.mp4,Aceitar,Articulador1,252,60.0,4.2,1920,1080,1.0,OK,v-librasil/Aceitar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Orar_Articulador1.mp4,Orar,Articulador1,255,60.0,4.25,1920,1080,1.0,OK,v-librasil/Orar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Abençoar_Articulador1.mp4,Abençoar,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Abençoar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Depois (mais tarde)_Articulador1.mp4,Depois (mais tarde),Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Depois (mais tarde)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cadeira de rodas_Articulador1.mp4,Cadeira de rodas,Articulador1,448,60.0,7.4667,1920,1080,1.0,OK,v-librasil/Cadeira de rodas_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Empresa_Articulador1.mp4,Empresa,Articulador1,270,29.97,9.009,1920,1080,1.0,OK,v-librasil/Empresa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comer_Articulador1.mp4,Comer,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Comer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jacaré_Articulador1.mp4,Jacaré,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Jacaré_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vassoura_Articulador1.mp4,Vassoura,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Vassoura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Correr atrás_Articulador1.mp4,Correr atrás,Articulador1,588,60.0,9.8,1920,1080,1.0,OK,v-librasil/Correr atrás_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Muito_Articulador1.mp4,Muito,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Muito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cidade_Articulador1.mp4,Cidade,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Cidade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Grande (enorme)_Articulador1.mp4,Grande (enorme),Articulador1,171,29.97,5.7057,1920,1080,1.0,OK,v-librasil/Grande (enorme)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cirurgia_Articulador1.mp4,Cirurgia,Articulador1,134,29.97,4.4711,1920,1080,1.0,OK,v-librasil/Cirurgia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Portão_Articulador1.mp4,Portão,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Portão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Resumir_Articulador1.mp4,Resumir,Articulador1,126,29.97,4.2042,1920,1080,1.0,OK,v-librasil/Resumir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sociedade_Articulador1.mp4,Sociedade,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Sociedade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desaparecido_Articulador1.mp4,Desaparecido,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Desaparecido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chique_Articulador1.mp4,Chique,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Chique_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sonho_Articulador1.mp4,Sonho,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Sonho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Máquina de lavar_Articulador1.mp4,Máquina de lavar,Articulador1,311,60.0,5.1833,1920,1080,1.0,OK,v-librasil/Máquina de lavar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Advertir_Articulador1.mp4,Advertir,Articulador1,293,59.9401,4.8882,1920,1080,1.0,OK,v-librasil/Advertir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Confrontar (enfrentar)_Articulador1.mp4,Confrontar (enfrentar),Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Confrontar (enfrentar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Deitar-se_Articulador1.mp4,Deitar-se,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Deitar-se_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ausente_Articulador1.mp4,Ausente,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Ausente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Atônito_Articulador1.mp4,Atônito,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Atônito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Expandir_Articulador1.mp4,Expandir,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Expandir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Plástico_Articulador1.mp4,Plástico,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Plástico_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Esquecer_Articulador1.mp4,Esquecer,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Esquecer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ligar_Articulador1.mp4,Ligar,Articulador1,245,60.0,4.0833,1920,1080,1.0,OK,v-librasil/Ligar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Percurso_Articulador1.mp4,Percurso,Articulador1,221,60.0,3.6833,1920,1080,1.0,OK,v-librasil/Percurso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Superficie lisa_Articulador1.mp4,Superficie lisa,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Superficie lisa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra H_Articulador1.mp4,Letra H,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Letra H_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ruim_Articulador1.mp4,Ruim,Articulador1,275,60.0,4.5833,1920,1080,1.0,OK,v-librasil/Ruim_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bem_Articulador1.mp4,Bem,Articulador1,118,29.97,3.9373,1920,1080,1.0,OK,v-librasil/Bem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mais ainda_Articulador1.mp4,Mais ainda,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Mais ainda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Antes_Articulador1.mp4,Antes,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Antes_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escova de cabelo_Articulador1.mp4,Escova de cabelo,Articulador1,188,29.97,6.2729,1920,1080,1.0,OK,v-librasil/Escova de cabelo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Milho_Articulador1.mp4,Milho,Articulador1,200,29.97,6.6733,1920,1080,1.0,OK,v-librasil/Milho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Poesia_Articulador1.mp4,Poesia,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Poesia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Péssimo_Articulador1.mp4,Péssimo,Articulador1,134,29.97,4.4711,1920,1080,1.0,OK,v-librasil/Péssimo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Número_Articulador1.mp4,Número,Articulador1,267,60.0,4.45,1920,1080,1.0,OK,v-librasil/Número_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gravação de Fita Casssete_Articulador1.mp4,Gravação de Fita Casssete,Articulador1,369,59.9401,6.1562,1920,1080,1.0,OK,v-librasil/Gravação de Fita Casssete_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mandíbula_Articulador1.mp4,Mandíbula,Articulador1,197,29.97,6.5732,1920,1080,1.0,OK,v-librasil/Mandíbula_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cor_Articulador1.mp4,Cor,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Cor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cafeteria_Articulador1.mp4,Cafeteria,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Cafeteria_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Por que_Articulador1.mp4,Por que,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Por que_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Assinatura_Articulador1.mp4,Assinatura,Articulador1,349,59.9401,5.8225,1280,720,1.0,OK,v-librasil/Assinatura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Símbolo_Articulador1.mp4,Símbolo,Articulador1,331,60.0,5.5167,1920,1080,1.0,OK,v-librasil/Símbolo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Diminuir_Articulador1.mp4,Diminuir,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Diminuir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dor de garganta_Articulador1.mp4,Dor de garganta,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Dor de garganta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Capacete_Articulador1.mp4,Capacete,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Capacete_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Boi_Articulador1.mp4,Boi,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Boi_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Veto_Articulador1.mp4,Veto,Articulador1,373,60.0,6.2167,1920,1080,1.0,OK,v-librasil/Veto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estúpido_Articulador1.mp4,Estúpido,Articulador1,262,59.9401,4.371,1920,1080,1.0,OK,v-librasil/Estúpido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quantos_Articulador1.mp4,Quantos,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Quantos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Para sempre_Articulador1.mp4,Para sempre,Articulador1,242,59.9401,4.0374,1920,1080,1.0,OK,v-librasil/Para sempre_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escovar os dentes_Articulador1.mp4,Escovar os dentes,Articulador1,382,59.9401,6.373,1920,1080,1.0,OK,v-librasil/Escovar os dentes_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aumentar_Articulador1.mp4,Aumentar,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Aumentar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ano_Articulador1.mp4,Ano,Articulador1,428,60.0,7.1333,1920,1080,1.0,OK,v-librasil/Ano_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Controle_Articulador1.mp4,Controle,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Controle_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Liso (sem dinheiro)_Articulador1.mp4,Liso (sem dinheiro),Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Liso (sem dinheiro)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Coletar_Articulador1.mp4,Coletar,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Coletar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Caçando_Articulador1.mp4,Caçando,Articulador1,184,29.97,6.1395,1920,1080,1.0,OK,v-librasil/Caçando_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Inquieto (agitado)_Articulador1.mp4,Inquieto (agitado),Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Inquieto (agitado)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Funeral_Articulador1.mp4,Funeral,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Funeral_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sussurro_Articulador1.mp4,Sussurro,Articulador1,349,60.0,5.8167,1920,1080,1.0,OK,v-librasil/Sussurro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra D_Articulador1.mp4,Letra D,Articulador1,150,29.97,5.005,1920,1080,1.0,OK,v-librasil/Letra D_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Perto_Articulador1.mp4,Perto,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Perto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Museu_Articulador1.mp4,Museu,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Museu_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Resposta_Articulador1.mp4,Resposta,Articulador1,118,29.97,3.9373,1920,1080,1.0,OK,v-librasil/Resposta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cale-se_Articulador1.mp4,Cale-se,Articulador1,348,60.0,5.8,1920,1080,1.0,OK,v-librasil/Cale-se_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Especialista_Articulador1.mp4,Especialista,Articulador1,137,29.97,4.5712,1920,1080,1.0,OK,v-librasil/Especialista_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Impossível_Articulador1.mp4,Impossível,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Impossível_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Exercite-se_Articulador1.mp4,Exercite-se,Articulador1,199,29.97,6.64,1920,1080,1.0,OK,v-librasil/Exercite-se_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Todos_Articulador1.mp4,Todos,Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Todos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Longe_Articulador1.mp4,Longe,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Longe_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cego_Articulador1.mp4,Cego,Articulador1,134,29.97,4.4711,1920,1080,1.0,OK,v-librasil/Cego_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Autoridade_Articulador1.mp4,Autoridade,Articulador1,135,29.97,4.5045,1920,1080,1.0,OK,v-librasil/Autoridade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lobo_Articulador1.mp4,Lobo,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Lobo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Anteriormente_Articulador1.mp4,Anteriormente,Articulador1,359,60.0,5.9833,1920,1080,1.0,OK,v-librasil/Anteriormente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vinte e dois_Articulador1.mp4,Vinte e dois,Articulador1,281,60.0,4.6833,1920,1080,1.0,OK,v-librasil/Vinte e dois_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Feio_Articulador1.mp4,Feio,Articulador1,306,60.0,5.1,1920,1080,1.0,OK,v-librasil/Feio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cinza (cor)_Articulador1.mp4,Cinza (cor),Articulador1,234,29.97,7.8078,1920,1080,1.0,OK,v-librasil/Cinza (cor)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Criar_Articulador1.mp4,Criar,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Criar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Universidade_Articulador1.mp4,Universidade,Articulador1,327,60.0,5.45,1920,1080,1.0,OK,v-librasil/Universidade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Garganta_Articulador1.mp4,Garganta,Articulador1,316,59.9401,5.2719,1920,1080,1.0,OK,v-librasil/Garganta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desperdício_Articulador1.mp4,Desperdício,Articulador1,266,60.0,4.4333,1920,1080,1.0,OK,v-librasil/Desperdício_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Anjo_Articulador1.mp4,Anjo,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Anjo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aspirar_Articulador1.mp4,Aspirar,Articulador1,318,59.9401,5.3053,1920,1080,1.0,OK,v-librasil/Aspirar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Flor_Articulador1.mp4,Flor,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Flor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Recuperar_Articulador1.mp4,Recuperar,Articulador1,249,60.0,4.15,1920,1080,1.0,OK,v-librasil/Recuperar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Elementar_Articulador1.mp4,Elementar,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Elementar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Última_Articulador1.mp4,Última,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Última_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Verão_Articulador1.mp4,Verão,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Verão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escrever_Articulador1.mp4,Escrever,Articulador1,397,60.0,6.6167,1920,1080,1.0,OK,v-librasil/Escrever_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Área_Articulador1.mp4,Área,Articulador1,332,60.0,5.5333,1920,1080,1.0,OK,v-librasil/Área_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Matar_Articulador1.mp4,Matar,Articulador1,187,60.0,3.1167,1920,1080,1.0,OK,v-librasil/Matar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lista_Articulador1.mp4,Lista,Articulador1,178,29.97,5.9393,1920,1080,1.0,OK,v-librasil/Lista_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Duplicar_Articulador1.mp4,Duplicar,Articulador1,308,60.0,5.1333,1920,1080,1.0,OK,v-librasil/Duplicar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra G_Articulador1.mp4,Letra G,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Letra G_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Democracia_Articulador1.mp4,Democracia,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Democracia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Acordar (alarme)_Articulador1.mp4,Acordar (alarme),Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Acordar (alarme)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ferver_Articulador1.mp4,Ferver,Articulador1,191,29.97,6.373,1920,1080,1.0,OK,v-librasil/Ferver_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Telefone_Articulador1.mp4,Telefone,Articulador1,331,59.9401,5.5222,1920,1080,1.0,OK,v-librasil/Telefone_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Magia_Articulador1.mp4,Magia,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Magia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Solicitação_Articulador1.mp4,Solicitação,Articulador1,215,60.0,3.5833,1920,1080,1.0,OK,v-librasil/Solicitação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Máximo_Articulador1.mp4,Máximo,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Máximo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Amigável_Articulador1.mp4,Amigável,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Amigável_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gravata_Articulador1.mp4,Gravata,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Gravata_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chefe_Articulador1.mp4,Chefe,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Chefe_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pato_Articulador1.mp4,Pato,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Pato_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sentença_Articulador1.mp4,Sentença,Articulador1,263,60.0,4.3833,1920,1080,1.0,OK,v-librasil/Sentença_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dia_Articulador1.mp4,Dia,Articulador1,114,29.97,3.8038,1920,1080,1.0,OK,v-librasil/Dia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ajudar_Articulador1.mp4,Ajudar,Articulador1,310,60.0,5.1667,1920,1080,1.0,OK,v-librasil/Ajudar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Glória_Articulador1.mp4,Glória,Articulador1,171,29.97,5.7057,1920,1080,1.0,OK,v-librasil/Glória_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Beisebol_Articulador1.mp4,Beisebol,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Beisebol_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lembre-se_Articulador1.mp4,Lembre-se,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Lembre-se_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Direcionar_Articulador1.mp4,Direcionar,Articulador1,150,29.97,5.005,1920,1080,1.0,OK,v-librasil/Direcionar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Porco_Articulador1.mp4,Porco,Articulador1,199,29.97,6.64,1920,1080,1.0,OK,v-librasil/Porco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aluno do Segundo Ano do Ensino Médio_Articulador1.mp4,Aluno do Segundo Ano do Ensino Médio,Articulador1,504,59.9401,8.4084,1280,720,1.0,OK,v-librasil/Aluno do Segundo Ano do Ensino Médio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Patins_Articulador1.mp4,Patins,Articulador1,365,59.9401,6.0894,1280,720,1.0,OK,v-librasil/Patins_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra V_Articulador1.mp4,Letra V,Articulador1,225,60.0,3.75,1920,1080,1.0,OK,v-librasil/Letra V_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Satisfação Pessoal_Articulador1.mp4,Satisfação Pessoal,Articulador1,541,60.0,9.0167,1920,1080,1.0,OK,v-librasil/Satisfação Pessoal_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Colapso_Articulador1.mp4,Colapso,Articulador1,138,29.97,4.6046,1920,1080,1.0,OK,v-librasil/Colapso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Noite_Articulador1.mp4,Noite,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Noite_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mais_Articulador1.mp4,Mais,Articulador1,136,29.97,4.5379,1920,1080,1.0,OK,v-librasil/Mais_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Psiquiatra_Articulador1.mp4,Psiquiatra,Articulador1,173,29.97,5.7724,1920,1080,1.0,OK,v-librasil/Psiquiatra_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Paranóia_Articulador1.mp4,Paranóia,Articulador1,205,29.97,6.8402,1920,1080,1.0,OK,v-librasil/Paranóia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Virgem_Articulador1.mp4,Virgem,Articulador1,323,60.0,5.3833,1920,1080,1.0,OK,v-librasil/Virgem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Suor_Articulador1.mp4,Suor,Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Suor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Água_Articulador1.mp4,Água,Articulador1,368,60.0,6.1333,1920,1080,1.0,OK,v-librasil/Água_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Depósito_Articulador1.mp4,Depósito,Articulador1,141,29.97,4.7047,1920,1080,1.0,OK,v-librasil/Depósito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Última semana_Articulador1.mp4,Última semana,Articulador1,345,60.0,5.75,1920,1080,1.0,OK,v-librasil/Última semana_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ato de remar_Articulador1.mp4,Ato de remar,Articulador1,459,60.0,7.65,1920,1080,1.0,OK,v-librasil/Ato de remar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tipo (espécie)_Articulador1.mp4,Tipo (espécie),Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Tipo (espécie)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Teoria_Articulador1.mp4,Teoria,Articulador1,453,59.9401,7.5575,1920,1080,1.0,OK,v-librasil/Teoria_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Situação_Articulador1.mp4,Situação,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Situação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Entre_Articulador1.mp4,Entre,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Entre_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fofinho_Articulador1.mp4,Fofinho,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Fofinho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Leitura labial_Articulador1.mp4,Leitura labial,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Leitura labial_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sul_Articulador1.mp4,Sul,Articulador1,251,60.0,4.1833,1920,1080,1.0,OK,v-librasil/Sul_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Erro_Articulador1.mp4,Erro,Articulador1,279,60.0,4.65,1920,1080,1.0,OK,v-librasil/Erro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra N_Articulador1.mp4,Letra N,Articulador1,150,29.97,5.005,1920,1080,1.0,OK,v-librasil/Letra N_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estrangeiro_Articulador1.mp4,Estrangeiro,Articulador1,237,29.97,7.9079,1920,1080,1.0,OK,v-librasil/Estrangeiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Local_Articulador1.mp4,Local,Articulador1,273,60.0,4.55,1920,1080,1.0,OK,v-librasil/Local_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Procurar por_Articulador1.mp4,Procurar por,Articulador1,208,29.97,6.9403,1920,1080,1.0,OK,v-librasil/Procurar por_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tatuagem_Articulador1.mp4,Tatuagem,Articulador1,396,59.9401,6.6066,1920,1080,1.0,OK,v-librasil/Tatuagem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Borboleta_Articulador1.mp4,Borboleta,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Borboleta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Interessante (atraente)_Articulador1.mp4,Interessante (atraente),Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Interessante (atraente)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rejeitar_Articulador1.mp4,Rejeitar,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Rejeitar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fim_Articulador1.mp4,Fim,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Fim_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Apontar para_Articulador1.mp4,Apontar para,Articulador1,176,29.97,5.8725,1920,1080,1.0,OK,v-librasil/Apontar para_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Alguns_Articulador1.mp4,Alguns,Articulador1,319,60.0,5.3167,1920,1080,1.0,OK,v-librasil/Alguns_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Decolar_Articulador1.mp4,Decolar,Articulador1,391,59.9401,6.5232,1920,1080,1.0,OK,v-librasil/Decolar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aborto_Articulador1.mp4,Aborto,Articulador1,95,29.97,3.1698,1920,1080,1.0,OK,v-librasil/Aborto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jejum (abstinência)_Articulador1.mp4,Jejum (abstinência),Articulador1,185,29.97,6.1728,1920,1080,1.0,OK,v-librasil/Jejum (abstinência)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Depender_Articulador1.mp4,Depender,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Depender_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Traduzir_Articulador1.mp4,Traduzir,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Traduzir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comemorar (celebrar)_Articulador1.mp4,Comemorar (celebrar),Articulador1,141,29.97,4.7047,1920,1080,1.0,OK,v-librasil/Comemorar (celebrar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Judeu_Articulador1.mp4,Judeu,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Judeu_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Festa_Articulador1.mp4,Festa,Articulador1,141,29.97,4.7047,1920,1080,1.0,OK,v-librasil/Festa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mal entendido_Articulador1.mp4,Mal entendido,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Mal entendido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ódio_Articulador1.mp4,Ódio,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Ódio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Carrinho de mão_Articulador1.mp4,Carrinho de mão,Articulador1,410,60.0,6.8333,1920,1080,1.0,OK,v-librasil/Carrinho de mão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Maior_Articulador1.mp4,Maior,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Maior_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vomitar_Articulador1.mp4,Vomitar,Articulador1,87,29.97,2.9029,1920,1080,1.0,OK,v-librasil/Vomitar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Campainha_Articulador1.mp4,Campainha,Articulador1,186,29.97,6.2062,1920,1080,1.0,OK,v-librasil/Campainha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Madeira_Articulador1.mp4,Madeira,Articulador1,242,60.0,4.0333,1920,1080,1.0,OK,v-librasil/Madeira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Função_Articulador1.mp4,Função,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Função_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nadar_Articulador1.mp4,Nadar,Articulador1,540,59.9401,9.009,1920,1080,1.0,OK,v-librasil/Nadar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tornar-se gordo_Articulador1.mp4,Tornar-se gordo,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Tornar-se gordo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cigarro_Articulador1.mp4,Cigarro,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Cigarro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Política_Articulador1.mp4,Política,Articulador1,184,29.97,6.1395,1920,1080,1.0,OK,v-librasil/Política_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Visualizar_Articulador1.mp4,Visualizar,Articulador1,307,60.0,5.1167,1920,1080,1.0,OK,v-librasil/Visualizar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Como_Articulador1.mp4,Como,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Como_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Humilde_Articulador1.mp4,Humilde,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Humilde_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Emergência_Articulador1.mp4,Emergência,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Emergência_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Discutir (debater)_Articulador1.mp4,Discutir (debater),Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Discutir (debater)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desatento_Articulador1.mp4,Desatento,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Desatento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lado_Articulador1.mp4,Lado,Articulador1,417,59.9401,6.9569,1280,720,1.0,OK,v-librasil/Lado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Filmadora_Articulador1.mp4,Filmadora,Articulador1,134,29.97,4.4711,1920,1080,1.0,OK,v-librasil/Filmadora_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pressão_Articulador1.mp4,Pressão,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Pressão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aviso_Articulador1.mp4,Aviso,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Aviso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cílios_Articulador1.mp4,Cílios,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Cílios_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Amargo_Articulador1.mp4,Amargo,Articulador1,203,29.97,6.7734,1920,1080,1.0,OK,v-librasil/Amargo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sim_Articulador1.mp4,Sim,Articulador1,199,60.0,3.3167,1920,1080,1.0,OK,v-librasil/Sim_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Risadinha_Articulador1.mp4,Risadinha,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Risadinha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Falsidade_Articulador1.mp4,Falsidade,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Falsidade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ensinar_Articulador1.mp4,Ensinar,Articulador1,327,59.9401,5.4554,1920,1080,1.0,OK,v-librasil/Ensinar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Igual (similar)_Articulador1.mp4,Igual (similar),Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Igual (similar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jogo de damas_Articulador1.mp4,Jogo de damas,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Jogo de damas_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Filho_Articulador1.mp4,Filho,Articulador1,386,59.9401,6.4398,1280,720,0.9948,OK,v-librasil/Filho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sabão_Articulador1.mp4,Sabão,Articulador1,331,59.9401,5.5222,1280,720,1.0,OK,v-librasil/Sabão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mar (oceano)_Articulador1.mp4,Mar (oceano),Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Mar (oceano)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Projeto_Articulador1.mp4,Projeto,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Projeto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,O dia todo_Articulador1.mp4,O dia todo,Articulador1,202,29.97,6.7401,1920,1080,1.0,OK,v-librasil/O dia todo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Faculdade_Articulador1.mp4,Faculdade,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Faculdade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Melhor_Articulador1.mp4,Melhor,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Melhor_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra Z_Articulador1.mp4,Letra Z,Articulador1,221,60.0,3.6833,1920,1080,1.0,OK,v-librasil/Letra Z_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ondulação_Articulador1.mp4,Ondulação,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Ondulação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tirar foto_Articulador1.mp4,Tirar foto,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Tirar foto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fim de semana_Articulador1.mp4,Fim de semana,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Fim de semana_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Perder peso_Articulador1.mp4,Perder peso,Articulador1,138,29.97,4.6046,1920,1080,1.0,OK,v-librasil/Perder peso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Hora_Articulador1.mp4,Hora,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Hora_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sutiã_Articulador1.mp4,Sutiã,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Sutiã_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Alce_Articulador1.mp4,Alce,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Alce_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Isolado_Articulador1.mp4,Isolado,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Isolado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fechar_Articulador1.mp4,Fechar,Articulador1,157,29.97,5.2386,1920,1080,1.0,OK,v-librasil/Fechar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ir embora (partir)_Articulador1.mp4,Ir embora (partir),Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Ir embora (partir)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Presidente_Articulador1.mp4,Presidente,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Presidente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Adiante_Articulador1.mp4,Adiante,Articulador1,306,60.0,5.1,1920,1080,1.0,OK,v-librasil/Adiante_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dinossauro_Articulador1.mp4,Dinossauro,Articulador1,219,29.97,7.3073,1920,1080,1.0,OK,v-librasil/Dinossauro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Joalheria_Articulador1.mp4,Joalheria,Articulador1,237,29.97,7.9079,1920,1080,1.0,OK,v-librasil/Joalheria_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sol_Articulador1.mp4,Sol,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Sol_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Impressões digitais_Articulador1.mp4,Impressões digitais,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Impressões digitais_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bode_Articulador1.mp4,Bode,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Bode_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Zero_Articulador1.mp4,Zero,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Zero_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desenvolver_Articulador1.mp4,Desenvolver,Articulador1,288,60.0,4.8,1920,1080,1.0,OK,v-librasil/Desenvolver_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Negligenciar_Articulador1.mp4,Negligenciar,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Negligenciar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cheio_Articulador1.mp4,Cheio,Articulador1,114,29.97,3.8038,1920,1080,1.0,OK,v-librasil/Cheio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sem emoção_Articulador1.mp4,Sem emoção,Articulador1,221,29.97,7.374,1920,1080,1.0,OK,v-librasil/Sem emoção_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Maravilhado_Articulador1.mp4,Maravilhado,Articulador1,196,29.97,6.5399,1920,1080,1.0,OK,v-librasil/Maravilhado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Batata_Articulador1.mp4,Batata,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Batata_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tio_Articulador1.mp4,Tio,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Tio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quente_Articulador1.mp4,Quente,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Quente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Broca_Articulador1.mp4,Broca,Articulador1,372,60.0,6.2,1920,1080,1.0,OK,v-librasil/Broca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Barbear_Articulador1.mp4,Barbear,Articulador1,407,59.9401,6.7901,1280,720,1.0,OK,v-librasil/Barbear_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Garrafa de vinho_Articulador1.mp4,Garrafa de vinho,Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Garrafa de vinho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pipoca_Articulador1.mp4,Pipoca,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Pipoca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Parede_Articulador1.mp4,Parede,Articulador1,269,60.0,4.4833,1920,1080,1.0,OK,v-librasil/Parede_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Quarto de dormir_Articulador1.mp4,Quarto de dormir,Articulador1,201,29.97,6.7067,1920,1080,1.0,OK,v-librasil/Quarto de dormir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Caro_Articulador1.mp4,Caro,Articulador1,150,29.97,5.005,1920,1080,1.0,OK,v-librasil/Caro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Geração_Articulador1.mp4,Geração,Articulador1,191,29.97,6.373,1920,1080,1.0,OK,v-librasil/Geração_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chute_Articulador1.mp4,Chute,Articulador1,301,60.0,5.0167,1920,1080,1.0,OK,v-librasil/Chute_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Juntos_Articulador1.mp4,Juntos,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Juntos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aniversário_Articulador1.mp4,Aniversário,Articulador1,263,60.0,4.3833,1920,1080,1.0,OK,v-librasil/Aniversário_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Prima_Articulador1.mp4,Prima,Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Prima_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bombeiro_Articulador1.mp4,Bombeiro,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Bombeiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sorteio_Articulador1.mp4,Sorteio,Articulador1,371,59.9401,6.1895,1280,720,1.0,OK,v-librasil/Sorteio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Benefício_Articulador1.mp4,Benefício,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Benefício_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Confortável_Articulador1.mp4,Confortável,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Confortável_Articulador1.npy,v-librasil__Articulador1
+v-librasil,País_Articulador1.mp4,País,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/País_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estrutura_Articulador1.mp4,Estrutura,Articulador1,319,60.0,5.3167,1920,1080,1.0,OK,v-librasil/Estrutura_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Venha_Articulador1.mp4,Venha,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Venha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Segunda-feira_Articulador1.mp4,Segunda-feira,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Segunda-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desgosto_Articulador1.mp4,Desgosto,Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Desgosto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Soltar gases_Articulador1.mp4,Soltar gases,Articulador1,297,60.0,4.95,1920,1080,1.0,OK,v-librasil/Soltar gases_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Galo_Articulador1.mp4,Galo,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Galo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Feliz_Articulador1.mp4,Feliz,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Feliz_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Troféu_Articulador1.mp4,Troféu,Articulador1,299,60.0,4.9833,1920,1080,1.0,OK,v-librasil/Troféu_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Paciente (conformado)_Articulador1.mp4,Paciente (conformado),Articulador1,295,60.0,4.9167,1920,1080,1.0,OK,v-librasil/Paciente (conformado)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Terra (planeta)_Articulador1.mp4,Terra (planeta),Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Terra (planeta)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Abanar_Articulador1.mp4,Abanar,Articulador1,407,59.9401,6.7901,1920,1080,1.0,OK,v-librasil/Abanar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Praia_Articulador1.mp4,Praia,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Praia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Se_Articulador1.mp4,Se,Articulador1,134,29.97,4.4711,1920,1080,1.0,OK,v-librasil/Se_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jogar_Articulador1.mp4,Jogar,Articulador1,284,59.9401,4.7381,1920,1080,1.0,OK,v-librasil/Jogar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Salvar_Articulador1.mp4,Salvar,Articulador1,253,60.0,4.2167,1920,1080,1.0,OK,v-librasil/Salvar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fogo_Articulador1.mp4,Fogo,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Fogo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sentir_Articulador1.mp4,Sentir,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Sentir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cruz_Articulador1.mp4,Cruz,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Cruz_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Príncipe_Articulador1.mp4,Príncipe,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Príncipe_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Discordar_Articulador1.mp4,Discordar,Articulador1,158,29.97,5.2719,1920,1080,1.0,OK,v-librasil/Discordar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra F_Articulador1.mp4,Letra F,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Letra F_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Medicina_Articulador1.mp4,Medicina,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Medicina_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pulseira_Articulador1.mp4,Pulseira,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Pulseira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lavar_Articulador1.mp4,Lavar,Articulador1,317,60.0,5.2833,1920,1080,1.0,OK,v-librasil/Lavar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cortar_Articulador1.mp4,Cortar,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Cortar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chegar_Articulador1.mp4,Chegar,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Chegar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Relativo_Articulador1.mp4,Relativo,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Relativo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Helicóptero_Articulador1.mp4,Helicóptero,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Helicóptero_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Macaco_Articulador1.mp4,Macaco,Articulador1,192,29.97,6.4064,1920,1080,1.0,OK,v-librasil/Macaco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vinte_Articulador1.mp4,Vinte,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Vinte_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Envergonhado_Articulador1.mp4,Envergonhado,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Envergonhado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ar_Articulador1.mp4,Ar,Articulador1,124,29.97,4.1375,1920,1080,1.0,OK,v-librasil/Ar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Emprestar algo_Articulador1.mp4,Emprestar algo,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Emprestar algo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Preso_Articulador1.mp4,Preso,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Preso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dormir_Articulador1.mp4,Dormir,Articulador1,331,59.9401,5.5222,1280,720,1.0,OK,v-librasil/Dormir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Semestre_Articulador1.mp4,Semestre,Articulador1,329,59.9401,5.4888,1920,1080,1.0,OK,v-librasil/Semestre_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Física_Articulador1.mp4,Física,Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Física_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Deteriorar_Articulador1.mp4,Deteriorar,Articulador1,290,60.0,4.8333,1920,1080,1.0,OK,v-librasil/Deteriorar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Parentesco_Articulador1.mp4,Parentesco,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Parentesco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Corda usada pra pular_Articulador1.mp4,Corda usada pra pular,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Corda usada pra pular_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Animal_Articulador1.mp4,Animal,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Animal_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Simples_Articulador1.mp4,Simples,Articulador1,315,59.9401,5.2553,1280,720,1.0,OK,v-librasil/Simples_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Perder a competição_Articulador1.mp4,Perder a competição,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Perder a competição_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pizza_Articulador1.mp4,Pizza,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Pizza_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Trapacear_Articulador1.mp4,Trapacear,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Trapacear_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Poema_Articulador1.mp4,Poema,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Poema_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Intervalo (pra descanso)_Articulador1.mp4,Intervalo (pra descanso),Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Intervalo (pra descanso)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Remover_Articulador1.mp4,Remover,Articulador1,243,60.0,4.05,1920,1080,1.0,OK,v-librasil/Remover_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Suspender (interrromper)_Articulador1.mp4,Suspender (interrromper),Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Suspender (interrromper)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Seios_Articulador1.mp4,Seios,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Seios_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tabela_Articulador1.mp4,Tabela,Articulador1,369,59.9401,6.1562,1920,1080,1.0,OK,v-librasil/Tabela_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Toalha_Articulador1.mp4,Toalha,Articulador1,304,59.9401,5.0717,1920,1080,1.0,OK,v-librasil/Toalha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bonito_Articulador1.mp4,Bonito,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Bonito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cabeçudo_Articulador1.mp4,Cabeçudo,Articulador1,173,29.97,5.7724,1920,1080,1.0,OK,v-librasil/Cabeçudo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bilhão_Articulador1.mp4,Bilhão,Articulador1,204,29.97,6.8068,1920,1080,1.0,OK,v-librasil/Bilhão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tirar proveito_Articulador1.mp4,Tirar proveito,Articulador1,147,29.97,4.9049,1920,1080,1.0,OK,v-librasil/Tirar proveito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Manteiga_Articulador1.mp4,Manteiga,Articulador1,198,29.97,6.6066,1920,1080,1.0,OK,v-librasil/Manteiga_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Amarelo_Articulador1.mp4,Amarelo,Articulador1,315,60.0,5.25,1920,1080,1.0,OK,v-librasil/Amarelo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Embaixo_Articulador1.mp4,Embaixo,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Embaixo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Orgulhoso_Articulador1.mp4,Orgulhoso,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Orgulhoso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tia_Articulador1.mp4,Tia,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Tia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vazio_Articulador1.mp4,Vazio,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Vazio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desejo_Articulador1.mp4,Desejo,Articulador1,319,60.0,5.3167,1920,1080,1.0,OK,v-librasil/Desejo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Surpresa_Articulador1.mp4,Surpresa,Articulador1,119,29.97,3.9706,1920,1080,1.0,OK,v-librasil/Surpresa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Búfalo_Articulador1.mp4,Búfalo,Articulador1,181,29.97,6.0394,1920,1080,1.0,OK,v-librasil/Búfalo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Limite_Articulador1.mp4,Limite,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Limite_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Favorito_Articulador1.mp4,Favorito,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Favorito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Filha_Articulador1.mp4,Filha,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Filha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Em dobro_Articulador1.mp4,Em dobro,Articulador1,188,29.97,6.2729,1920,1080,1.0,OK,v-librasil/Em dobro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Respeito_Articulador1.mp4,Respeito,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Respeito_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Biquini_Articulador1.mp4,Biquini,Articulador1,215,29.97,7.1738,1920,1080,1.0,OK,v-librasil/Biquini_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Legenda_Articulador1.mp4,Legenda,Articulador1,333,60.0,5.55,1920,1080,1.0,OK,v-librasil/Legenda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Profissão_Articulador1.mp4,Profissão,Articulador1,178,29.97,5.9393,1920,1080,1.0,OK,v-librasil/Profissão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Grávida_Articulador1.mp4,Grávida,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Grávida_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Católico_Articulador1.mp4,Católico,Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Católico_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Classe_Articulador1.mp4,Classe,Articulador1,196,29.97,6.5399,1920,1080,1.0,OK,v-librasil/Classe_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Solto_Articulador1.mp4,Solto,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Solto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Um_Articulador1.mp4,Um,Articulador1,113,29.97,3.7704,1920,1080,1.0,OK,v-librasil/Um_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Arte_Articulador1.mp4,Arte,Articulador1,207,29.97,6.9069,1920,1080,1.0,OK,v-librasil/Arte_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Violino_Articulador1.mp4,Violino,Articulador1,357,60.0,5.95,1920,1080,1.0,OK,v-librasil/Violino_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Selo_Articulador1.mp4,Selo,Articulador1,195,29.97,6.5065,1920,1080,1.0,OK,v-librasil/Selo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Moral_Articulador1.mp4,Moral,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Moral_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Borrifador_Articulador1.mp4,Borrifador,Articulador1,435,60.0,7.25,1920,1080,1.0,OK,v-librasil/Borrifador_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cuspir_Articulador1.mp4,Cuspir,Articulador1,277,60.0,4.6167,1920,1080,1.0,OK,v-librasil/Cuspir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jogo_Articulador1.mp4,Jogo,Articulador1,180,29.97,6.006,1920,1080,1.0,OK,v-librasil/Jogo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Apoio_Articulador1.mp4,Apoio,Articulador1,173,29.97,5.7724,1920,1080,1.0,OK,v-librasil/Apoio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Volta_Articulador1.mp4,Volta,Articulador1,231,60.0,3.85,1920,1080,1.0,OK,v-librasil/Volta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vestido_Articulador1.mp4,Vestido,Articulador1,182,29.97,6.0727,1920,1080,1.0,OK,v-librasil/Vestido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vocabulário_Articulador1.mp4,Vocabulário,Articulador1,235,60.0,3.9167,1920,1080,1.0,OK,v-librasil/Vocabulário_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nervoso_Articulador1.mp4,Nervoso,Articulador1,178,29.97,5.9393,1920,1080,1.0,OK,v-librasil/Nervoso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Esquerda_Articulador1.mp4,Esquerda,Articulador1,180,29.97,6.006,1920,1080,1.0,OK,v-librasil/Esquerda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Livrar-se de_Articulador1.mp4,Livrar-se de,Articulador1,347,59.9401,5.7891,1920,1080,1.0,OK,v-librasil/Livrar-se de_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Queixo_Articulador1.mp4,Queixo,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Queixo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Café_Articulador1.mp4,Café,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Café_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Manga curta (de camisa)_Articulador1.mp4,Manga curta (de camisa),Articulador1,211,29.97,7.0404,1920,1080,1.0,OK,v-librasil/Manga curta (de camisa)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Com medo_Articulador1.mp4,Com medo,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Com medo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra M_Articulador1.mp4,Letra M,Articulador1,135,29.97,4.5045,1920,1080,1.0,OK,v-librasil/Letra M_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Discriminar_Articulador1.mp4,Discriminar,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Discriminar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Audiência_Articulador1.mp4,Audiência,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Audiência_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Caminhada_Articulador1.mp4,Caminhada,Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Caminhada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Alto_Articulador1.mp4,Alto,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Alto_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sensível (delicado)_Articulador1.mp4,Sensível (delicado),Articulador1,204,29.97,6.8068,1920,1080,1.0,OK,v-librasil/Sensível (delicado)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dúvida (incerteza)_Articulador1.mp4,Dúvida (incerteza),Articulador1,179,29.97,5.9726,1920,1080,1.0,OK,v-librasil/Dúvida (incerteza)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lugar_Articulador1.mp4,Lugar,Articulador1,197,60.0,3.2833,1920,1080,1.0,OK,v-librasil/Lugar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vencer_Articulador1.mp4,Vencer,Articulador1,148,29.97,4.9383,1920,1080,1.0,OK,v-librasil/Vencer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dedo_Articulador1.mp4,Dedo,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Dedo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gritar_Articulador1.mp4,Gritar,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Gritar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desculpa_Articulador1.mp4,Desculpa,Articulador1,361,60.0,6.0167,1920,1080,1.0,OK,v-librasil/Desculpa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pente_Articulador1.mp4,Pente,Articulador1,189,29.97,6.3063,1920,1080,1.0,OK,v-librasil/Pente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Confuso_Articulador1.mp4,Confuso,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Confuso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cesta (de feira)_Articulador1.mp4,Cesta (de feira),Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Cesta (de feira)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Progresso_Articulador1.mp4,Progresso,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Progresso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Choro_Articulador1.mp4,Choro,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Choro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Emoção_Articulador1.mp4,Emoção,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Emoção_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tórax_Articulador1.mp4,Tórax,Articulador1,205,29.97,6.8402,1920,1080,1.0,OK,v-librasil/Tórax_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Construir_Articulador1.mp4,Construir,Articulador1,186,29.97,6.2062,1920,1080,1.0,OK,v-librasil/Construir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ensaiar_Articulador1.mp4,Ensaiar,Articulador1,410,60.0,6.8333,1920,1080,1.0,OK,v-librasil/Ensaiar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tomada_Articulador1.mp4,Tomada,Articulador1,351,59.9401,5.8559,1920,1080,1.0,OK,v-librasil/Tomada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pele_Articulador1.mp4,Pele,Articulador1,377,59.9401,6.2896,1280,720,1.0,OK,v-librasil/Pele_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cerca (barreira)_Articulador1.mp4,Cerca (barreira),Articulador1,170,29.97,5.6723,1920,1080,1.0,OK,v-librasil/Cerca (barreira)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Manhã_Articulador1.mp4,Manhã,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Manhã_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lua_Articulador1.mp4,Lua,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Lua_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Esperança (torcer pra dar certo)_Articulador1.mp4,Esperança (torcer pra dar certo),Articulador1,185,29.97,6.1728,1920,1080,1.0,OK,v-librasil/Esperança (torcer pra dar certo)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fome_Articulador1.mp4,Fome,Articulador1,164,29.97,5.4721,1920,1080,1.0,OK,v-librasil/Fome_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Regata (camisa)_Articulador1.mp4,Regata (camisa),Articulador1,360,59.9401,6.006,1920,1080,1.0,OK,v-librasil/Regata (camisa)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Onde_Articulador1.mp4,Onde,Articulador1,171,60.0,2.85,1920,1080,1.0,OK,v-librasil/Onde_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Terça-feira_Articulador1.mp4,Terça-feira,Articulador1,142,60.0,2.3667,1920,1080,1.0,OK,v-librasil/Terça-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Calmo_Articulador1.mp4,Calmo,Articulador1,185,29.97,6.1728,1920,1080,1.0,OK,v-librasil/Calmo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Protestante_Articulador1.mp4,Protestante,Articulador1,186,29.97,6.2062,1920,1080,1.0,OK,v-librasil/Protestante_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rosquinha (de massa frita)_Articulador1.mp4,Rosquinha (de massa frita),Articulador1,176,29.97,5.8725,1920,1080,1.0,OK,v-librasil/Rosquinha (de massa frita)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Retorno_Articulador1.mp4,Retorno,Articulador1,389,60.0,6.4833,1920,1080,1.0,OK,v-librasil/Retorno_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Prioridade_Articulador1.mp4,Prioridade,Articulador1,132,29.97,4.4044,1920,1080,1.0,OK,v-librasil/Prioridade_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pé_Articulador1.mp4,Pé,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Pé_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Proibir (vetar)_Articulador1.mp4,Proibir (vetar),Articulador1,124,29.97,4.1375,1920,1080,1.0,OK,v-librasil/Proibir (vetar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cronograma_Articulador1.mp4,Cronograma,Articulador1,415,60.0,6.9167,1920,1080,1.0,OK,v-librasil/Cronograma_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sobrinho_Articulador1.mp4,Sobrinho,Articulador1,261,60.0,4.35,1920,1080,1.0,OK,v-librasil/Sobrinho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Menina_Articulador1.mp4,Menina,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Menina_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ouvir_Articulador1.mp4,Ouvir,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Ouvir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Feijões_Articulador1.mp4,Feijões,Articulador1,195,29.97,6.5065,1920,1080,1.0,OK,v-librasil/Feijões_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Em marcha (andar)_Articulador1.mp4,Em marcha (andar),Articulador1,230,29.97,7.6743,1920,1080,1.0,OK,v-librasil/Em marcha (andar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jovem_Articulador1.mp4,Jovem,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Jovem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Compreender_Articulador1.mp4,Compreender,Articulador1,388,60.0,6.4667,1920,1080,1.0,OK,v-librasil/Compreender_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Antecipar_Articulador1.mp4,Antecipar,Articulador1,326,60.0,5.4333,1920,1080,1.0,OK,v-librasil/Antecipar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pôr do sol_Articulador1.mp4,Pôr do sol,Articulador1,185,29.97,6.1728,1920,1080,1.0,OK,v-librasil/Pôr do sol_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lésbica_Articulador1.mp4,Lésbica,Articulador1,134,29.97,4.4711,1920,1080,1.0,OK,v-librasil/Lésbica_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Negativo_Articulador1.mp4,Negativo,Articulador1,131,29.97,4.371,1920,1080,1.0,OK,v-librasil/Negativo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Seguro_Articulador1.mp4,Seguro,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Seguro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Martelo_Articulador1.mp4,Martelo,Articulador1,137,29.97,4.5712,1920,1080,1.0,OK,v-librasil/Martelo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Elevador_Articulador1.mp4,Elevador,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Elevador_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Salto pra frente_Articulador1.mp4,Salto pra frente,Articulador1,141,29.97,4.7047,1920,1080,1.0,OK,v-librasil/Salto pra frente_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Empenho_Articulador1.mp4,Empenho,Articulador1,301,60.0,5.0167,1920,1080,1.0,OK,v-librasil/Empenho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pronome_Articulador1.mp4,Pronome,Articulador1,269,60.0,4.4833,1920,1080,1.0,OK,v-librasil/Pronome_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chamada por telefone_Articulador1.mp4,Chamada por telefone,Articulador1,473,59.9401,7.8912,1920,1080,1.0,OK,v-librasil/Chamada por telefone_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Carpinteiro_Articulador1.mp4,Carpinteiro,Articulador1,203,29.97,6.7734,1920,1080,1.0,OK,v-librasil/Carpinteiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sem Problemas_Articulador1.mp4,Sem Problemas,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Sem Problemas_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tomar conta de_Articulador1.mp4,Tomar conta de,Articulador1,178,29.97,5.9393,1920,1080,1.0,OK,v-librasil/Tomar conta de_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sal comum_Articulador1.mp4,Sal comum,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Sal comum_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bola_Articulador1.mp4,Bola,Articulador1,131,29.97,4.371,1920,1080,1.0,OK,v-librasil/Bola_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Com licença_Articulador1.mp4,Com licença,Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Com licença_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Programa_Articulador1.mp4,Programa,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Programa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra R_Articulador1.mp4,Letra R,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Letra R_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aqui_Articulador1.mp4,Aqui,Articulador1,266,60.0,4.4333,1920,1080,1.0,OK,v-librasil/Aqui_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tromba_Articulador1.mp4,Tromba,Articulador1,263,60.0,4.3833,1920,1080,1.0,OK,v-librasil/Tromba_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estatística_Articulador1.mp4,Estatística,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Estatística_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Reclamação_Articulador1.mp4,Reclamação,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Reclamação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Equipe_Articulador1.mp4,Equipe,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Equipe_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Moeda_Articulador1.mp4,Moeda,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Moeda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escada_Articulador1.mp4,Escada,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Escada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Melhorar um pouco mais_Articulador1.mp4,Melhorar um pouco mais,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Melhorar um pouco mais_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mais antigo_Articulador1.mp4,Mais antigo,Articulador1,404,59.9401,6.7401,1280,720,1.0,OK,v-librasil/Mais antigo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Espinha_Articulador1.mp4,Espinha,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Espinha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fruta_Articulador1.mp4,Fruta,Articulador1,173,29.97,5.7724,1920,1080,1.0,OK,v-librasil/Fruta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mas_Articulador1.mp4,Mas,Articulador1,126,29.97,4.2042,1920,1080,1.0,OK,v-librasil/Mas_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cueca_Articulador1.mp4,Cueca,Articulador1,326,60.0,5.4333,1920,1080,1.0,OK,v-librasil/Cueca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sucesso_Articulador1.mp4,Sucesso,Articulador1,149,29.97,4.9716,1920,1080,1.0,OK,v-librasil/Sucesso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sábado_Articulador1.mp4,Sábado,Articulador1,158,29.97,5.2719,1920,1080,1.0,OK,v-librasil/Sábado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Muito rápido_Articulador1.mp4,Muito rápido,Articulador1,152,29.97,5.0717,1920,1080,1.0,OK,v-librasil/Muito rápido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Boxe (esporte)_Articulador1.mp4,Boxe (esporte),Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Boxe (esporte)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Flauta_Articulador1.mp4,Flauta,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Flauta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Avaliar_Articulador1.mp4,Avaliar,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Avaliar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Passado_Articulador1.mp4,Passado,Articulador1,138,29.97,4.6046,1920,1080,1.0,OK,v-librasil/Passado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bloquear_Articulador1.mp4,Bloquear,Articulador1,252,60.0,4.2,1920,1080,1.0,OK,v-librasil/Bloquear_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Economizar dinheiro_Articulador1.mp4,Economizar dinheiro,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Economizar dinheiro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Menos_Articulador1.mp4,Menos,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Menos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Desistir_Articulador1.mp4,Desistir,Articulador1,257,60.0,4.2833,1920,1080,1.0,OK,v-librasil/Desistir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bêbado_Articulador1.mp4,Bêbado,Articulador1,212,29.97,7.0737,1920,1080,1.0,OK,v-librasil/Bêbado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nove_Articulador1.mp4,Nove,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Nove_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rede_Articulador1.mp4,Rede,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Rede_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Agora_Articulador1.mp4,Agora,Articulador1,133,29.97,4.4378,1920,1080,1.0,OK,v-librasil/Agora_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Distribuir_Articulador1.mp4,Distribuir,Articulador1,141,29.97,4.7047,1920,1080,1.0,OK,v-librasil/Distribuir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pouco_Articulador1.mp4,Pouco,Articulador1,129,29.97,4.3043,1920,1080,1.0,OK,v-librasil/Pouco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fechar a porta_Articulador1.mp4,Fechar a porta,Articulador1,357,60.0,5.95,1920,1080,1.0,OK,v-librasil/Fechar a porta_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Livra-se_Articulador1.mp4,Livra-se,Articulador1,251,60.0,4.1833,1920,1080,1.0,OK,v-librasil/Livra-se_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Passar_Articulador1.mp4,Passar,Articulador1,73,29.97,2.4358,1920,1080,1.0,OK,v-librasil/Passar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Academia_Articulador1.mp4,Academia,Articulador1,187,29.97,6.2396,1920,1080,1.0,OK,v-librasil/Academia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Leite_Articulador1.mp4,Leite,Articulador1,131,29.97,4.371,1920,1080,1.0,OK,v-librasil/Leite_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mais do que_Articulador1.mp4,Mais do que,Articulador1,124,29.97,4.1375,1920,1080,1.0,OK,v-librasil/Mais do que_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Armário_Articulador1.mp4,Armário,Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Armário_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mil_Articulador1.mp4,Mil,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Mil_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Costurar_Articulador1.mp4,Costurar,Articulador1,378,59.9401,6.3063,1280,720,1.0,OK,v-librasil/Costurar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ponte_Articulador1.mp4,Ponte,Articulador1,190,29.97,6.3397,1920,1080,1.0,OK,v-librasil/Ponte_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dicionário_Articulador1.mp4,Dicionário,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Dicionário_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chão_Articulador1.mp4,Chão,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Chão_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ponta pé_Articulador1.mp4,Ponta pé,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Ponta pé_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sofrer_Articulador1.mp4,Sofrer,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Sofrer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Relatório_Articulador1.mp4,Relatório,Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Relatório_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Leve_Articulador1.mp4,Leve,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Leve_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Defender (proteger)_Articulador1.mp4,Defender (proteger),Articulador1,137,29.97,4.5712,1920,1080,1.0,OK,v-librasil/Defender (proteger)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rato_Articulador1.mp4,Rato,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Rato_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ciência_Articulador1.mp4,Ciência,Articulador1,308,60.0,5.1333,1920,1080,1.0,OK,v-librasil/Ciência_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Primo_Articulador1.mp4,Primo,Articulador1,151,29.97,5.0384,1920,1080,1.0,OK,v-librasil/Primo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pessoa malvada_Articulador1.mp4,Pessoa malvada,Articulador1,199,29.97,6.64,1920,1080,1.0,OK,v-librasil/Pessoa malvada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Machucar_Articulador1.mp4,Machucar,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Machucar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Biologia_Articulador1.mp4,Biologia,Articulador1,299,60.0,4.9833,1920,1080,1.0,OK,v-librasil/Biologia_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escurecer_Articulador1.mp4,Escurecer,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Escurecer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Problema_Articulador1.mp4,Problema,Articulador1,183,29.97,6.1061,1920,1080,1.0,OK,v-librasil/Problema_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estado_Articulador1.mp4,Estado,Articulador1,321,60.0,5.35,1920,1080,1.0,OK,v-librasil/Estado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Serviço_Articulador1.mp4,Serviço,Articulador1,294,59.9401,4.9049,1280,720,1.0,OK,v-librasil/Serviço_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Norte_Articulador1.mp4,Norte,Articulador1,159,29.97,5.3053,1920,1080,1.0,OK,v-librasil/Norte_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Calça_Articulador1.mp4,Calça,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Calça_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Coração_Articulador1.mp4,Coração,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Coração_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Anunciar_Articulador1.mp4,Anunciar,Articulador1,397,60.0,6.6167,1920,1080,1.0,OK,v-librasil/Anunciar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dever de casa_Articulador1.mp4,Dever de casa,Articulador1,388,60.0,6.4667,1920,1080,1.0,OK,v-librasil/Dever de casa_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Uma vez_Articulador1.mp4,Uma vez,Articulador1,191,29.97,6.373,1920,1080,1.0,OK,v-librasil/Uma vez_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pesado_Articulador1.mp4,Pesado,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Pesado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Preocupação_Articulador1.mp4,Preocupação,Articulador1,180,29.97,6.006,1920,1080,1.0,OK,v-librasil/Preocupação_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Revista_Articulador1.mp4,Revista,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Revista_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Fascinar_Articulador1.mp4,Fascinar,Articulador1,333,59.9401,5.5556,1920,1080,1.0,OK,v-librasil/Fascinar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Escola_Articulador1.mp4,Escola,Articulador1,259,60.0,4.3167,1920,1080,1.0,OK,v-librasil/Escola_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Consertar_Articulador1.mp4,Consertar,Articulador1,176,29.97,5.8725,1920,1080,1.0,OK,v-librasil/Consertar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mergulho_Articulador1.mp4,Mergulho,Articulador1,169,29.97,5.639,1920,1080,1.0,OK,v-librasil/Mergulho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ligar algo_Articulador1.mp4,Ligar algo,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Ligar algo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Currículo_Articulador1.mp4,Currículo,Articulador1,145,29.97,4.8382,1920,1080,1.0,OK,v-librasil/Currículo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Importante_Articulador1.mp4,Importante,Articulador1,199,29.97,6.64,1920,1080,1.0,OK,v-librasil/Importante_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dor de ouvido_Articulador1.mp4,Dor de ouvido,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Dor de ouvido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Grande sucesso_Articulador1.mp4,Grande sucesso,Articulador1,310,60.0,5.1667,1920,1080,1.0,OK,v-librasil/Grande sucesso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Guerra_Articulador1.mp4,Guerra,Articulador1,187,60.0,3.1167,1920,1080,1.0,OK,v-librasil/Guerra_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Diploma_Articulador1.mp4,Diploma,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Diploma_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Aparelho auditivo_Articulador1.mp4,Aparelho auditivo,Articulador1,180,29.97,6.006,1920,1080,1.0,OK,v-librasil/Aparelho auditivo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Técnico_Articulador1.mp4,Técnico,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Técnico_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Matemática_Articulador1.mp4,Matemática,Articulador1,174,29.97,5.8058,1920,1080,1.0,OK,v-librasil/Matemática_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ver_Articulador1.mp4,Ver,Articulador1,291,59.9401,4.8548,1280,720,1.0,OK,v-librasil/Ver_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Computador portátil_Articulador1.mp4,Computador portátil,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Computador portátil_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Nada_Articulador1.mp4,Nada,Articulador1,321,60.0,5.35,1920,1080,1.0,OK,v-librasil/Nada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Educado_Articulador1.mp4,Educado,Articulador1,165,29.97,5.5055,1920,1080,1.0,OK,v-librasil/Educado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Assim_Articulador1.mp4,Assim,Articulador1,125,29.97,4.1708,1920,1080,1.0,OK,v-librasil/Assim_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sanduíche_Articulador1.mp4,Sanduíche,Articulador1,180,29.97,6.006,1920,1080,1.0,OK,v-librasil/Sanduíche_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Chuva_Articulador1.mp4,Chuva,Articulador1,194,29.97,6.4731,1920,1080,1.0,OK,v-librasil/Chuva_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Substituir_Articulador1.mp4,Substituir,Articulador1,280,59.9401,4.6713,1920,1080,1.0,OK,v-librasil/Substituir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Toda quarta-feira_Articulador1.mp4,Toda quarta-feira,Articulador1,242,60.0,4.0333,1920,1080,1.0,OK,v-librasil/Toda quarta-feira_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tímido_Articulador1.mp4,Tímido,Articulador1,382,59.9401,6.373,1280,720,1.0,OK,v-librasil/Tímido_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cordão (colar)_Articulador1.mp4,Cordão (colar),Articulador1,158,29.97,5.2719,1920,1080,1.0,OK,v-librasil/Cordão (colar)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pênis_Articulador1.mp4,Pênis,Articulador1,162,29.97,5.4054,1920,1080,1.0,OK,v-librasil/Pênis_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sozinho_Articulador1.mp4,Sozinho,Articulador1,110,29.97,3.6703,1920,1080,1.0,OK,v-librasil/Sozinho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estimular_Articulador1.mp4,Estimular,Articulador1,363,60.0,6.05,1920,1080,1.0,OK,v-librasil/Estimular_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Bronzeamento_Articulador1.mp4,Bronzeamento,Articulador1,581,60.0,9.6833,1920,1080,1.0,OK,v-librasil/Bronzeamento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Restaurante_Articulador1.mp4,Restaurante,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Restaurante_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Lento_Articulador1.mp4,Lento,Articulador1,404,59.9401,6.7401,1280,720,1.0,OK,v-librasil/Lento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Abelha_Articulador1.mp4,Abelha,Articulador1,290,60.0,4.8333,1920,1080,1.0,OK,v-librasil/Abelha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dormitório_Articulador1.mp4,Dormitório,Articulador1,201,29.97,6.7067,1920,1080,1.0,OK,v-librasil/Dormitório_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Não poder_Articulador1.mp4,Não poder,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Não poder_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sacudir_Articulador1.mp4,Sacudir,Articulador1,273,60.0,4.55,1920,1080,1.0,OK,v-librasil/Sacudir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sobrinha_Articulador1.mp4,Sobrinha,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Sobrinha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mochila_Articulador1.mp4,Mochila,Articulador1,139,29.97,4.638,1920,1080,1.0,OK,v-librasil/Mochila_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sangue_Articulador1.mp4,Sangue,Articulador1,196,29.97,6.5399,1920,1080,1.0,OK,v-librasil/Sangue_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comer com faca_Articulador1.mp4,Comer com faca,Articulador1,160,29.97,5.3387,1920,1080,1.0,OK,v-librasil/Comer com faca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pobre_Articulador1.mp4,Pobre,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Pobre_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ideia igual_Articulador1.mp4,Ideia igual,Articulador1,257,60.0,4.2833,1920,1080,1.0,OK,v-librasil/Ideia igual_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Saber_Articulador1.mp4,Saber,Articulador1,135,29.97,4.5045,1920,1080,1.0,OK,v-librasil/Saber_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Contra_Articulador1.mp4,Contra,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Contra_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Claro_Articulador1.mp4,Claro,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Claro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cotovelo_Articulador1.mp4,Cotovelo,Articulador1,173,29.97,5.7724,1920,1080,1.0,OK,v-librasil/Cotovelo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Verde_Articulador1.mp4,Verde,Articulador1,201,29.97,6.7067,1920,1080,1.0,OK,v-librasil/Verde_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sorvete_Articulador1.mp4,Sorvete,Articulador1,163,29.97,5.4388,1920,1080,1.0,OK,v-librasil/Sorvete_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Andorinha_Articulador1.mp4,Andorinha,Articulador1,391,59.9401,6.5232,1920,1080,1.0,OK,v-librasil/Andorinha_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Virgem Maria_Articulador1.mp4,Virgem Maria,Articulador1,217,29.97,7.2406,1920,1080,1.0,OK,v-librasil/Virgem Maria_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Recusar_Articulador1.mp4,Recusar,Articulador1,130,29.97,4.3377,1920,1080,1.0,OK,v-librasil/Recusar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Diálogo_Articulador1.mp4,Diálogo,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Diálogo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Decidir_Articulador1.mp4,Decidir,Articulador1,109,29.97,3.637,1920,1080,1.0,OK,v-librasil/Decidir_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Gotejamento_Articulador1.mp4,Gotejamento,Articulador1,207,29.97,6.9069,1920,1080,1.0,OK,v-librasil/Gotejamento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Amigo_Articulador1.mp4,Amigo,Articulador1,146,29.97,4.8715,1920,1080,1.0,OK,v-librasil/Amigo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Passeio_Articulador1.mp4,Passeio,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Passeio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Preencher_Articulador1.mp4,Preencher,Articulador1,186,29.97,6.2062,1920,1080,1.0,OK,v-librasil/Preencher_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ainda_Articulador1.mp4,Ainda,Articulador1,326,60.0,5.4333,1920,1080,1.0,OK,v-librasil/Ainda_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Mãos_Articulador1.mp4,Mãos,Articulador1,156,29.97,5.2052,1920,1080,1.0,OK,v-librasil/Mãos_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Com sede_Articulador1.mp4,Com sede,Articulador1,199,59.9401,3.32,1920,1080,1.0,OK,v-librasil/Com sede_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Enviar_Articulador1.mp4,Enviar,Articulador1,351,59.9401,5.8559,1280,720,1.0,OK,v-librasil/Enviar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Colégio_Articulador1.mp4,Colégio,Articulador1,361,60.0,6.0167,1920,1080,1.0,OK,v-librasil/Colégio_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vaca_Articulador1.mp4,Vaca,Articulador1,171,29.97,5.7057,1920,1080,1.0,OK,v-librasil/Vaca_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Louco_Articulador1.mp4,Louco,Articulador1,154,29.97,5.1385,1920,1080,1.0,OK,v-librasil/Louco_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Oeste_Articulador1.mp4,Oeste,Articulador1,263,60.0,4.3833,1920,1080,1.0,OK,v-librasil/Oeste_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Calouro_Articulador1.mp4,Calouro,Articulador1,176,29.97,5.8725,1920,1080,1.0,OK,v-librasil/Calouro_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Pesquisar_Articulador1.mp4,Pesquisar,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Pesquisar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Falso_Articulador1.mp4,Falso,Articulador1,166,29.97,5.5389,1920,1080,1.0,OK,v-librasil/Falso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Impulso (Desejo)_Articulador1.mp4,Impulso (Desejo),Articulador1,144,29.97,4.8048,1920,1080,1.0,OK,v-librasil/Impulso (Desejo)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Rã (sapo)_Articulador1.mp4,Rã (sapo),Articulador1,177,29.97,5.9059,1920,1080,1.0,OK,v-librasil/Rã (sapo)_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Tribunal_Articulador1.mp4,Tribunal,Articulador1,204,29.97,6.8068,1920,1080,1.0,OK,v-librasil/Tribunal_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Principal_Articulador1.mp4,Principal,Articulador1,153,29.97,5.1051,1920,1080,1.0,OK,v-librasil/Principal_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Dizer_Articulador1.mp4,Dizer,Articulador1,266,60.0,4.4333,1920,1080,1.0,OK,v-librasil/Dizer_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Geração atrás_Articulador1.mp4,Geração atrás,Articulador1,206,29.97,6.8735,1920,1080,1.0,OK,v-librasil/Geração atrás_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Segredo_Articulador1.mp4,Segredo,Articulador1,351,60.0,5.85,1920,1080,1.0,OK,v-librasil/Segredo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Colaborar_Articulador1.mp4,Colaborar,Articulador1,161,29.97,5.372,1920,1080,1.0,OK,v-librasil/Colaborar_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ego_Articulador1.mp4,Ego,Articulador1,184,29.97,6.1395,1920,1080,1.0,OK,v-librasil/Ego_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Porcentagem_Articulador1.mp4,Porcentagem,Articulador1,143,29.97,4.7714,1920,1080,1.0,OK,v-librasil/Porcentagem_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Estrela_Articulador1.mp4,Estrela,Articulador1,366,60.0,6.1,1920,1080,1.0,OK,v-librasil/Estrela_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Comer à noite_Articulador1.mp4,Comer à noite,Articulador1,193,29.97,6.4398,1920,1080,1.0,OK,v-librasil/Comer à noite_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra T_Articulador1.mp4,Letra T,Articulador1,344,59.9401,5.7391,1920,1080,1.0,OK,v-librasil/Letra T_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Giz_Articulador1.mp4,Giz,Articulador1,517,60.0,8.6167,1920,1080,1.0,OK,v-librasil/Giz_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Sujo_Articulador1.mp4,Sujo,Articulador1,142,29.97,4.7381,1920,1080,1.0,OK,v-librasil/Sujo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Agasalho_Articulador1.mp4,Agasalho,Articulador1,371,59.9401,6.1895,1920,1080,1.0,OK,v-librasil/Agasalho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Cola_Articulador1.mp4,Cola,Articulador1,175,29.97,5.8392,1920,1080,1.0,OK,v-librasil/Cola_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Às vezes_Articulador1.mp4,Às vezes,Articulador1,140,29.97,4.6713,1920,1080,1.0,OK,v-librasil/Às vezes_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Internet_Articulador1.mp4,Internet,Articulador1,176,29.97,5.8725,1920,1080,1.0,OK,v-librasil/Internet_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Água congelada_Articulador1.mp4,Água congelada,Articulador1,155,29.97,5.1718,1920,1080,1.0,OK,v-librasil/Água congelada_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Círculo_Articulador1.mp4,Círculo,Articulador1,188,29.97,6.2729,1920,1080,1.0,OK,v-librasil/Círculo_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Individual_Articulador1.mp4,Individual,Articulador1,172,29.97,5.7391,1920,1080,1.0,OK,v-librasil/Individual_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Vento_Articulador1.mp4,Vento,Articulador1,313,60.0,5.2167,1920,1080,1.0,OK,v-librasil/Vento_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Letra Q_Articulador1.mp4,Letra Q,Articulador1,168,29.97,5.6056,1920,1080,1.0,OK,v-librasil/Letra Q_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Ocupado_Articulador1.mp4,Ocupado,Articulador1,124,29.97,4.1375,1920,1080,1.0,OK,v-librasil/Ocupado_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Doloroso_Articulador1.mp4,Doloroso,Articulador1,346,60.0,5.7667,1920,1080,1.0,OK,v-librasil/Doloroso_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Enviar e-mail_Articulador1.mp4,Enviar e-mail,Articulador1,380,59.9401,6.3397,1280,720,0.9947,OK,v-librasil/Enviar e-mail_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Barulho_Articulador1.mp4,Barulho,Articulador1,123,29.97,4.1041,1920,1080,1.0,OK,v-librasil/Barulho_Articulador1.npy,v-librasil__Articulador1
+v-librasil,Jogar futebol_Articulador1.mp4,Jogar futebol,Articulador1,167,29.97,5.5722,1920,1080,1.0,OK,v-librasil/Jogar futebol_Articulador1.npy,v-librasil__Articulador1

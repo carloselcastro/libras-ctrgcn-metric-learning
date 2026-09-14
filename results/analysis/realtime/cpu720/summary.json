@@ -1,0 +1,51 @@
+{
+  "repo": "ibmectech/minds-libras-raw",
+  "n_videos": 40,
+  "checkpoint": "results/ctrgcn_minds_only/best.pt",
+  "device": "cpu",
+  "accuracy_closedset": 0.9,
+  "mp_per_frame_ms": {
+    "mean": 30.128999999999998,
+    "std": 1.786128602485102,
+    "min": 27.33,
+    "max": 36.16,
+    "median": 29.7
+  },
+  "inference_ms": {
+    "mean": 111.9025,
+    "std": 37.06533170096505,
+    "min": 35.46,
+    "max": 168.41,
+    "median": 117.53
+  },
+  "preprocess_ms": {
+    "mean": 1.326,
+    "std": 0.8840054530519826,
+    "min": 0.73,
+    "max": 6.09,
+    "median": 1.01
+  },
+  "duration_s": {
+    "mean": 4.495825,
+    "std": 0.8880948750281594,
+    "min": 2.669,
+    "max": 6.867,
+    "median": 4.586
+  },
+  "total_processing_s": {
+    "mean": 4.8778999999999995,
+    "std": 0.9027102724005281,
+    "min": 2.957,
+    "max": 7.06,
+    "median": 4.9510000000000005
+  },
+  "realtime_factor": {
+    "mean": 0.920975,
+    "std": 0.04769319012831268,
+    "min": 0.784,
+    "max": 0.995,
+    "median": 0.931
+  },
+  "frame_budget_30fps_ms": 33.333333333333336,
+  "n_videos_realtime_capable": 0
+}

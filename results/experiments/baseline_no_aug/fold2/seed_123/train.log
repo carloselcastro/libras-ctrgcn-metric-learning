@@ -1,0 +1,65 @@
+Tag:        baseline_no_aug/fold2/seed_123
+Fold:       splits/loo/fold2
+Device:     cuda
+Hyperparams: {"fold_dir": "splits/loo/fold2", "landmarks_dir": "./landmarks", "results_dir": "results/experiments", "tag": "baseline_no_aug/fold2/seed_123", "epochs": 40, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "use_pk": false, "pk_p": 8, "pk_k": 2, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 123, "device": "auto", "best_by": "combined", "minds_only": false, "v_only": false, "smoke": false}
+
+Train:   3050    Val: 454    Gallery: 2650    Test: 1268
+Classes (train): 1339
+Parâmetros totais: 1.47M  (backbone: 1.03M)
+
+Iniciando treino — 40 épocas
+
+ep   1/40 (140.7s) | loss 4.650 arc 13.917 sup 0.475 acc 0.011 | minds 0.135  v-top1 0.016  v-top5 0.055  *best*
+ep   2/40 (141.7s) | loss 3.953 arc 12.634 sup 0.163 acc 0.034 | minds 0.310  v-top1 0.016  v-top5 0.075  *best*
+ep   3/40 (140.2s) | loss 3.720 arc 12.047 sup 0.106 acc 0.057 | minds 0.315  v-top1 0.024  v-top5 0.059  *best*
+ep   4/40 (140.1s) | loss 3.580 arc 11.608 sup 0.098 acc 0.077 | minds 0.415  v-top1 0.024  v-top5 0.063  *best*
+ep   5/40 (140.1s) | loss 3.449 arc 11.215 sup 0.084 acc 0.101 | minds 0.515  v-top1 0.024  v-top5 0.083  *best*
+ep   6/40 (140.1s) | loss 3.278 arc 10.700 sup 0.068 acc 0.113 | minds 0.570  v-top1 0.035  v-top5 0.083  *best*
+ep   7/40 (140.0s) | loss 3.171 arc 10.317 sup 0.076 acc 0.134 | minds 0.640  v-top1 0.024  v-top5 0.091  *best*
+ep   8/40 (140.0s) | loss 3.066 arc 9.979 sup 0.072 acc 0.151 | minds 0.645  v-top1 0.035  v-top5 0.122  *best*
+ep   9/40 (140.0s) | loss 2.975 arc 9.631 sup 0.085 acc 0.187 | minds 0.660  v-top1 0.039  v-top5 0.106  *best*
+ep  10/40 (140.0s) | loss 2.863 arc 9.284 sup 0.078 acc 0.211 | minds 0.725  v-top1 0.024  v-top5 0.102  *best*
+ep  11/40 (140.0s) | loss 2.728 arc 8.910 sup 0.055 acc 0.253 | minds 0.790  v-top1 0.020  v-top5 0.110  *best*
+ep  12/40 (140.0s) | loss 2.613 arc 8.584 sup 0.038 acc 0.300 | minds 0.720  v-top1 0.031  v-top5 0.126
+ep  13/40 (139.9s) | loss 2.543 arc 8.339 sup 0.041 acc 0.353 | minds 0.760  v-top1 0.075  v-top5 0.126  *best*
+ep  14/40 (140.0s) | loss 2.475 arc 8.039 sup 0.063 acc 0.399 | minds 0.770  v-top1 0.051  v-top5 0.134
+ep  15/40 (139.9s) | loss 2.414 arc 7.857 sup 0.057 acc 0.454 | minds 0.760  v-top1 0.075  v-top5 0.142
+ep  16/40 (139.9s) | loss 2.342 arc 7.631 sup 0.053 acc 0.514 | minds 0.825  v-top1 0.083  v-top5 0.165  *best*
+ep  17/40 (139.9s) | loss 2.267 arc 7.380 sup 0.053 acc 0.582 | minds 0.840  v-top1 0.079  v-top5 0.173  *best*
+ep  18/40 (139.8s) | loss 2.210 arc 7.133 sup 0.070 acc 0.644 | minds 0.840  v-top1 0.091  v-top5 0.181  *best*
+ep  19/40 (139.8s) | loss 2.118 arc 6.867 sup 0.058 acc 0.715 | minds 0.880  v-top1 0.091  v-top5 0.161  *best*
+ep  20/40 (139.8s) | loss 2.030 arc 6.617 sup 0.045 acc 0.776 | minds 0.850  v-top1 0.098  v-top5 0.185
+ep  21/40 (139.9s) | loss 1.966 arc 6.414 sup 0.042 acc 0.805 | minds 0.820  v-top1 0.087  v-top5 0.165
+ep  22/40 (139.9s) | loss 1.882 arc 6.144 sup 0.039 acc 0.854 | minds 0.820  v-top1 0.102  v-top5 0.185
+ep  23/40 (139.9s) | loss 1.856 arc 5.979 sup 0.062 acc 0.886 | minds 0.795  v-top1 0.079  v-top5 0.181
+ep  24/40 (139.8s) | loss 1.779 arc 5.739 sup 0.058 acc 0.909 | minds 0.835  v-top1 0.083  v-top5 0.169
+ep  25/40 (139.8s) | loss 1.683 arc 5.495 sup 0.034 acc 0.932 | minds 0.815  v-top1 0.075  v-top5 0.185
+ep  26/40 (139.9s) | loss 1.625 arc 5.264 sup 0.046 acc 0.943 | minds 0.805  v-top1 0.094  v-top5 0.189
+ep  27/40 (139.8s) | loss 1.566 arc 5.085 sup 0.041 acc 0.963 | minds 0.790  v-top1 0.083  v-top5 0.173
+ep  28/40 (139.9s) | loss 1.496 arc 4.838 sup 0.044 acc 0.973 | minds 0.850  v-top1 0.087  v-top5 0.177
+ep  29/40 (139.8s) | loss 1.448 arc 4.674 sup 0.045 acc 0.976 | minds 0.855  v-top1 0.091  v-top5 0.181
+ep  30/40 (139.9s) | loss 1.401 arc 4.514 sup 0.046 acc 0.983 | minds 0.830  v-top1 0.087  v-top5 0.177
+ep  31/40 (139.8s) | loss 1.326 arc 4.307 sup 0.034 acc 0.985 | minds 0.865  v-top1 0.094  v-top5 0.181
+ep  32/40 (139.8s) | loss 1.293 arc 4.190 sup 0.036 acc 0.990 | minds 0.870  v-top1 0.094  v-top5 0.169
+ep  33/40 (139.9s) | loss 1.247 arc 4.040 sup 0.035 acc 0.988 | minds 0.835  v-top1 0.091  v-top5 0.181
+ep  34/40 (139.8s) | loss 1.207 arc 3.925 sup 0.029 acc 0.989 | minds 0.855  v-top1 0.091  v-top5 0.189
+ep  35/40 (139.8s) | loss 1.201 arc 3.836 sup 0.050 acc 0.993 | minds 0.810  v-top1 0.091  v-top5 0.173
+ep  36/40 (139.8s) | loss 1.175 arc 3.780 sup 0.041 acc 0.993 | minds 0.885  v-top1 0.087  v-top5 0.189  *best*
+ep  37/40 (139.8s) | loss 1.154 arc 3.704 sup 0.042 acc 0.993 | minds 0.845  v-top1 0.087  v-top5 0.169
+ep  38/40 (139.8s) | loss 1.128 arc 3.647 sup 0.034 acc 0.994 | minds 0.855  v-top1 0.094  v-top5 0.173
+ep  39/40 (139.8s) | loss 1.126 arc 3.665 sup 0.026 acc 0.993 | minds 0.845  v-top1 0.083  v-top5 0.193
+ep  40/40 (139.8s) | loss 1.106 arc 3.590 sup 0.029 acc 0.996 | minds 0.850  v-top1 0.098  v-top5 0.173
+
+Treino concluído em 93.3 min. Best (combined): 0.4858
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais — tag=baseline_no_aug/fold2/seed_123 (fold fold2) ===
+Best epoch:        36
+Best combined: 0.4858
+
+TEST minds top-1:    0.8900
+TEST v-librasil top-1: 0.0468
+TEST v-librasil top-5: 0.1330
+
+hyperparams: {"fold_dir": "splits/loo/fold2", "landmarks_dir": "./landmarks", "results_dir": "results/experiments", "tag": "baseline_no_aug/fold2/seed_123", "epochs": 40, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "use_pk": false, "pk_p": 8, "pk_k": 2, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 123, "device": "auto", "best_by": "combined", "minds_only": false, "v_only": false, "smoke": false}

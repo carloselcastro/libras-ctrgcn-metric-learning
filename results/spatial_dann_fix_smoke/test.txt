@@ -1,0 +1,9 @@
+=== Resultados finais -- tag=spatial_dann_fix_smoke (fold fold1) ===
+Best epoch:        1
+Best combined: 0.0000
+
+TEST minds top-1:        0.0000
+TEST v-librasil top-1:   0.0000
+TEST v-librasil top-5:   0.0000
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "spatial_dann_fix_smoke", "epochs": 3, "warmup_epochs": 5, "batch_size": 32, "accum_steps": 2, "lr": 0.0003, "weight_decay": 0.01, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.07, "arc_margin": 0.3, "arc_scale": 30.0, "lambda_dann": 0.1, "max_len": 128, "d_spatial": 64, "n_spatial_heads": 4, "n_spatial_layers": 2, "d_model": 256, "n_temporal_heads": 8, "n_temporal_layers": 4, "dropout": 0.2, "num_workers": 0, "seed": 42, "device": "auto", "best_by": "combined", "smoke": true}

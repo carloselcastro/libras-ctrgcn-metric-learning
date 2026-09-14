@@ -1,0 +1,30 @@
+Tag:        pk_smoke
+Fold:       splits/loo/fold1
+Device:     cuda
+Hyperparams: {"fold_dir": "./splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "pk_smoke", "epochs": 1, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.0005, "lambda_arc": 0.1, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "use_pk": true, "pk_p": 8, "pk_k": 2, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "v_top1", "smoke": true}
+
+Train:   200    Val: 80    Gallery: 200    Test: 80
+Classes (train): 183
+  val: filtrei 54 amostras de classes não vistas
+  test: filtrei 62 amostras de classes não vistas
+  gallery: filtrei 173 amostras de classes não vistas
+PK sampler ativado: {'n_classes': 183, 'classes_com_>=K_amostras': 13, 'classes_com_<K_amostras (reposicao)': 170, 'amostras_total': 200, 'passos_por_epoca': 12, 'batch_efetivo': 16}
+Parâmetros totais: 1.18M  (backbone: 1.03M)
+
+Iniciando treino — 1 épocas
+
+ep   1/1 (8.6s) | loss 4.605 arc 12.476 sup 3.357 acc 0.000 | minds 0.000  v-top1 0.000  v-top5 0.000  *best*
+
+Treino concluído em 0.1 min. Best (v_top1): 0.0000
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais — tag=pk_smoke (fold fold1) ===
+Best epoch:        1
+Best v_top1: 0.0000
+
+TEST minds top-1:    0.0000
+TEST v-librasil top-1: 0.0000
+TEST v-librasil top-5: 0.1429
+
+hyperparams: {"fold_dir": "./splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "pk_smoke", "epochs": 1, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.0005, "lambda_arc": 0.1, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "use_pk": true, "pk_p": 8, "pk_k": 2, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "v_top1", "smoke": true}

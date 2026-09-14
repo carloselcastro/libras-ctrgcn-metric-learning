@@ -1,0 +1,12 @@
+=== Resultados finais — tag=baseline ===
+with_augment: False
+best_val_acc: 0.1766
+test_loss:    6.1907
+
+Subset                    N       Acc
+----------------------------------------
+Global                  767    0.1982
+minds-libras            200    0.7300
+v-librasil              567    0.0106
+
+hyperparams: {"splits_dir": "./splits/merged", "landmarks_dir": "./landmarks", "results_dir": "./results", "aug_csv": "./landmarks/master_landmarks_aug_v-librasil.csv", "with_augment": false, "epochs": 40, "batch_size": 64, "lr": 0.001, "weight_decay": 0.0001, "t_fix": 60, "hidden": 128, "n_blocks": 3, "dropout": 0.3, "num_workers": 4, "seed": 42, "tag": "baseline", "device": "auto"}

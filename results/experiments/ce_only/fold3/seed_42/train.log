@@ -1,0 +1,64 @@
+Tag:        ce_only/fold3/seed_42
+Fold:       splits/loo/fold3
+Aug-mode:   none
+Device:     cuda
+Hyperparams: {"fold_dir": "splits/loo/fold3", "landmarks_dir": "./landmarks", "results_dir": "results/experiments", "tag": "ce_only/fold3/seed_42", "aug_mode": "none", "epochs": 40, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}
+
+Backbone params: 1.03M
+Classes: 1339
+
+ep   1/40 (86.1s) | loss 7.057 acc 0.009 | minds 0.120  v-top1 0.012  v-top5 0.016  *best*
+ep   2/40 (85.5s) | loss 6.760 acc 0.012 | minds 0.100  v-top1 0.008  v-top5 0.008
+ep   3/40 (85.4s) | loss 6.684 acc 0.026 | minds 0.140  v-top1 0.004  v-top5 0.008  *best*
+ep   4/40 (85.4s) | loss 6.599 acc 0.030 | minds 0.205  v-top1 0.008  v-top5 0.008  *best*
+ep   5/40 (85.3s) | loss 6.522 acc 0.034 | minds 0.200  v-top1 0.004  v-top5 0.012
+ep   6/40 (85.3s) | loss 6.379 acc 0.045 | minds 0.225  v-top1 0.004  v-top5 0.004  *best*
+ep   7/40 (85.3s) | loss 6.218 acc 0.047 | minds 0.320  v-top1 0.008  v-top5 0.012  *best*
+ep   8/40 (85.3s) | loss 6.024 acc 0.054 | minds 0.225  v-top1 0.008  v-top5 0.016
+ep   9/40 (85.3s) | loss 5.798 acc 0.058 | minds 0.340  v-top1 0.012  v-top5 0.019  *best*
+ep  10/40 (85.2s) | loss 5.530 acc 0.078 | minds 0.285  v-top1 0.004  v-top5 0.019
+ep  11/40 (85.2s) | loss 5.278 acc 0.088 | minds 0.440  v-top1 0.008  v-top5 0.019  *best*
+ep  12/40 (85.2s) | loss 4.987 acc 0.114 | minds 0.300  v-top1 0.016  v-top5 0.043
+ep  13/40 (85.3s) | loss 4.745 acc 0.134 | minds 0.505  v-top1 0.012  v-top5 0.031  *best*
+ep  14/40 (85.6s) | loss 4.509 acc 0.155 | minds 0.470  v-top1 0.019  v-top5 0.047
+ep  15/40 (85.4s) | loss 4.261 acc 0.191 | minds 0.425  v-top1 0.016  v-top5 0.031
+ep  16/40 (85.4s) | loss 3.994 acc 0.223 | minds 0.425  v-top1 0.016  v-top5 0.039
+ep  17/40 (85.4s) | loss 3.781 acc 0.263 | minds 0.545  v-top1 0.019  v-top5 0.035  *best*
+ep  18/40 (85.6s) | loss 3.537 acc 0.303 | minds 0.580  v-top1 0.016  v-top5 0.031  *best*
+ep  19/40 (85.3s) | loss 3.309 acc 0.349 | minds 0.595  v-top1 0.008  v-top5 0.039  *best*
+ep  20/40 (85.5s) | loss 3.099 acc 0.397 | minds 0.600  v-top1 0.012  v-top5 0.039  *best*
+ep  21/40 (85.4s) | loss 2.834 acc 0.467 | minds 0.540  v-top1 0.016  v-top5 0.043
+ep  22/40 (85.3s) | loss 2.627 acc 0.519 | minds 0.585  v-top1 0.016  v-top5 0.047
+ep  23/40 (85.5s) | loss 2.457 acc 0.575 | minds 0.605  v-top1 0.019  v-top5 0.051  *best*
+ep  24/40 (85.4s) | loss 2.239 acc 0.623 | minds 0.545  v-top1 0.016  v-top5 0.054
+ep  25/40 (85.4s) | loss 2.090 acc 0.677 | minds 0.570  v-top1 0.016  v-top5 0.051
+ep  26/40 (85.3s) | loss 1.943 acc 0.719 | minds 0.580  v-top1 0.016  v-top5 0.047
+ep  27/40 (85.3s) | loss 1.839 acc 0.741 | minds 0.545  v-top1 0.027  v-top5 0.062
+ep  28/40 (85.4s) | loss 1.693 acc 0.795 | minds 0.620  v-top1 0.016  v-top5 0.058  *best*
+ep  29/40 (85.4s) | loss 1.591 acc 0.835 | minds 0.595  v-top1 0.016  v-top5 0.062
+ep  30/40 (85.4s) | loss 1.488 acc 0.860 | minds 0.620  v-top1 0.019  v-top5 0.051  *best*
+ep  31/40 (85.4s) | loss 1.400 acc 0.899 | minds 0.680  v-top1 0.019  v-top5 0.054  *best*
+ep  32/40 (85.4s) | loss 1.352 acc 0.909 | minds 0.615  v-top1 0.016  v-top5 0.066
+ep  33/40 (85.3s) | loss 1.314 acc 0.918 | minds 0.605  v-top1 0.016  v-top5 0.062
+ep  34/40 (85.3s) | loss 1.244 acc 0.938 | minds 0.635  v-top1 0.019  v-top5 0.062
+ep  35/40 (85.3s) | loss 1.242 acc 0.941 | minds 0.635  v-top1 0.016  v-top5 0.051
+ep  36/40 (85.3s) | loss 1.186 acc 0.955 | minds 0.645  v-top1 0.023  v-top5 0.051
+ep  37/40 (85.3s) | loss 1.175 acc 0.962 | minds 0.650  v-top1 0.019  v-top5 0.054
+ep  38/40 (85.3s) | loss 1.175 acc 0.960 | minds 0.640  v-top1 0.016  v-top5 0.051
+ep  39/40 (85.3s) | loss 1.167 acc 0.956 | minds 0.635  v-top1 0.016  v-top5 0.051
+ep  40/40 (85.3s) | loss 1.153 acc 0.963 | minds 0.655  v-top1 0.023  v-top5 0.054
+
+Treino concluído em 56.9 min. Best (combined): 0.3497
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais — tag=ce_only/fold3/seed_42 (fold fold3) ===
+Best epoch:        31
+Best combined: 0.3497
+
+TEST minds top-1:    0.7200
+TEST v-librasil top-1: 0.0262
+TEST v-librasil top-5: 0.0675
+TEST v-librasil top-10: 0.1143
+
+hyperparams: {"fold_dir": "splits/loo/fold3", "landmarks_dir": "./landmarks", "results_dir": "results/experiments", "tag": "ce_only/fold3/seed_42", "aug_mode": "none", "epochs": 40, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}

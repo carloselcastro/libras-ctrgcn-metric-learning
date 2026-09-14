@@ -1,0 +1,9 @@
+=== Resultados finais — tag=ctrgcn_fold1_pk (fold fold1) ===
+Best epoch:        70
+Best combined: 0.2835
+
+TEST minds top-1:    0.4700
+TEST v-librasil top-1: 0.0536
+TEST v-librasil top-5: 0.1148
+
+hyperparams: {"fold_dir": "./splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "ctrgcn_fold1_pk", "epochs": 70, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.0005, "lambda_arc": 0.1, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "use_pk": true, "pk_p": 8, "pk_k": 2, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}

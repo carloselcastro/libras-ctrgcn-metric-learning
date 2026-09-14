@@ -1,0 +1,11 @@
+=== Resultados finais — tag=sapiens2_loo_fold1 ===
+Best epoch:         22
+Best combined:0.2856
+
+TEST minds top-1:     0.6800
+TEST v-librasil top-1:0.0976
+TEST v-librasil top-5:0.2107
+
+Cobertura Sapiens2 test v-librasil: 840/1045 (80%)
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "sapiens2_dir": "./dos_alunos/landmarks_sapiens2", "results_dir": "./results", "tag": "sapiens2_loo_fold1", "epochs": 40, "warmup_epochs": 5, "patience": 15, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}

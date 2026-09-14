@@ -1,0 +1,9 @@
+=== Resultados finais — tag=dann_no_aug/fold2/seed_42 (fold fold2) ===
+Best epoch:        21
+Best combined: 0.4860
+
+TEST minds top-1:    0.9000
+TEST v-librasil top-1: 0.0478
+TEST v-librasil top-5: 0.1489
+
+hyperparams: {"fold_dir": "splits/loo/fold2", "landmarks_dir": "./landmarks", "results_dir": "results/experiments", "tag": "dann_no_aug/fold2/seed_42", "epochs": 40, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "lambda_dann": 0.1, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}

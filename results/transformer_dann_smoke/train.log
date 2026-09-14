@@ -1,0 +1,32 @@
+Tag:    transformer_dann_smoke
+Fold:   splits/loo/fold1
+Device: cuda
+Args:   {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "transformer_dann_smoke", "epochs": 40, "warmup_epochs": 5, "batch_size": 32, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.01, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "lambda_dann": 0.1, "max_len": 256, "d_model": 128, "n_heads": 8, "n_layers": 4, "ff_dim": 512, "dropout": 0.3, "num_workers": 0, "seed": 42, "device": "auto", "best_by": "combined", "smoke": true}
+
+  val: removidas 54 amostras (classes nao vistas)
+  test: removidas 62 amostras (classes nao vistas)
+  gallery: removidas 173 amostras (classes nao vistas)
+Train: 200 | Val: 26 | Gallery: 27 | Test: 18
+Classes: 183 | Signers: 6
+Ajustando normalizer no treino...
+Backbone params: 0.85M | Signers: 6
+
+Iniciando treino -- 3 epocas
+
+ep   1/3 (1.2s) | loss 6.579 arc 13.799 sup 0.449 dann 1.990 (a=0.000) acc 0.005 | minds 0.000  v-top1 0.000  v-top5 0.000  *best*
+ep   2/3 (0.7s) | loss 6.264 arc 12.698 sup 0.478 dann 1.977 (a=0.099) acc 0.016 | minds 0.000  v-top1 0.000  v-top5 0.000
+ep   3/3 (0.7s) | loss 6.297 arc 11.587 sup 0.308 dann 2.513 (a=0.100) acc 0.052 | minds 0.000  v-top1 0.000  v-top5 0.000
+
+Treino concluido em 0.0 min. Best (combined): 0.0000
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais -- tag=transformer_dann_smoke (fold fold1) ===
+Best epoch:        1
+Best combined: 0.0000
+
+TEST minds top-1:    0.0000
+TEST v-librasil top-1: 0.0000
+TEST v-librasil top-5: 0.0000
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "transformer_dann_smoke", "epochs": 3, "warmup_epochs": 5, "batch_size": 32, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.01, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "lambda_dann": 0.1, "max_len": 256, "d_model": 128, "n_heads": 8, "n_layers": 4, "ff_dim": 512, "dropout": 0.3, "num_workers": 0, "seed": 42, "device": "auto", "best_by": "combined", "smoke": true}

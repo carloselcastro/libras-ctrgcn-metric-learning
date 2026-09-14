@@ -1,0 +1,32 @@
+{
+  "config": "baseline_no_aug",
+  "n_backbones": 9,
+  "signers": [
+    "Sinalizador02",
+    "Sinalizador10"
+  ],
+  "per_signer": [
+    {
+      "signer": "Sinalizador02",
+      "n_samples": 100,
+      "top1_mean": 100.0,
+      "top1_std": 0.0,
+      "top5_mean": 100.0,
+      "top5_std": 0.0,
+      "n_backbones": 9
+    },
+    {
+      "signer": "Sinalizador10",
+      "n_samples": 100,
+      "top1_mean": 99.22222222222223,
+      "top1_std": 0.41573970964154905,
+      "top5_mean": 100.0,
+      "top5_std": 0.0,
+      "n_backbones": 9
+    }
+  ],
+  "overall_top1_mean": 99.61111111111111,
+  "overall_top1_std": 0.38888888888888573,
+  "overall_top5_mean": 100.0,
+  "overall_top5_std": 0.0
+}

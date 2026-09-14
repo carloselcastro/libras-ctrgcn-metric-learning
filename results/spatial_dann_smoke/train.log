@@ -1,0 +1,32 @@
+Tag:    spatial_dann_smoke
+Fold:   splits/loo/fold1
+Device: cuda
+Args:   {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "spatial_dann_smoke", "epochs": 40, "warmup_epochs": 5, "batch_size": 32, "accum_steps": 2, "lr": 0.0003, "weight_decay": 0.01, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.07, "arc_margin": 0.3, "arc_scale": 30.0, "lambda_dann": 0.1, "max_len": 128, "d_spatial": 64, "n_spatial_heads": 4, "n_spatial_layers": 2, "d_model": 256, "n_temporal_heads": 8, "n_temporal_layers": 4, "dropout": 0.2, "num_workers": 0, "seed": 42, "device": "auto", "best_by": "combined", "smoke": true}
+
+  val: removidas 54 amostras (classes nao vistas)
+  test: removidas 62 amostras (classes nao vistas)
+  gallery: removidas 173 amostras (classes nao vistas)
+Train:200 Val:26 Gallery:27 Test:18
+Classes:183 Signers:6
+Ajustando normalizer...
+Backbone: 3.33M params | Signers: 6
+
+Iniciando treino -- 3 epocas
+
+ep   1/3 (3.9s) | loss 9.677 arc 15.606 sup 3.186 dann 1.810 (a=0.000) acc 0.005 | minds 0.000  v-top1 0.0000  v-top5 0.0000  *best*
+ep   2/3 (3.7s) | loss 9.302 arc 14.985 sup 2.935 dann 1.871 (a=0.099) acc 0.005 | minds 0.000  v-top1 0.0000  v-top5 0.0000
+ep   3/3 (3.7s) | loss 9.679 arc 14.586 sup 2.673 dann 2.630 (a=0.100) acc 0.010 | minds 0.000  v-top1 0.0000  v-top5 0.0000
+
+Treino concluido em 0.2 min. Best (combined): 0.0000
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais -- tag=spatial_dann_smoke (fold fold1) ===
+Best epoch:        1
+Best combined: 0.0000
+
+TEST minds top-1:        0.0000
+TEST v-librasil top-1:   0.0000
+TEST v-librasil top-5:   0.0000
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "spatial_dann_smoke", "epochs": 3, "warmup_epochs": 5, "batch_size": 32, "accum_steps": 2, "lr": 0.0003, "weight_decay": 0.01, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.07, "arc_margin": 0.3, "arc_scale": 30.0, "lambda_dann": 0.1, "max_len": 128, "d_spatial": 64, "n_spatial_heads": 4, "n_spatial_layers": 2, "d_model": 256, "n_temporal_heads": 8, "n_temporal_layers": 4, "dropout": 0.2, "num_workers": 0, "seed": 42, "device": "auto", "best_by": "combined", "smoke": true}

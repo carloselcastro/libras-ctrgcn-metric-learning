@@ -1,0 +1,27 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1781634653.343315   43912 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1781634653.357299   43912 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1781634653.441986   43926 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1781634653.468552   43933 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1781634653.538023   43910 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+=======================================================
+Medindo tempo de extração MediaPipe…
+  Por frame:  25.0 ± 6.3 ms  (N=60)
+  Total 60 frames: 1.499 s
+
+Carregando modelo…
+  Dispositivo: cuda
+
+Medindo inferência (N=50)…
+  Pré-processamento: 0.4 ± 1.0 ms
+  Inferência modelo: 9.7 ± 0.8 ms
+
+=======================================================
+RESUMO — valores para a figura
+=======================================================
+  Sign duration       : 2.00 s  (60 frames @ 30fps)
+  Landmark extraction : 1.50 s  (25.0ms/frame × 60)
+  Model inference     : 10 ms = 0.010 s
+  Total response      : 1.51 s
+=======================================================

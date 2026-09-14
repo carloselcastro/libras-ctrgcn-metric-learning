@@ -1,0 +1,10 @@
+=== Resultados finais — tag=ce_only/fold1/seed_2026 (fold fold1) ===
+Best epoch:        35
+Best combined: 0.3492
+
+TEST minds top-1:    0.8100
+TEST v-librasil top-1: 0.0201
+TEST v-librasil top-5: 0.0766
+TEST v-librasil top-10: 0.1091
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "results/experiments", "tag": "ce_only/fold1/seed_2026", "aug_mode": "none", "epochs": 40, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 2026, "device": "auto", "best_by": "combined", "smoke": false}

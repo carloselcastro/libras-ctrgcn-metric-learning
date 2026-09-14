@@ -1,0 +1,51 @@
+{
+  "repo": "ibmectech/minds-libras-raw",
+  "n_videos": 40,
+  "checkpoint": "results/ctrgcn_minds_only/best.pt",
+  "device": "cuda",
+  "accuracy_closedset": 0.925,
+  "mp_per_frame_ms": {
+    "mean": 28.873749999999994,
+    "std": 1.5446876499465632,
+    "min": 26.92,
+    "max": 34.35,
+    "median": 28.595
+  },
+  "inference_ms": {
+    "mean": 12.348249999999998,
+    "std": 0.3717242395330312,
+    "min": 12.15,
+    "max": 14.34,
+    "median": 12.23
+  },
+  "preprocess_ms": {
+    "mean": 10.23425,
+    "std": 3.713644893825458,
+    "min": 0.88,
+    "max": 18.71,
+    "median": 11.275
+  },
+  "duration_s": {
+    "mean": 4.495825,
+    "std": 0.8880948750281594,
+    "min": 2.669,
+    "max": 6.867,
+    "median": 4.586
+  },
+  "total_processing_s": {
+    "mean": 4.4182749999999995,
+    "std": 0.8920076746680303,
+    "min": 2.617,
+    "max": 6.812,
+    "median": 4.5125
+  },
+  "realtime_factor": {
+    "mean": 1.019275,
+    "std": 0.043002079556154565,
+    "min": 0.871,
+    "max": 1.098,
+    "median": 1.0234999999999999
+  },
+  "frame_budget_30fps_ms": 33.333333333333336,
+  "n_videos_realtime_capable": 32
+}

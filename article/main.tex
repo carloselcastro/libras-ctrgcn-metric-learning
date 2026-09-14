@@ -106,20 +106,24 @@ Under held-out-signer evaluation---a fixed two-signer held-out test split on
 \minds and three held-out-articulator folds on \vlibrasil, with all
 configurations trained on three seeds---the \arcface{} + \supcon baseline
 \emph{without augmentation} reaches
-$90.2\pm0.7$\,pp on \minds, $5.8\pm0.7$\,pp R@1 and $15.1\pm1.3$\,pp R@5 on
+$90.2\pm0.7\%$ on \minds, $5.8\pm0.7\%$ R@1 and $15.1\pm1.3\%$ R@5 on
 \vlibrasil. A simple cross-entropy-only ablation is substantially weaker
-($76.1\pm2.3$\,pp on \minds and $6.0\pm0.4$\,pp R@5), confirming the value of
+($76.1\pm2.3\%$ on \minds and $6.0\pm0.4\%$ R@5), confirming the value of
 metric learning. No single configuration dominates both regimes. The plain
 baseline is strongest on the 20-class closed-set \minds task, whereas the full
 \dann{} + augmentation model achieves the best open-vocabulary \vlibrasil
-retrieval ($6.9\pm0.3$\,pp R@1 and $17.0\pm0.7$\,pp R@5, i.e.\ $+1.1$ and
+retrieval ($6.9\pm0.3\%$ R@1 and $17.0\pm0.7\%$ R@5, i.e.\ $+1.1$ and
 $+1.9$\,pp over the no-augmentation baseline)---the metric most relevant to
 open-world cross-signer deployment. DANN without augmentation maximizes \minds
-among the adversarial variants ($89.5\pm0.0$\,pp) but does not improve retrieval.
-Paired significance tests show that the only statistically robust accuracy effect
-is negative: naive geometric augmentation \emph{harms} closed-set \minds (paired
-$t$-test, $p=0.003$), whereas the differences attributable to the
-adversarial branch fall within fold-level noise at the two held-out signers. A
+among the adversarial variants ($89.5\pm0.0\%$) but does not improve retrieval.
+Paired significance tests separate the two regimes. On closed-set \minds the only
+statistically robust effect is negative: naive geometric augmentation
+\emph{harms} accuracy (paired $t$-test, $p=0.003$), while the differences
+attributable to the adversarial branch fall within fold-level noise at the two
+held-out signers. On \vlibrasil retrieval, by contrast, the
+\dann{} + augmentation gain is significant ($p=0.021$ for R@1 and $p=0.030$ for
+R@5, bootstrap intervals excluding zero), and the adversarial branch is the
+component responsible for it. A
 per-modality ablation isolates why augmentation hurts: spatial jitter and
 rotation alone collapse \minds Top-1 by up to $13$\,pp and \vlibrasil R@5 by
 $11.6$\,pp (a $3.3\times$ drop), because they perturb the phonological
@@ -135,10 +139,10 @@ $1/1327\approx0.075\%$ Top-1 baseline). We interpret this as evidence that the e
 already contains partial open-vocabulary cross-signer structure. Measured on
 $40$ real \minds videos, the full pipeline (landmark extraction plus
 recognition) runs at $28.9\pm1.5$\,ms per frame and $12.3$\,ms per inference on a
-laptop GPU, i.e.\ at the $33.3$\,ms budget of a $30$\,fps stream, confirming that
-the practical bottleneck is therefore not the existence of a deployable
-recognition pipeline, but the lack of signer diversity in available \libras
-datasets. We conclude
+laptop GPU, within the $33.3$\,ms budget of a $30$\,fps stream---though with a
+thin margin at $1080$p. The practical bottleneck is therefore not the existence
+of a deployable recognition pipeline, but the lack of signer diversity in
+available \libras datasets. We conclude
 with a staged path toward a real assistive application: expand \vlibrasil to
 20--30 diverse articulators using only RGB webcams, retrain the adversarial
 model, and deploy a few-shot personalized webcam/mobile communication aid.
@@ -185,8 +189,8 @@ lookup, constrained-vocabulary communication, and personalized assistive tools.
 
 The technical difficulty is that public \libras datasets are small in the
 domain dimension. \minds provides 20 isolated signs and approximately 1{,}200
-samples. \vlibrasil provides a much larger vocabulary of 1{,}327 signs, but only
-three articulators. In contrast, widely used ISLR benchmarks such as WLASL and
+samples. \vlibrasil~\cite{vlibrasil} provides a much larger vocabulary of 1{,}327
+signs, but only three articulators. In contrast, widely used ISLR benchmarks such as WLASL and
 AUTSL contain more signers and make cross-signer learning better posed
 \cite{wlasl_2020,autsl_2020}. Under such scarcity, random splits can overstate
 performance because the model may learn signer-specific body proportions,
@@ -207,9 +211,10 @@ We make four contributions.
   significance testing. The key empirical result is not an absolute accuracy
   record: it is a task-dependent trade-off. The plain no-augmentation baseline is
   strongest on closed-set \minds, whereas \dann{} + augmentation is strongest on
-  open-vocabulary \vlibrasil retrieval---the deployment-relevant metric---and
-  the only statistically robust accuracy effect is that naive augmentation
-  \emph{harms} \minds.
+  open-vocabulary \vlibrasil retrieval---the deployment-relevant metric. Paired
+  tests show that the only statistically robust \emph{accuracy} effect is that
+  naive augmentation \emph{harms} \minds, while the retrieval gain of the
+  adversarial model is itself significant.
   \item We use \vlibrasil as a stress test for future deployment. Its 1{,}327
   signs expose the real remaining bottleneck: signer diversity. The results
   motivate a concrete data-collection and deployment path based on ordinary RGB
@@ -225,14 +230,16 @@ number:
         pull in different directions, and the signer-adversarial benefit shows up
         in retrieval, not in closed-set accuracy.} Among five configurations under
         held-out-signer evaluation, the plain \arcface{} + \supcon baseline (no
-        augmentation) is strongest on closed-set \minds ($90.2$\,pp), while
+        augmentation) is strongest on closed-set \minds ($90.2\%$), while
         \dann{} + augmentation is strongest on open-vocabulary \vlibrasil retrieval
         ($+1.1$\,pp R@1 and $+1.9$\,pp R@5 over that baseline). \dann without
-        augmentation maximizes \minds among the adversarial variants ($89.5$\,pp)
-        but does not improve retrieval. Paired tests confirm that the only
-        statistically robust accuracy effect is the harm caused by naive
-        augmentation; the adversarial branch's accuracy effect is within
-        fold-level noise at the two held-out signers (\cref{sec:stats}).
+        augmentation maximizes \minds among the adversarial variants ($89.5\%$)
+        but does not improve retrieval. Paired tests confirm both halves of this split: on
+        \minds the only statistically robust effect is the harm caused by naive
+        augmentation, and the adversarial branch's closed-set effect is within
+        fold-level noise at the two held-out signers; on \vlibrasil the
+        retrieval gain is significant at both $k$ ($p=0.021$ and $p=0.030$),
+        and is attributable to the adversarial branch (\cref{sec:stats}).
   \item[\textbf{C2.}] \emph{\dann measurably reduces signer information in the
         representation.} The discriminator loss rises from ${\sim}0.84$ toward
         the entropy ceiling $\log 6\approx1.79$ for six training signers, and a
@@ -276,8 +283,9 @@ immediately compatible with commodity webcams and mobile devices.
 
 \subsection{Domain adaptation and signer-independent SLR}
 Cross-signer generalization is a long-standing bottleneck in SLR. The problem
-maps naturally to domain adaptation: each signer can be treated as a source
-domain. Ferreira et al. introduced signer-adversarial training with gradient
+maps naturally to domain adaptation via gradient
+reversal~\cite{ganin_dann_2015,ganin_jmlr_2016}: each signer can be treated as
+a source domain. Ferreira et al. introduced signer-adversarial training with gradient
 reversal for signer-independent SLR~\cite{ferreira_2021}; Wang et al. proposed
 an adversarial multi-task framework for signer-independent features
 \cite{wang_amtsl_2022}; and Sincan and Keles studied DANN and related domain
@@ -295,7 +303,9 @@ central. A slightly higher closed-set accuracy is not equivalent to a better
 assistive system if the pipeline requires heavy offline extraction or evaluates
 on easier splits.
 
-\begin{longtable}{p{0.17\linewidth}p{0.19\linewidth}p{0.11\linewidth}p{0.16\linewidth}p{0.16\linewidth}p{0.12\linewidth}}
+\setlength{\tabcolsep}{4pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{longtable}{L{0.16\linewidth}L{0.18\linewidth}L{0.10\linewidth}L{0.15\linewidth}L{0.15\linewidth}L{0.11\linewidth}}
 \caption{Publicly indexed \minds-related works and deployment-relevant comparison. ``Real-time viable'' is a qualitative assessment of the full recognition pipeline, not only the neural network forward pass. When the protocol is unclear in the indexed source, we explicitly mark it as such.}\label{tab:minds_literature}\\
 \toprule
 \textbf{Work} & \textbf{Method} & \textbf{MINDS result} & \textbf{Input} & \textbf{Evaluation protocol} & \textbf{Real-time viability} \\
@@ -317,15 +327,16 @@ Arcanjo et al.~\cite{arcanjo_2024} & angular features + FastDTW & $0.86\pm0.08$ 
 \addlinespace
 Costa et al.~\cite{costa_i3d_2025} & fine-tuned I3D & 92.5\% & raw RGB videos & signer-agnostic / signer-independent evaluation reported & plausible but video-CNN based; no skeleton extraction bottleneck \\
 \addlinespace
-Rego et al.~\cite{rego_2025} & FFT and kinematic features + deep learning & 92\% & \mediapipe landmarks and kinematic/frequency features & 10-fold cross-validation & partial; feature extraction is lightweight but protocol is not LOPO \\
+Rego et al.~\cite{rego_2025} & FFT and kinematic features + deep learning & 92\% & \mediapipe landmarks with kinematic and frequency features & 10-fold cross-validation & partial; feature extraction is lightweight but protocol is not LOPO \\
 \addlinespace
 Santos et al.~\cite{decastro_lopo_2025} & selected \mediapipe landmark subset + spline imputation & $0.94\pm0.04$ & optimized \mediapipe subset & nested LOPO & strong; explicitly targets $5\times$ faster extraction than OpenPose \\
 \addlinespace
-Barreto~\cite{barreto_2026} & BiLSTM and Transformer over \mediapipe holistic landmarks & not consistently available in indexed summary & pose and hand landmarks & signer-dependent, signer-independent, cross-dataset and mixed-domain evaluations & plausible; landmark-based temporal models \\
+Barreto~\cite{barreto_2025} & BiLSTM and Transformer over \mediapipe holistic landmarks & not consistently available in indexed summary & pose and hand landmarks & signer-dependent, signer-independent, cross-dataset and mixed-domain evaluations & plausible; landmark-based temporal models \\
 \addlinespace
-\textbf{This work} & 65-keypoint \mediapipe + four-stream \ctrgcn + \arcface{} + \supcon + optional \dann & $90.2\pm0.7$ (no-aug baseline); $86.8$--$89.5$ with DANN variants & 23 pose + $2\times21$ hand landmarks only & held-out signer: \minds fixed 2-signer test; \vlibrasil 3 held-out-articulator folds & strong; webcam/on-device landmark extraction and real-time demonstrator \\
+\textbf{This work} & 65-keypoint \mediapipe + four-stream \ctrgcn + \arcface{} + \supcon + optional \dann & $90.2\pm0.7$ (no-aug baseline); $86.8$--$89.5$ with DANN variants & 23 pose + $2\times21$ hand landmarks only & held-out signer: \minds fixed 2-signer test; \vlibrasil 3 held-out-articulator folds & strong; webcam and on-device landmark extraction, real-time demonstrator \\
 \bottomrule
 \end{longtable}
+\setlength{\tabcolsep}{6pt}
 
 The table suggests a more nuanced reading of the state of the art. Several
 prior systems report slightly higher \minds accuracy, but under different
@@ -369,9 +380,24 @@ where augmentation and signer-adversarial training help.
   \label{fig:pipeline}
 \end{figure}
 
+\subsection{Joint multi-corpus training}
+A single model is trained jointly on both corpora rather than one model per
+dataset. For each fold the \minds and \vlibrasil training partitions are merged
+into one label space of $1{,}339$ sign classes over $3{,}046$ sequences, and a
+single \arcface head spans that joint space. The two corpora are then read out
+differently at evaluation time: \minds is scored as 20-way closed-set
+classification with the \arcface head, while \vlibrasil is scored as
+open-vocabulary cosine $k$-NN retrieval of $1{,}245$ test queries against an
+enrolled gallery of $2{,}646$ sequences. The signer discriminator likewise sees
+a single pooled domain set spanning both corpora. This joint design is what
+makes the $K=6$ signer domains of \cref{sec:data} available to the adversarial
+branch at all: no single public \libras corpus supplies enough signers on its
+own.
+
 \subsection{Input representation}
-For every frame we extract 65 landmarks with \mediapipe Tasks: 23 pose
-landmarks and $2\times21$ hand landmarks. We intentionally exclude facial mesh
+For every frame we extract 65 landmarks with \mediapipe
+Tasks~\cite{mediapipe_2019,blazepose_2020}: 23 pose landmarks and
+$2\times21$ hand landmarks. We intentionally exclude facial mesh
 landmarks to keep the representation small and stable for ordinary webcams. A
 sequence is resampled to $T=60$ frames by interpolation or padding. Landmarks are
 centered on the mid-shoulder point and scaled by shoulder width. From the joint
@@ -385,12 +411,14 @@ The backbone is a \ctrgcn stack with approximately 1.03M parameters. Channel-
 wise topology refinement allows the graph to learn correlations that are not
 explicit in the physical skeleton, such as hand-to-shoulder or hand-to-hand
 relations. The embedding $z\in\mathbb{R}^d$ is normalized and passed to an
-\arcface head with scale $s=30$ and margin $m=0.2$. We also use \supcon with
-temperature $\tau=0.1$ to improve the retrieval geometry.
+\arcface~\cite{arcface_2019} head with scale $s=30$ and margin $m=0.2$. We also
+use \supcon~\cite{supcon_2020} with temperature $\tau=0.1$ to improve the
+retrieval geometry.
 
 \subsection{Signer-adversarial branch}
-The optional \dann branch predicts signer identity from $z$. A Gradient
-Reversal Layer multiplies incoming gradients by $-\alpha(t)$ so that the
+The optional \dann branch predicts signer identity from $z$. A Gradient Reversal
+Layer~\cite{ganin_dann_2015,ganin_jmlr_2016} multiplies incoming gradients by
+$-\alpha(t)$ so that the
 signer discriminator learns to identify the signer while the backbone learns to
 make signer identity less decodable. The full training loss is
 \begin{equation}
@@ -402,7 +430,7 @@ with $\lambda_{\mathrm{arc}}=0.3$ and $\lambda_{\mathrm{sup}}=1.0$. The
 discriminator cross-entropy $\mathcal{L}_{\mathrm{DANN}}$ enters the objective
 at unit weight; its influence on the \emph{backbone} is modulated entirely by
 the Gradient Reversal Layer, whose strength $\alpha(t)$ follows the standard
-DANN curriculum
+DANN curriculum~\cite{ganin_jmlr_2016}
 \begin{equation}
   \alpha(t)=\lambda_{\mathrm{dann}}\left(\frac{2}{1+\exp(-10p)}-1\right),
   \qquad p\in[0,1],
@@ -449,9 +477,17 @@ We use held-out-signer protocols, instantiated differently per dataset.
 \minds contains only eight signers: we hold out a fixed set of two
 (\textit{Sinalizador02} and \textit{Sinalizador10}) for testing, two more for
 validation, and train on the remaining four; this split is \emph{fixed} and does
-not rotate. \vlibrasil contains three articulators in total, and we use all of
-them: each of the three folds holds out one articulator for evaluation and trains
-on---and builds the retrieval gallery from---the other two. We disclose one
+not rotate. \vlibrasil~\cite{vlibrasil} contains three articulators in total, and we
+use all of them: each of the three folds holds out one articulator for evaluation and trains
+on---and builds the retrieval gallery from---the other two. Because training is
+joint (\cref{sec:method}), a \emph{fold} is therefore defined by the \vlibrasil
+articulator held out: the four \minds training signers
+(\textit{Sinalizador06}, \textit{08}, \textit{11} and \textit{12}) are identical
+in all three folds. The per-fold \minds numbers in
+\cref{tab:baseline_noaug_folds} consequently vary only because the model itself
+differs---each was trained alongside a different pair of \vlibrasil
+articulators---and not because the \minds test signers changed. We label folds
+by their held-out articulator for this reason. We disclose one
 honest caveat: the held-out articulator's data is split into a validation portion
 (used only for checkpoint selection) and disjoint test queries; because selection
 therefore sees that articulator's distribution, the reported \vlibrasil retrieval
@@ -538,7 +574,7 @@ The CE-only ablation is much weaker, confirming that the graph backbone alone is
 not enough; \arcface{} + \supcon provides a large jump on both datasets. Beyond
 that, the picture is a task-dependent trade-off rather than a single winner.
 On the 20-class closed-set \minds task the strongest model is the plain
-no-augmentation baseline ($90.2$\,pp); adding standard augmentation costs
+no-augmentation baseline ($90.2\%$); adding standard augmentation costs
 $-4.2$\,pp and adding the adversarial branch on top of augmentation still leaves
 \dann{} + augmentation $-3.4$\,pp below that baseline. On the 1{,}327-sign
 open-vocabulary \vlibrasil retrieval task the ranking inverts:
@@ -549,7 +585,9 @@ The adversarial branch's value therefore materializes in open-vocabulary
 ranking, the regime closest to real deployment to unseen signers, not in
 closed-set accuracy. As \cref{sec:stats} shows, the closed-set differences
 between the adversarial variants and the baseline are not statistically
-significant at this scale, while the harm from augmentation is.
+significant at this scale, while the harm from augmentation is---and,
+symmetrically, the retrieval gain of \dann{} + augmentation is significant
+whereas augmentation alone does not move retrieval.
 
 \begin{table}[H]
 \centering
@@ -578,7 +616,7 @@ R@5), at the cost of $-3.4$\,pp on closed-set \minds.}
 \small
 \begin{tabular}{lccc}
 \toprule
-\textbf{Fold / test signer} & \textbf{\minds Top-1} & \textbf{\vlibrasil R@1} & \textbf{\vlibrasil R@5} \\
+\textbf{Fold / held-out articulator} & \textbf{\minds Top-1} & \textbf{\vlibrasil R@1} & \textbf{\vlibrasil R@5} \\
 \midrule
 Fold 1 / Articulador 1 & 90.7 & 6.22 & 16.21 \\
 Fold 2 / Articulador 2 & 90.8 & 4.87 & 13.26 \\
@@ -648,18 +686,67 @@ statistically indistinguishable from zero.}
 \label{tab:stats}
 \end{table}
 
+We run the identical paired procedure on open-vocabulary \vlibrasil retrieval,
+so that the deployment-relevant metric is held to the same evidentiary standard
+as closed-set accuracy (\cref{tab:stats_retrieval}).
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Comparison} & \textbf{Metric} & \textbf{$\Delta$ (pp)} & \textbf{95\% CI} & \textbf{paired $t$} & \textbf{Wilcoxon} \\
+\midrule
+\multirow{2}{*}{DANN+aug $-$ no-aug baseline}
+  & R@1 & $+1.08$ & $[+0.39,+1.77]$ & $p=0.021$ & $p=0.020$ \\
+  & R@5 & $+1.93$ & $[+0.62,+3.29]$ & $p=0.030$ & $p=0.039$ \\
+\addlinespace
+\multirow{2}{*}{DANN effect, aug on}
+  & R@1 & $+0.85$ & $[+0.21,+1.42]$ & $p=0.030$ & $p=0.066$ \\
+  & R@5 & $+1.43$ & $[+0.44,+2.37]$ & $p=0.026$ & $p=0.055$ \\
+\addlinespace
+\multirow{2}{*}{Std aug $-$ no-aug (no DANN)}
+  & R@1 & $+0.23$ & $[-0.83,+1.20]$ & $p=0.69$ & $p=0.73$ \\
+  & R@5 & $+0.50$ & $[-0.99,+1.97]$ & $p=0.55$ & $p=0.91$ \\
+\addlinespace
+\multirow{2}{*}{DANN effect, no aug}
+  & R@1 & $+0.16$ & $[-0.43,+0.77]$ & $p=0.64$ & $p=0.82$ \\
+  & R@5 & $-0.23$ & $[-0.93,+0.48]$ & $p=0.56$ & $p=0.45$ \\
+\bottomrule
+\end{tabular}
+\caption{Paired significance tests on open-vocabulary \vlibrasil retrieval, on
+the same $n=9$ shared (fold, seed) splits used in \cref{tab:stats}. Confidence
+intervals are bootstrap percentile intervals over the paired differences
+($10{,}000$ resamples). Unlike the closed-set picture, the
+\dann{} + augmentation gain over the no-augmentation baseline is significant at
+both $k$, and the adversarial branch carries that gain: with augmentation held
+fixed, adding DANN improves R@1 by $0.85$\,pp and R@5 by $1.43$\,pp with
+intervals excluding zero. Neither augmentation alone nor DANN alone moves
+retrieval.}
+\label{tab:stats_retrieval}
+\end{table}
+
 \paragraph{Reading.}
-Three conclusions follow. First, the two statistically significant effects both
-stem from augmentation: standard geometric augmentation reduces closed-set \minds
-accuracy by $4.2$\,pp ($p=0.003$), and consequently \dann{} + augmentation sits
-$3.4$\,pp below the no-augmentation baseline on \minds ($p=0.009$), consistent
-with the phonological argument of \cref{sec:negative}. Second, the
-signer-adversarial branch \emph{itself} has no significant effect on closed-set
-accuracy: neither adding DANN to the augmented baseline ($+0.7$\,pp, $p=0.45$) nor
-to the no-augmentation baseline ($-0.7$\,pp, $p=0.44$) is distinguishable from
-zero. We therefore do \emph{not} claim a closed-set accuracy gain from DANN; its
-measured benefit is confined to open-vocabulary retrieval (\cref{tab:main_results})
-and to the signer-information probe of \cref{sec:results}. Third, on the real-time side, the
+Four conclusions follow. First, on closed-set \minds the two statistically
+significant effects both stem from augmentation: standard geometric augmentation
+reduces \minds accuracy by $4.2$\,pp ($p=0.003$), and consequently
+\dann{} + augmentation sits $3.4$\,pp below the no-augmentation baseline on \minds
+($p=0.009$), consistent with the phonological argument of \cref{sec:negative}.
+Second, the signer-adversarial branch \emph{itself} has no significant effect on
+closed-set accuracy: neither adding DANN to the augmented baseline
+($+0.7$\,pp, $p=0.45$) nor to the no-augmentation baseline ($-0.7$\,pp, $p=0.44$)
+is distinguishable from zero. We therefore do \emph{not} claim a closed-set
+accuracy gain from DANN. Third, and in contrast, the retrieval gain \emph{is}
+statistically supported: \dann{} + augmentation improves \vlibrasil R@1 by
+$1.08$\,pp ($p=0.021$) and R@5 by $1.93$\,pp ($p=0.030$) over the
+no-augmentation baseline, with bootstrap intervals excluding zero, and the
+adversarial branch is the component responsible---holding augmentation fixed,
+DANN adds $+0.85$\,pp R@1 and $+1.43$\,pp R@5 (paired $t$: $p=0.030$ and
+$p=0.026$). We note honestly that the corresponding Wilcoxon $p$-values for this
+last comparison are marginal ($0.066$ and $0.055$); at $n=9$ the signed-rank
+statistic is coarse, so we read this as consistent evidence rather than as a
+strong independent confirmation. The effect is also directionally uniform: it
+holds at every $k$ from 1 to 20 (\cref{fig:recall}). Fourth, on the real-time side, the
 real-time factor (sign duration divided by total processing time) over $40$ real
 \minds videos averages $1.02$ (bootstrap $95\%$ CI $[1.01, 1.03]$; one-sample
 $t$ vs.\ $1.0$, $p=0.007$), with $32/40$ videos processed at or above real time;
@@ -748,7 +835,7 @@ embedding retains visible structure aligned with corpus origin
 (\minds vs.\ \vlibrasil sub-manifolds), and the adversarial model partially
 absorbs this signal while preserving the gross topology of the manifold. A clean
 separation into per-class clusters is not expected at the joint
-\minds${+}$\vlibrasil scale ($1{,}347$ classes); the visualization is therefore
+\minds${+}$\vlibrasil scale ($1{,}339$ training classes); the visualization is therefore
 read as qualitative support for the quantitative probe of
 \cref{sec:results}, not as standalone evidence. We leave a targeted
 per-dataset or top-$k$ visualization to future work.
@@ -782,14 +869,18 @@ pseudo-sign.
 \toprule
 \textbf{Augmentation, fold 1} & \textbf{\minds Top-1} & \textbf{\vlibrasil R@1} & \textbf{\vlibrasil R@5} \\
 \midrule
-No augmentation & \textbf{91.0} & 6.41 & \textbf{16.56} \\
+No augmentation & \textbf{91.0} & 6.41 & 16.56 \\
 Spatial jitter + rotation only & 78.0 & 1.53 & 4.98 \\
 Temporal jitter only & 85.0 & 4.59 & 11.10 \\
 Spatial + temporal (baseline) & 86.5 & \textbf{6.70} & 16.56 \\
 \bottomrule
 \end{tabular}
-\caption{Per-modality augmentation ablation on fold~1 (test-set numbers read
-directly from the corresponding training runs). Spatial augmentation alone is
+\caption{Per-modality augmentation ablation on fold~1, seed~42 (single runs,
+test-set numbers read directly from the corresponding training logs; the
+no-augmentation row is therefore the seed-42 run of the baseline and differs
+slightly from its three-seed mean in \cref{tab:baseline_noaug_folds}).
+\vlibrasil R@5 ties at $16.56$ between the no-augmentation and the combined
+spatial${+}$temporal settings. Spatial augmentation alone is
 catastrophic: relative to the no-augmentation configuration it collapses \minds
 Top-1 by $13$\,pp ($91.0\rightarrow78.0$) and \vlibrasil R@5 by $11.6$\,pp
 ($16.56\rightarrow4.98$). Temporal jitter is less destructive but still harms
@@ -825,8 +916,11 @@ qualitatively different ways, which explains the asymmetric damage in
 \end{itemize}
 
 The important result is not that all augmentation is always bad. The main
-result is conditional: augmentation alone is harmful, but DANN + augmentation is
-the best balanced configuration. This suggests a synergy. The adversarial branch
+result is conditional, and task-dependent: augmentation alone is harmful on
+closed-set \minds and does nothing for retrieval, yet \dann{} + augmentation is
+the best configuration for open-vocabulary retrieval---while still paying
+$-3.4$\,pp on \minds. The two components are only useful together, and only for
+retrieval, which suggests a synergy. The adversarial branch
 needs variation in the mini-batch to learn signer-invariant features. Without
 augmentation, the discriminator can rely on trivial signer-specific motor cues;
 with augmentation, the same signer appears under controlled perturbations, and
@@ -896,16 +990,51 @@ strict CPU real-time deployment.
 \end{figure}
 
 A natural deployment mode is few-shot personalization. The user records a small
-number of exemplars per target sign. These exemplars are embedded by the frozen
-backbone and stored in a personal gallery. Runtime inference becomes cosine
-$k$-NN against this gallery. Empirically, on the two never-seen LOPO test signers,
-this personal-gallery $k$-NN---using the \emph{same} 65-landmark embeddings, with
-a backbone never trained on those signers---reaches $99.6\pm0.4$\,\% Top-1
-(per signer: $100.0$ and $99.2$\,\%), against $90.2$\,\% for the cross-signer
-classifier on the same signers. In other words, enrolling a handful of personal
-exemplars almost entirely closes the cross-signer gap on this closed set, which
-is precisely the regime where a low-cost assistive tool would operate. This does
-not solve general translation, but it is a plausible low-cost path for
+number of exemplars per target sign; these are embedded by the frozen backbone
+and stored in a personal gallery, and runtime inference becomes cosine $k$-NN
+against that gallery. We evaluate this protocol on the two never-seen \minds
+test signers using the \emph{same} 65-landmark embeddings, produced by the nine
+no-augmentation baseline models (three folds $\times$ three seeds), none of
+which saw those signers during training. Each signer contributes $n=100$
+sequences over the 20 \minds classes, i.e.\ five exemplars per sign, and
+recognition is leave-one-out \emph{within that signer's own gallery}: each query
+is matched against the remaining $99$ sequences, so roughly four exemplars of
+the correct sign are enrolled. \Cref{tab:fewshot} reports the result.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Held-out signer} & \textbf{$n$} & \textbf{Gallery Top-1} & \textbf{Gallery Top-5} & \textbf{Cross-signer classifier} \\
+\midrule
+\textit{Sinalizador02} & 100 & $100.0\pm0.0$ & $100.0\pm0.0$ & $98.2\pm0.9$ \\
+\textit{Sinalizador10} & 100 & $99.2\pm0.4$ & $100.0\pm0.0$ & $82.2\pm4.3$ \\
+\midrule
+Mean & --- & $\mathbf{99.6\pm0.4}$ & $100.0\pm0.0$ & $90.2\pm0.7$ \\
+\bottomrule
+\end{tabular}
+\caption{Few-shot personalization on the two held-out \minds signers, in \%.
+``Gallery'' is leave-one-out cosine $k$-NN inside the signer's own 100-sequence
+personal gallery, on embeddings from a backbone that never saw that signer;
+``Cross-signer classifier'' is the \arcface head of the same no-augmentation
+baseline, reproduced from \cref{sec:data}. Personalization removes almost all of
+the between-signer spread: the difficult signer (\textit{Sinalizador10}) gains
+$17$\,pp and the two signers become nearly indistinguishable.}
+\label{tab:fewshot}
+\end{table}
+
+Enrolling a handful of personal exemplars therefore almost entirely closes the
+cross-signer gap on this closed set---from $90.2\%$ for the cross-signer
+classifier to $99.6\%$---which is precisely the regime where a low-cost
+assistive tool would operate. Two caveats keep this in proportion. First, a
+personal gallery recognizes only the signs the user has enrolled: this is
+constrained-vocabulary recognition, not general translation. Second, each
+signer's exemplars come from a single recording session, so session-level
+factors such as lighting, camera placement and clothing are shared between
+gallery and query; the number should be read as what one enrollment session
+achieves under matched conditions, not as long-term personalization accuracy
+across sessions. Within those limits it is a plausible low-cost path for
 constrained-vocabulary communication aids, educational tools, and personalized
 dictionaries.
 
@@ -979,21 +1108,44 @@ claim a new absolute accuracy record on \minds, but to evaluate whether a
 low-cost webcam-compatible system can approach state-of-the-art performance
 under stricter cross-signer conditions while exposing a path to real assistive
 use. The completed \arcface{} + \supcon no-augmentation baseline reaches
-$90.2\pm0.7$\,pp on \minds and $15.1\pm1.3$\,pp R@5 on \vlibrasil, and is the
+$90.2\pm0.7\%$ on \minds and $15.1\pm1.3\%$ R@5 on \vlibrasil, and is the
 strongest model on closed-set \minds. The full DANN + augmentation model does not
 match it on \minds, but attains the best open-vocabulary retrieval of all
-configurations ($6.9$\,pp R@1 and $17.0\pm0.7$\,pp R@5 on the 1{,}327-sign
+configurations ($6.9\%$ R@1 and $17.0\pm0.7\%$ R@5 on the 1{,}327-sign
 \vlibrasil stress test, i.e.\ $+1.1$ and $+1.9$\,pp over the baseline). Paired
 tests show that, at two held-out signers, the only statistically robust
-accuracy effect is the harm caused by naive augmentation; the adversarial
-branch's value is in open-vocabulary ranking and in reduced signer decodability,
-not in closed-set accuracy.
+\emph{accuracy} effect is the harm caused by naive augmentation, while the
+retrieval gain of the adversarial model is itself significant ($p=0.021$ for
+R@1, $p=0.030$ for R@5). The adversarial branch's value therefore lies in
+open-vocabulary ranking and in reduced signer decodability, not in closed-set
+accuracy.
 
 The broader conclusion is that \libras recognition is now constrained less by
 whether a deployable skeleton pipeline exists and more by the diversity of
 available signer data. Scaling \vlibrasil to 20--30 diverse articulators is the
 most direct next step toward a system that can support real communication aids
 for the Brazilian Deaf community.
+
+% =========================================================================
+\section*{Code and Data Availability}
+\addcontentsline{toc}{section}{Code and Data Availability}
+The training and evaluation code, the model and loss definitions, the
+held-out-signer split files defining every fold, the extracted \mediapipe
+landmark sequences, the per-run result files backing every table, the
+figure-generation scripts, and the webcam demonstrator are available at
+\url{https://github.com/carloselcastro/libras-ctrgcn-metric-learning}.
+\minds~\cite{minds_libras} and \vlibrasil~\cite{vlibrasil} are third-party
+datasets and must be obtained from their original authors; we release the
+\mediapipe landmark extraction pipeline and the split files needed to reproduce
+our protocol, not the source videos.
+
+% =========================================================================
+\section*{Acknowledgments}
+\addcontentsline{toc}{section}{Acknowledgments}
+We thank the authors of \minds and \vlibrasil for making their datasets
+available to the research community, without which this work would not have
+been possible. We also thank the Faculdade Ibmec S\~ao Paulo for institutional
+support and computing resources.
 
 % =========================================================================
 % Bibliography
@@ -1028,7 +1180,7 @@ Y.~Chen, Z.~Zhang, C.~Yuan, B.~Li, Y.~Deng, and W.~Hu.
 \newblock Channel-wise topology refinement graph convolution for skeleton-based action recognition.
 \newblock In \textit{ICCV}, pp.~13339--13348, 2021.
 
-\bibitem{ganin_dann_2016}
+\bibitem{ganin_dann_2015}
 Y.~Ganin and V.~Lempitsky.
 \newblock Unsupervised domain adaptation by backpropagation.
 \newblock In \textit{ICML}, pp.~1180--1189, 2015.
@@ -1106,16 +1258,18 @@ C.~E.~G.~R.~Alves, F.~D.~A.~Boldt, and T.~M.~Paix\~ao.
 \newblock \url{https://arxiv.org/abs/2404.19148}
 
 \bibitem{arcanjo_2024}
-Authors.
+L.~de~S.~Arcanjo, L.~F.~Coelho, S.~J.~F.~Guimar\~aes,
+Z.~K.~G.~do~Patroc\'inio~Jr., and L.~V.~Cardoso.
 \newblock Automatic time-aware recognition of Brazilian Sign Language based on Dynamic Time Warping.
-\newblock In \textit{WebMedia}, 2024.
-\newblock \url{https://sol.sbc.org.br/index.php/webmedia/article/download/30299/30105/}
+\newblock In \textit{Proceedings of the Brazilian Symposium on Multimedia and the Web (WebMedia)}, pp.~72--79, 2024.
+\newblock \url{https://doi.org/10.5753/webmedia.2024.243245}
 
 \bibitem{costa_i3d_2025}
-Authors.
+V.~Costa, L.~Tavares, R.~Concei\c{c}\~ao, L.~Agostini, B.~S.~Santana,
+T.~B.~Lebedeff, and G.~Corr\^ea.
 \newblock A lightweight I3D-based approach for real-time Brazilian Sign Language recognition.
-\newblock In \textit{WebMedia}, 2025.
-\newblock \url{https://www.researchgate.net/publication/397515426_A_Lightweight_I3D-Based_Approach_for_Real-Time_Brazilian_Sign_Language_Recognition}
+\newblock In \textit{Proceedings of the Brazilian Symposium on Multimedia and the Web (WebMedia)}, pp.~501--508, 2025.
+\newblock \url{https://sol.sbc.org.br/index.php/webmedia/article/view/37997}
 
 \bibitem{rego_2025}
 M.~Rego \textit{et al.}
@@ -1129,10 +1283,11 @@ F.~D.~A.~Boldt, and T.~M.~Paix\~ao.
 \newblock \textit{arXiv:2510.24887}, 2025.
 \newblock \url{https://arxiv.org/abs/2510.24887}
 
-\bibitem{barreto_2026}
-Author.
+\bibitem{barreto_2025}
+G.~T.~Barreto.
 \newblock Aprendizado profundo para o reconhecimento de sinais isolados em Libras.
-\newblock Monograph, Universidade Federal de Minas Gerais, indexed summary.
+\newblock Undergraduate monograph, Departamento de Ci\^encia da Computa\c{c}\~ao,
+Universidade Federal de Minas Gerais, 2025.
 \newblock \url{https://monografias.dcc.ufmg.br/monografia/aprendizado-profundo-para-o-reconhecimentos-de-sinais-isolados-em-libras/}
 
 \bibitem{ferreira_2021}

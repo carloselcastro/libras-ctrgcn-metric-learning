@@ -1,0 +1,5 @@
+test_signer : Sinalizador06
+best_epoch  : 32
+val_top1    : 1.0000
+test_top1   : 1.0000
+test_top5   : 1.0000

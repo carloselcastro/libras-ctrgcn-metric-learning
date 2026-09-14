@@ -1,0 +1,11 @@
+=== Resultados finais — tag=sapiens2_loo_smoke ===
+Best epoch:         1
+Best v_top1:0.0000
+
+TEST minds top-1:     0.1111
+TEST v-librasil top-1:0.0000
+TEST v-librasil top-5:0.0000
+
+Cobertura Sapiens2 test v-librasil: 10/1045 (1%)
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "sapiens2_dir": "./dos_alunos/landmarks_sapiens2", "results_dir": "./results", "tag": "sapiens2_loo_smoke", "epochs": 5, "warmup_epochs": 5, "patience": 15, "batch_size": 16, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.0005, "lambda_arc": 0.1, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "v_top1", "smoke": true}

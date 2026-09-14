@@ -1,0 +1,9 @@
+=== Resultados finais -- tag=transformer_dann_fold1 (fold fold1) ===
+Best epoch:        16
+Best combined: 0.4385
+
+TEST minds top-1:    0.8500
+TEST v-librasil top-1: 0.0306
+TEST v-librasil top-5: 0.0995
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "./results", "tag": "transformer_dann_fold1", "epochs": 40, "warmup_epochs": 5, "batch_size": 32, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.01, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "lambda_dann": 0.1, "max_len": 256, "d_model": 128, "n_heads": 8, "n_layers": 4, "ff_dim": 512, "dropout": 0.3, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}

@@ -1,0 +1,4 @@
+comparison,dataset,metric,n_a,n_b,mean_delta,std_delta,ci_lo_95,ci_hi_95,significant
+DANN vs Baseline (standard aug),minds-libras,top1,3,3,0.021666666666666834,0.02094967514996091,0.0,0.050000000000000044,False
+DANN vs Baseline (standard aug),v-librasil,top1,3,3,0.004400000000000001,0.0015297058540778385,0.0029,0.006500000000000006,True
+DANN vs Baseline (standard aug),v-librasil,top5,3,3,0.004899999999999988,0.01817635827111692,-0.008400000000000019,0.030600000000000016,False

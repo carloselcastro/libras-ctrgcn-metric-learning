@@ -1,0 +1,30 @@
+  baseline_no_aug    runs=9
+  baseline_std_aug   runs=9
+  ce_only            runs=9
+  dann_no_aug        runs=9
+  dann_std_aug       runs=9
+
+========================================================================================
+MINDS Top-1
+========================================================================================
+Std aug - no-aug (efeito da augmentacao)   n=9  86.06 vs 90.22  d=-4.17  IC95[-6.00,-2.33]  t p=0.003  W p=0.012  SIG
+DANN+aug - no-aug baseline                 n=9  86.78 vs 90.22  d=-3.44  IC95[-5.28,-1.61]  t p=0.009  W p=0.016  SIG
+DANN effect (aug ligada)                   n=9  86.78 vs 86.06  d=+0.72  IC95[-0.94,+2.39]  t p=0.446  W p=0.566  n.s.
+DANN effect (sem aug)                      n=9  89.50 vs 90.22  d=-0.72  IC95[-2.33,+0.89]  t p=0.435  W p=0.523  n.s.
+
+========================================================================================
+V-Librasil R@1
+========================================================================================
+Std aug - no-aug (efeito da augmentacao)   n=9  6.05 vs 5.82  d=+0.23  IC95[-0.83,+1.20]  t p=0.689  W p=0.734  n.s.
+DANN+aug - no-aug baseline                 n=9  6.90 vs 5.82  d=+1.08  IC95[+0.39,+1.77]  t p=0.021  W p=0.020  SIG
+DANN effect (aug ligada)                   n=9  6.90 vs 6.05  d=+0.85  IC95[+0.21,+1.42]  t p=0.030  W p=0.066  SIG
+DANN effect (sem aug)                      n=9  5.98 vs 5.82  d=+0.16  IC95[-0.43,+0.77]  t p=0.639  W p=0.820  n.s.
+
+========================================================================================
+V-Librasil R@5
+========================================================================================
+Std aug - no-aug (efeito da augmentacao)   n=9  15.57 vs 15.07  d=+0.50  IC95[-0.99,+1.97]  t p=0.551  W p=0.910  n.s.
+DANN+aug - no-aug baseline                 n=9  17.00 vs 15.07  d=+1.93  IC95[+0.62,+3.29]  t p=0.030  W p=0.039  SIG
+DANN effect (aug ligada)                   n=9  17.00 vs 15.57  d=+1.43  IC95[+0.44,+2.37]  t p=0.026  W p=0.055  SIG
+DANN effect (sem aug)                      n=9  14.84 vs 15.07  d=-0.23  IC95[-0.93,+0.48]  t p=0.558  W p=0.445  n.s.
+

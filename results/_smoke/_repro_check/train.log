@@ -1,0 +1,30 @@
+Tag:        _repro_check
+Fold:       splits\loo\fold1
+Device:     cuda
+Hyperparams: {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "results/_smoke", "tag": "_repro_check", "epochs": 5, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "use_pk": false, "pk_p": 8, "pk_k": 2, "t_fix": 60, "base_ch": 64, "num_workers": 2, "seed": 42, "device": "auto", "best_by": "combined", "minds_only": false, "v_only": false, "smoke": false}
+
+Train:   3046    Val: 481    Gallery: 2646    Test: 1245
+Classes (train): 1339
+Parâmetros totais: 1.47M  (backbone: 1.03M)
+
+Iniciando treino — 5 épocas
+
+ep   1/5 (153.9s) | loss 5.839 arc 13.941 sup 1.656 acc 0.008 | minds 0.080  v-top1 0.011  v-top5 0.014  *best*
+ep   2/5 (162.6s) | loss 4.502 arc 12.891 sup 0.635 acc 0.015 | minds 0.160  v-top1 0.007  v-top5 0.039  *best*
+ep   3/5 (154.8s) | loss 4.089 arc 12.506 sup 0.337 acc 0.038 | minds 0.265  v-top1 0.014  v-top5 0.050  *best*
+ep   4/5 (158.1s) | loss 3.888 arc 12.069 sup 0.268 acc 0.053 | minds 0.270  v-top1 0.018  v-top5 0.036  *best*
+ep   5/5 (156.5s) | loss 3.735 arc 11.659 sup 0.237 acc 0.072 | minds 0.280  v-top1 0.014  v-top5 0.075  *best*
+
+Treino concluído em 13.1 min. Best (combined): 0.1471
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais — tag=_repro_check (fold fold1) ===
+Best epoch:        5
+Best combined: 0.1471
+
+TEST minds top-1:    0.3700
+TEST v-librasil top-1: 0.0297
+TEST v-librasil top-5: 0.0833
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "landmarks_dir": "./landmarks", "results_dir": "results/_smoke", "tag": "_repro_check", "epochs": 5, "warmup_epochs": 5, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "use_pk": false, "pk_p": 8, "pk_k": 2, "t_fix": 60, "base_ch": 64, "num_workers": 2, "seed": 42, "device": "auto", "best_by": "combined", "minds_only": false, "v_only": false, "smoke": false}

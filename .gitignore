@@ -5,9 +5,10 @@ __pycache__/
 .ipynb_checkpoints/
 
 # --- Saídas de treino (NÃO versionar — são geradas ao rodar) ---
-results/
 checkpoints/
 logs/
+# results/: versionamos os arquivos de resultado (test.txt, history.csv,
+# analysis/*), nunca os checkpoints - excluidos pelas regras *.pt / *.ckpt
 *.pt
 *.ckpt
 

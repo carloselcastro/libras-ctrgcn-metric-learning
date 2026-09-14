@@ -1,0 +1,44 @@
+{
+  "ckpt": "/home/carlinhos/Documentos/IBMEC/2026_1/PDL/AULAS/AULA10/results/ctrgcn_dann_fold1/best.pt",
+  "data": "/home/carlinhos/Documentos/IBMEC/2026_1/PDL/AULAS/AULA10/dos_alunos/landmarks_sapiens2",
+  "subsets": null,
+  "T": 60,
+  "rerank": false,
+  "results": {
+    "all": {
+      "top1": 0.10867336392402649,
+      "top5": 0.14558130502700806,
+      "mAP": 0.01933538032908587,
+      "n_samples": 4877,
+      "n_classes": 1374
+    },
+    "minds-libras": {
+      "top1": 0.6462500095367432,
+      "top5": 0.8362500071525574,
+      "mAP": 0.12826529004171952,
+      "n_samples": 800,
+      "n_classes": 20
+    },
+    "v-librasil": {
+      "top1": 0.01295896340161562,
+      "top5": 0.023758098483085632,
+      "mAP": 0.010183186672692513,
+      "n_samples": 926,
+      "n_classes": 369
+    },
+    "v-librasil 2": {
+      "top1": 0.005063291173428297,
+      "top5": 0.013291139155626297,
+      "mAP": 0.005565002836997134,
+      "n_samples": 1580,
+      "n_classes": 565
+    },
+    "v-librasil 3": {
+      "top1": 0.0038192234933376312,
+      "top5": 0.012730744667351246,
+      "mAP": 0.0052532456097679515,
+      "n_samples": 1571,
+      "n_classes": 594
+    }
+  }
+}

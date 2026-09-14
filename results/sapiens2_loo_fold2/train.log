@@ -1,0 +1,75 @@
+Tag:          sapiens2_loo_fold2
+Fold:         splits/loo/fold2
+Sapiens2 dir: /home/carlinhos/Documentos/IBMEC/2026_1/PDL/AULAS/AULA10/dos_alunos/landmarks_sapiens2
+Device:       cuda
+Hyperparams:  {"fold_dir": "splits/loo/fold2", "sapiens2_dir": "./dos_alunos/landmarks_sapiens2", "results_dir": "./results", "tag": "sapiens2_loo_fold2", "epochs": 40, "warmup_epochs": 5, "patience": 15, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}
+
+Arquivos Sapiens2 indexados: 4877
+  train: 3050 → 2537 (83% com Sapiens2)
+  val: 454 → 401 (88% com Sapiens2)
+  test: 1268 → 1066 (84% com Sapiens2)
+  gallery: 2650 → 2137 (81% com Sapiens2)
+
+Train:   2537  Val: 401  Gallery: 2137  Test: 1066
+  Test minds: 200  Test v-librasil: 866
+Classes (train): 1082
+
+Parâmetros totais: 1.41M
+Iniciando treino — 40 épocas
+
+ep   1/40 (114.3s) | loss 5.469 arc 13.642 sup 1.376 acc 0.011 | minds 0.095  v-top1 0.020  v-top5 0.075  *best*
+ep   2/40 (114.0s) | loss 4.249 arc 12.600 sup 0.469 acc 0.037 | minds 0.230  v-top1 0.015  v-top5 0.055  *best*
+ep   3/40 (114.0s) | loss 3.933 arc 12.153 sup 0.287 acc 0.055 | minds 0.190  v-top1 0.010  v-top5 0.080
+ep   4/40 (114.0s) | loss 3.762 arc 11.743 sup 0.239 acc 0.068 | minds 0.215  v-top1 0.020  v-top5 0.080
+ep   5/40 (114.5s) | loss 3.659 arc 11.375 sup 0.247 acc 0.090 | minds 0.060  v-top1 0.040  v-top5 0.095
+ep   6/40 (114.5s) | loss 3.453 arc 10.941 sup 0.171 acc 0.103 | minds 0.345  v-top1 0.040  v-top5 0.090  *best*
+ep   7/40 (114.4s) | loss 3.327 arc 10.562 sup 0.159 acc 0.123 | minds 0.205  v-top1 0.015  v-top5 0.095
+ep   8/40 (114.5s) | loss 3.193 arc 10.241 sup 0.121 acc 0.143 | minds 0.265  v-top1 0.035  v-top5 0.124
+ep   9/40 (114.5s) | loss 3.055 arc 9.873 sup 0.093 acc 0.167 | minds 0.270  v-top1 0.035  v-top5 0.144
+ep  10/40 (114.6s) | loss 3.008 arc 9.663 sup 0.109 acc 0.182 | minds 0.275  v-top1 0.035  v-top5 0.154
+ep  11/40 (114.7s) | loss 2.963 arc 9.395 sup 0.144 acc 0.192 | minds 0.190  v-top1 0.050  v-top5 0.119
+ep  12/40 (114.7s) | loss 2.850 arc 9.141 sup 0.107 acc 0.220 | minds 0.345  v-top1 0.035  v-top5 0.129
+ep  13/40 (114.7s) | loss 2.788 arc 8.965 sup 0.099 acc 0.244 | minds 0.215  v-top1 0.060  v-top5 0.124
+ep  14/40 (114.8s) | loss 2.676 arc 8.652 sup 0.081 acc 0.276 | minds 0.270  v-top1 0.055  v-top5 0.194
+ep  15/40 (114.6s) | loss 2.629 arc 8.498 sup 0.079 acc 0.296 | minds 0.180  v-top1 0.070  v-top5 0.174
+ep  16/40 (114.5s) | loss 2.550 arc 8.231 sup 0.081 acc 0.344 | minds 0.385  v-top1 0.085  v-top5 0.169  *best*
+ep  17/40 (114.5s) | loss 2.504 arc 8.068 sup 0.083 acc 0.368 | minds 0.300  v-top1 0.050  v-top5 0.179
+ep  18/40 (114.6s) | loss 2.462 arc 7.940 sup 0.080 acc 0.398 | minds 0.310  v-top1 0.075  v-top5 0.184
+ep  19/40 (114.7s) | loss 2.369 arc 7.708 sup 0.057 acc 0.439 | minds 0.375  v-top1 0.085  v-top5 0.199
+ep  20/40 (114.7s) | loss 2.319 arc 7.525 sup 0.062 acc 0.484 | minds 0.395  v-top1 0.090  v-top5 0.204  *best*
+ep  21/40 (114.7s) | loss 2.270 arc 7.341 sup 0.068 acc 0.523 | minds 0.315  v-top1 0.085  v-top5 0.204
+ep  22/40 (114.5s) | loss 2.252 arc 7.215 sup 0.088 acc 0.549 | minds 0.310  v-top1 0.080  v-top5 0.169
+ep  23/40 (114.4s) | loss 2.162 arc 6.996 sup 0.063 acc 0.608 | minds 0.235  v-top1 0.085  v-top5 0.204
+ep  24/40 (114.4s) | loss 2.105 arc 6.840 sup 0.053 acc 0.640 | minds 0.385  v-top1 0.095  v-top5 0.229
+ep  25/40 (114.4s) | loss 2.099 arc 6.721 sup 0.082 acc 0.673 | minds 0.270  v-top1 0.085  v-top5 0.199
+ep  26/40 (114.6s) | loss 2.025 arc 6.551 sup 0.060 acc 0.698 | minds 0.415  v-top1 0.100  v-top5 0.199  *best*
+ep  27/40 (114.5s) | loss 2.003 arc 6.435 sup 0.072 acc 0.731 | minds 0.290  v-top1 0.090  v-top5 0.189
+ep  28/40 (114.1s) | loss 1.949 arc 6.297 sup 0.060 acc 0.762 | minds 0.430  v-top1 0.100  v-top5 0.204  *best*
+ep  29/40 (114.3s) | loss 1.885 arc 6.113 sup 0.051 acc 0.799 | minds 0.310  v-top1 0.090  v-top5 0.224
+ep  30/40 (114.6s) | loss 1.885 arc 6.049 sup 0.070 acc 0.808 | minds 0.405  v-top1 0.095  v-top5 0.204
+ep  31/40 (114.5s) | loss 1.872 arc 5.937 sup 0.091 acc 0.839 | minds 0.255  v-top1 0.095  v-top5 0.199
+ep  32/40 (114.6s) | loss 1.803 arc 5.825 sup 0.056 acc 0.848 | minds 0.300  v-top1 0.090  v-top5 0.174
+ep  33/40 (114.6s) | loss 1.770 arc 5.713 sup 0.056 acc 0.858 | minds 0.355  v-top1 0.095  v-top5 0.204
+ep  34/40 (114.6s) | loss 1.758 arc 5.653 sup 0.062 acc 0.873 | minds 0.275  v-top1 0.090  v-top5 0.194
+ep  35/40 (114.6s) | loss 1.744 arc 5.613 sup 0.060 acc 0.879 | minds 0.285  v-top1 0.100  v-top5 0.204
+ep  36/40 (114.7s) | loss 1.718 arc 5.522 sup 0.061 acc 0.897 | minds 0.315  v-top1 0.090  v-top5 0.204
+ep  37/40 (114.4s) | loss 1.687 arc 5.447 sup 0.053 acc 0.907 | minds 0.285  v-top1 0.100  v-top5 0.199
+ep  38/40 (114.5s) | loss 1.694 arc 5.417 sup 0.069 acc 0.906 | minds 0.300  v-top1 0.100  v-top5 0.199
+ep  39/40 (114.6s) | loss 1.699 arc 5.415 sup 0.074 acc 0.900 | minds 0.310  v-top1 0.085  v-top5 0.189
+ep  40/40 (114.6s) | loss 1.689 arc 5.432 sup 0.059 acc 0.898 | minds 0.260  v-top1 0.090  v-top5 0.209
+
+Treino concluído em 76.3 min. Best (combined): 0.2648
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais — tag=sapiens2_loo_fold2 ===
+Best epoch:         28
+Best combined:0.2648
+
+TEST minds top-1:     0.6450
+TEST v-librasil top-1:0.0531
+TEST v-librasil top-5:0.1443
+
+Cobertura Sapiens2 test v-librasil: 866/1068 (81%)
+
+hyperparams: {"fold_dir": "splits/loo/fold2", "sapiens2_dir": "./dos_alunos/landmarks_sapiens2", "results_dir": "./results", "tag": "sapiens2_loo_fold2", "epochs": 40, "warmup_epochs": 5, "patience": 15, "batch_size": 16, "accum_steps": 1, "lr": 0.001, "weight_decay": 0.0005, "lambda_arc": 0.3, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "combined", "smoke": false}

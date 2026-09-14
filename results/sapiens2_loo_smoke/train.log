@@ -1,0 +1,43 @@
+Tag:          sapiens2_loo_smoke
+Fold:         splits/loo/fold1
+Sapiens2 dir: /home/carlinhos/Documentos/IBMEC/2026_1/PDL/AULAS/AULA10/dos_alunos/landmarks_sapiens2
+Device:       cuda
+Hyperparams:  {"fold_dir": "splits/loo/fold1", "sapiens2_dir": "./dos_alunos/landmarks_sapiens2", "results_dir": "./results", "tag": "sapiens2_loo_smoke", "epochs": 70, "warmup_epochs": 5, "patience": 15, "batch_size": 16, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.0005, "lambda_arc": 0.1, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "v_top1", "smoke": true}
+
+Arquivos Sapiens2 indexados: 4877
+  train: 3046 → 2535 (83% com Sapiens2)
+  val: 481 → 429 (89% com Sapiens2)
+  test: 1245 → 1040 (84% com Sapiens2)
+  gallery: 2646 → 2135 (81% com Sapiens2)
+
+  val: filtrei 41 rows (classes não vistas no train)
+  test: filtrei 61 rows (classes não vistas no train)
+  gallery: filtrei 175 rows (classes não vistas no train)
+Train:   200  Val: 39  Gallery: 25  Test: 19
+  Test minds: 9  Test v-librasil: 10
+Classes (train): 189
+
+Parâmetros totais: 1.18M
+Iniciando treino — 5 épocas
+
+ep   1/5 (8.8s) | loss 4.228 arc 12.386 sup 2.990 acc 0.005 | minds 0.030  v-top1 0.000  v-top5 0.000  *best*
+ep   2/5 (7.7s) | loss 3.785 arc 12.120 sup 2.573 acc 0.005 | minds 0.030  v-top1 0.000  v-top5 0.000
+ep   3/5 (7.7s) | loss 3.405 arc 11.752 sup 2.230 acc 0.000 | minds 0.030  v-top1 0.000  v-top5 0.000
+ep   4/5 (7.7s) | loss 2.998 arc 11.473 sup 1.851 acc 0.026 | minds 0.000  v-top1 0.000  v-top5 0.000
+ep   5/5 (7.8s) | loss 2.913 arc 11.312 sup 1.781 acc 0.000 | minds 0.061  v-top1 0.000  v-top5 0.000
+
+Treino concluído em 0.7 min. Best (v_top1): 0.0000
+
+Avaliando no test set com checkpoint best...
+
+=== Resultados finais — tag=sapiens2_loo_smoke ===
+Best epoch:         1
+Best v_top1:0.0000
+
+TEST minds top-1:     0.1111
+TEST v-librasil top-1:0.0000
+TEST v-librasil top-5:0.0000
+
+Cobertura Sapiens2 test v-librasil: 10/1045 (1%)
+
+hyperparams: {"fold_dir": "splits/loo/fold1", "sapiens2_dir": "./dos_alunos/landmarks_sapiens2", "results_dir": "./results", "tag": "sapiens2_loo_smoke", "epochs": 5, "warmup_epochs": 5, "patience": 15, "batch_size": 16, "accum_steps": 1, "lr": 0.0005, "weight_decay": 0.0005, "lambda_arc": 0.1, "lambda_supcon": 1.0, "temperature": 0.1, "arc_margin": 0.2, "arc_scale": 30.0, "t_fix": 60, "base_ch": 64, "num_workers": 4, "seed": 42, "device": "auto", "best_by": "v_top1", "smoke": true}

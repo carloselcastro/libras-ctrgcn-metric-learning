@@ -1,0 +1,49 @@
+================================================================
+METADADOS PARA O FORMULARIO DE SUBMISSAO DO arXiv
+(o abstract longo continua dentro do PDF; este e o campo de metadados)
+================================================================
+
+--- TITLE ---
+Deployable Cross-Signer Generalization in Low-Resource Brazilian Sign
+Language Recognition via MediaPipe Skeleton Graph Networks
+
+--- AUTHORS ---
+Carlos Eduardo Leal de Castro, Stefano Arantes Matarangas,
+Fernando Laragnoit de Oliveira Neto, Leonardo Moret de Oliveira
+
+--- CATEGORIES ---
+Primary:    cs.CV
+Cross-list: cs.CL
+
+--- COMMENTS ---
+19 pages, 8 figures
+
+--- ABSTRACT (campo de metadados, limite 1920 caracteres) ---
+Brazilian Sign Language (Libras) recognition should be evaluated not only by
+closed-set accuracy, but also by cross-signer generalization and deployment
+cost. We treat isolated Libras recognition as a low-resource,
+accessibility-driven domain adaptation problem. Our system uses only 65
+MediaPipe landmarks (23 upper-body pose and 21 per hand), which an ordinary RGB
+webcam extracts without depth sensors or offline OpenPose processing. These feed
+a four-stream CTR-GCN backbone trained with ArcFace and SupCon metric learning,
+and optionally a signer-adversarial (DANN) discriminator through a Gradient
+Reversal Layer.
+
+Under held-out-signer evaluation on MINDS-Libras (20 signs) and V-Librasil
+(1,327 signs, 3 articulators), with three seeds per configuration, the
+ArcFace+SupCon baseline without augmentation reaches 90.2% Top-1 on MINDS and
+15.1% R@5 on V-Librasil. No single configuration dominates: the plain baseline
+is strongest on closed-set MINDS, whereas DANN + augmentation gives the best
+open-vocabulary retrieval (6.9% R@1, 17.0% R@5), the metric most relevant to
+open-world deployment. Paired tests separate the regimes: on MINDS the only
+robust effect is negative, as naive augmentation harms accuracy (p=0.003), while
+on V-Librasil the DANN + augmentation retrieval gain is significant (p=0.021
+R@1, p=0.030 R@5) and is due to the adversarial branch. A per-modality ablation isolates why augmentation hurts: spatial jitter
+and rotation alone collapse MINDS Top-1 by 13 pp and V-Librasil R@5 by 11.6 pp,
+because they perturb the phonological location parameter of a sign.
+
+Measured on 40 real videos, the pipeline runs at 28.9 ms per frame on a laptop
+GPU, within the 33.3 ms budget of a 30 fps stream. The bottleneck is therefore
+not the existence of a deployable pipeline but the lack of signer diversity in
+Libras datasets; we outline a staged path to a webcam-based assistive
+application.
